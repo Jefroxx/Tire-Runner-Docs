@@ -127,6 +127,7 @@ Approved 2026-12-10. One milestone at a time, each tested in Studio.
 ### Raised by Phase 4.5.2
 
 - **Curves do not yet force steering.** The road is 70 wide and its centre moves at most 20 studs, so a tire that never steers from the middle stays on the road. Following the road only matters near its edges. Options to decide: a narrower road, or letting the ground bend with the road so it can travel further.
+- **Owner decision (2026-12-10):** keep the ground straight, the road 70 wide and the 20-stud wander; shoulders of 15–55 studs are wanted as route choices. Fully curved ground and more complex terrain come in a later milestone.
 - **Curve values are experimental:** 5°, 250–500 studs, straights 100–250 studs.
 
 ### Raised by Phase 4.5.1
