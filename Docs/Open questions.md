@@ -36,7 +36,7 @@ These questions do not change the current phase or authorize implementation.
 - [x] Base rolling wear: 5 HP per 100 studs before resistance, with 100 starter HP retained.
 - [ ] Validate the 30–60 second target against the approved wear rate; estimated collision-free duration at 75 studs/s and zero resistance is only about 27 seconds. Review actual playtest pacing before changing other values.
 - [ ] Approve smash HP costs (candidate: cone 2, crate 4, fence 7).
-- [ ] Confirm combo resets only on hazard damage and expiry, not ordinary wear or successful smashes.
+- [x] Combo resets on solid hazard contact or four-second expiry, not ordinary wear or successful smashes.
 - [ ] Confirm each smash charges HP independently of hazard hit cooldown, and whether a final smash at zero HP still scores.
 - [ ] Determine how later durability upgrades affect maximum HP and wear rate.
 
@@ -84,3 +84,10 @@ These questions do not change the current phase or authorize implementation.
 
 - [ ] Confirm low-speed breakable contact: push aside, no score/HP cost/combo gain, retain 90% speed once per contact; qualifying smash retains 100% speed.
 - [ ] Confirm boulder retains 60% speed and wall 35%, with existing 30/50 HP damage and normal acceleration recovery; validate continuous-contact behavior in Studio.
+
+## Combo refinement
+
+- [x] Count distinct destroyed objects individually, including simultaneous smashes; three objects advance the multiplier by one, cap x10.
+- [x] Score simultaneous destruction using the multiplier active before the impact batch; apply increases to subsequent impacts. Multiplier applies to destruction points only.
+- [x] Show next-multiplier progress, expiry bar and floating score feedback; elaborate effects later.
+- [ ] Validate batch grouping, duplicate-contact protection, timer/reset behavior and HUD feedback in Studio. Owner reported Phase 4 completed; specific combo refinements remain unverified.
