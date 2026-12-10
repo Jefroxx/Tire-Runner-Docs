@@ -59,3 +59,10 @@ These questions do not change the current phase or authorize implementation.
 - [ ] Determine innate resistance values, stacking rule and overall cap; test alongside impact costs, repair values and starter run duration.
 - [ ] Validate upgrade affordability and whether the existing cost formula is suitable for early wear resistance purchases.
 - [ ] Finalize other tire statistics and upgrade effects.
+
+## Impact resistance
+
+- [x] Impact resistance reduces smash and solid hazard damage, not rolling wear or fall failure.
+- [ ] Approve percentage formula and candidate levels 0–10 (0%, 8%, 15%, 21%, 26%, 30%, 33%, 36%, 38%, 39%, 40%).
+- [ ] Decide innate resistance, stacking, overall cap and minimum effective collision damage.
+- [ ] Balance endurance and destruction rewards against one another.
