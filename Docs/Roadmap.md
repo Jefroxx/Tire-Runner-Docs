@@ -15,7 +15,7 @@ One phase at a time, tested in Studio before the next starts. Phases 1–4 are t
 
 | Phase | Status | Notes |
 | --- | --- | --- |
-| 1 Movement | In progress | Play-tested 2026-12-10; driving changes waiting for a retest |
+| 1 Movement | In progress | Driving and camera accepted 2026-12-10. Still to test: mobile buttons, server speed check. Reduced-shake setting has no effect until impacts add shake (Phase 3) |
 | 2 Endless track | Not started | |
 | 3 Obstacles | Not started | |
 | 4 Run loop | Not started | |
@@ -28,12 +28,12 @@ Status: Not started, In progress or Done.
 
 ## Phase 1: Movement
 
-- [ ] Project setup: new place, folder layout, GameConfig module
-- [ ] Tire collider (cylinder) with welded visual, kept upright
-- [ ] Automatic forward speed 45 → 125 studs/s
-- [ ] Free left/right steering inside the 70-stud corridor
-- [ ] Jump with ground check and cooldown; brake to 85%
-- [ ] Follow camera: behind and above, smoothed, FOV widens with speed, reduced-shake option
+- [x] Project setup: new place, folder layout, GameConfig module
+- [x] Tire collider (cylinder) with welded visual, kept upright
+- [x] Automatic forward speed 45 → 125 studs/s
+- [x] Free left/right steering inside the 70-stud corridor
+- [x] Jump with ground check and cooldown; brake to 85%
+- [x] Follow camera: behind and above, smoothed, FOV widens with speed, reduced-shake option
 - [ ] Mobile buttons for steer, jump, brake
 - [ ] Client drives its own tire; server checks speed and resets cheaters
 

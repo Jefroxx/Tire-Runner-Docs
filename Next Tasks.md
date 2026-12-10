@@ -10,8 +10,7 @@ verified: false
 # Next Tasks
 
 ## Now
-- [ ] Make the first git commit — done when: `git log` shows it
-- [ ] Test Phase 1 driving in Studio — done when: user accepts the steering
+- [ ] Test mobile buttons and the server speed check — done when: both seen working in Studio
 
 ## Later
 - Decide game name and art style

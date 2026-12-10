@@ -13,15 +13,14 @@ verified: false
 **Focus:** driving feel
 
 ## Working (and how it was verified)
-- **[Verified]** Follow camera accepted by the user in Studio (2026-12-10).
+- **[Verified]** Driving (speed, brake, steering, jump, bounce), animation and camera accepted by the user in Studio (2026-12-10).
 
 ## Built but untested
 - **[Assumption]** Phase 1 passes stylua, selene, luau-lsp and rojo build.
-- **[Experimental]** 2026-12-10 tuning: gentler brake, gradual speed, heavier steering, landing bounce. Retest needed.
+- **[Experimental]** Mobile buttons and the server's speed check are untested.
 
 ## Broken or blocked
 - **[Assumption]** Open questions: speed cap vs upgrades, brake limit.
-- Repo has no git commits.
 
 ## Last checkpoint
 none
