@@ -31,8 +31,14 @@ The baseline warning is 1.5 seconds; at the documented 16 studs/s maximum latera
 - Build: reward clusters beside avoidable hazards.
 - Master: mixed patterns with advance warning and a meaningful decision between safety and combo opportunities.
 
-No fixed distance thresholds, new biome rules or generator implementation are approved by this proposal.
+Fixed distance thresholds and generator implementation remain undecided. The modular terrain progression direction below is approved.
 
 ## Repair encounter placement
 
 Approved direction: repair opportunities are rare and require deliberate player effort. Proposed placement rules: optional precision routes with advance visibility, reachable gaps and a safe bypass; never require unavoidable damage to collect a repair. Use the [repair pickup design](../Content/Obstacles.md#repair-pickups) for proposed spacing and restoration. Validate reachability against actual steering and speed, not just the minimum warning time.
+
+## Approved terrain progression
+
+As forward distance increases, the hill changes visually and mechanically. The terrain itself becomes part of the challenge, not merely a surface for obstacles. Use three modular layers: biome (environment theme), terrain behavior (ground geometry or surface response), and encounter overlay (obstacles and rewards). Progress from forgiving introductory sections to more demanding terrain while varying the kind of challenge, not just increasing speed or danger.
+
+The [terrain catalog](../Content/index.md#terrain-catalog) records candidate types and production requirements. Individual physics effects, transition distances, biome order, and release scope are pending tuning and approval. Preserve free steering and a reachable safe route. Introduce unfamiliar surfaces with advance visual cues and forgiving examples before combining them with hazards. Transition smoothly between segments; avoid blind jumps, unavoidable falls, or instant changes to handling without warning.
