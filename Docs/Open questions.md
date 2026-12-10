@@ -33,7 +33,8 @@ These questions do not change the current phase or authorize implementation.
 ## Durability tuning
 
 - [x] Starter-tire typical run duration: 30–60 seconds of active gameplay; not a hard limit.
-- [ ] Choose distance-based or time-based rolling wear and approve a starting rate (latest candidate: retain 100 starter HP, 3 HP per 100 studs before resistance; validate against the approved duration target).
+- [x] Base rolling wear: 5 HP per 100 studs before resistance, with 100 starter HP retained.
+- [ ] Validate the 30–60 second target against the approved wear rate; estimated collision-free duration at 75 studs/s and zero resistance is only about 27 seconds. Review actual playtest pacing before changing other values.
 - [ ] Approve smash HP costs (candidate: cone 2, crate 4, fence 7).
 - [ ] Confirm combo resets only on hazard damage and expiry, not ordinary wear or successful smashes.
 - [ ] Confirm each smash charges HP independently of hazard hit cooldown, and whether a final smash at zero HP still scores.
@@ -53,5 +54,5 @@ These questions do not change the current phase or authorize implementation.
 ## Tire stat direction
 
 - [x] Retain wear resistance and increase base rolling wear so it has meaningful progression value.
-- [ ] Retain 100 starter HP (approved); approve exact wear rate, resistance formula and maximum resistance; test alongside impact costs and repair values.
+- [ ] Retain 100 starter HP (approved); base wear 5 HP per 100 studs (approved); approve resistance formula and maximum resistance; test alongside impact costs and repair values.
 - [ ] Finalize other tire statistics and upgrade effects.
