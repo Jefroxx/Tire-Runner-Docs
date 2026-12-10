@@ -13,6 +13,7 @@ Newest first.
 
 | Date | Decision | Why |
 | --- | --- | --- |
+| 2026-12-10 | Main road preferred by default; off-road is a situational detour with extra wear and sparse hazards | Owner approved retaining 1.25× grass wear and adding natural hazards rather than making off-road equally optimal or permanently safe; initial density is for testing |
 | 2026-12-10 | Phase 4.5 environmental prototype before permanent progression: 140-stud landscape, 70-stud road, gentle manual curves and surface wear | Owner approved initial dimensions and wear multipliers for testing; advanced terrain and traction deferred |
 | 2026-12-10 | Manual road following (Option B); no automatic centerline steering | Owner approved player-controlled navigation and off-road freedom; curvature and geometry remain open |
 | 2026-12-10 | Successful fatal smash still awards destruction score before run ends | Preserve the reward for a successful final impact; matches reported Phase 4 implementation |
