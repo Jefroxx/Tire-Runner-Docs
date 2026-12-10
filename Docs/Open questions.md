@@ -92,3 +92,6 @@ These questions do not change the current phase or authorize implementation.
 - [x] Score simultaneous destruction using the multiplier active before the impact batch; apply increases to subsequent impacts. Multiplier applies to destruction points only.
 - [x] Show next-multiplier progress, expiry bar and floating score feedback; elaborate effects later.
 - [ ] Validate batch grouping, duplicate-contact protection, timer/reset behavior and HUD feedback in Studio. Owner reported Phase 4 completed; specific combo refinements remain unverified.
+
+- [x] Manual road following: player steers through curves; no automatic centerline following or forced return to road.
+- [ ] Confirm initial environmental prototype dimensions and surface wear values, and schedule environmental milestones before permanent progression.
