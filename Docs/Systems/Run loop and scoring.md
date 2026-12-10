@@ -13,7 +13,7 @@ Run states: Lobby → Countdown → Running → Ending → Results.
 
 | Item | Default |
 | --- | --- |
-| Durability | 100 to start; rolling wear and impact damage; existing 0.6 s hit cooldown (interaction with breakables needs review) |
+| Durability | 100 to start; base rolling wear 5 HP per 100 studs; impact damage; existing 0.6 s hit cooldown (interaction with breakables needs review) |
 | Distance score | 1 point per 10 studs forward |
 | Combo | Starts x1, +1 every 3 smashes, cap x10; resets after 4 s or on damage (legacy rule; distinguish damage sources as proposed below) |
 
@@ -36,6 +36,7 @@ Compare a cautious run with a skilled destruction-focused run at similar distanc
 
 - The track remains endless, but rolling naturally consumes tire HP even without collisions.
 - Approved target: a typical starter-tire run lasts 30–60 seconds of active gameplay, excluding countdown and results. This is a balance target, not a hard timer; skilled players can exceed it.
+- Approved base rolling wear: 5 HP per 100 studs before wear resistance, with 100 starter HP retained.
 - Successful destruction consumes tire HP in exchange for score and combo opportunities.
 - Solid hazards continue to deal damage. Zero HP or falling off ends the run.
 - Rare repair pickups extend runs only when the player successfully navigates a challenging route. They must not make sustained infinite runs easy. See the [repair pickup design](../Content/Obstacles.md#repair-pickups).
@@ -43,6 +44,6 @@ Compare a cautious run with a skilled destruction-focused run at similar distanc
 
 ## Proposed initial tuning — not approved or tested
 
-The owner rejected increasing starter HP merely to compensate for higher rolling wear. Retain the existing 100 HP starter baseline. New candidate (not approved or tested): 3 HP per 100 studs before percentage-based wear resistance. At zero resistance this allows about 3,333 collision-free studs, or 44 seconds at an illustrative average speed of 75 studs/s. With 20–30 HP spent on impacts, this falls to about 31–36 seconds. Measure actual speeds, impact frequency and repair collection against the approved 30–60 second typical starter target. The prior 200 HP / 5 HP wear candidate is withdrawn.
+The owner approved 5 HP per 100 studs and retained 100 starter HP. This replaces the 3 HP candidate; no compensating HP inflation. At zero resistance, collision-free distance is 2,000 studs (about 27 seconds at an illustrative 75 studs/s), or 1,600 studs (about 21 seconds) after 20 HP impact loss. This exposes a potential conflict with the approved 30–60 second typical starter target. Measure real speed, impacts and repairs in Studio before deciding whether to revise the duration target or other tuning. Starting resistance of 0% remains a proposal. The wear rate is approved for design but not yet verified in gameplay.
 
 Apply passive wear only during active movement in a run. Suggested scoring clarification: wear and successful smash damage do not reset combo; hazard damage and the existing four-second expiry do. Each successful smash should cost HP once even if another object was hit recently; review the existing hazard cooldown separately. Decide whether the final smash awards points before ending at zero HP (recommend yes). All these detailed rules and rates require approval and playtesting.
