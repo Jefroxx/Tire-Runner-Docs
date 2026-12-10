@@ -13,6 +13,7 @@ Newest first. Say whether each change was tested.
 
 | Date | Area | Change | Tested |
 | --- | --- | --- | --- |
+| 2026-12-10 | Phase 4.5.4 fix | Owner recording showed a flashing line across the full width at a floor join. Visible ground pieces now overlap only downhill, so no raised edge faces the camera | Not yet |
 | 2026-12-10 | Phase 4.5.4 fix | Owner screenshot showed a dark line across the road at crests: the raised road paint. Road and ground surfaces are now tiles flush with each other over an invisible floor; collision unchanged | Not yet |
 | 2026-12-10 | Phase 4.5.4 fix | Owner tested: bouncing stopped. Flickering black lines at floor joins remained; ground pieces now overlap by 0.06 studs to close hairline cracks | Bounce yes; lines not yet |
 | 2026-12-10 | Phase 4.5.4 fix | Likely cause, not yet confirmed: tire catching on floor joins. Flat ground is one piece again, shorter pieces only where it bends, tire collision shape changed from cylinder to ball, ground shadows off, road paint made to lie flat on bumpy bends | Not yet |
