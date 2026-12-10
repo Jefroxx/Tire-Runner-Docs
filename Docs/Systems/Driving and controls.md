@@ -33,3 +33,7 @@ Open: [speed cap against upgrades, and a brake limit](../Open%20questions.md).
 ### Playtest questions
 
 Can a new player understand the controls in one run? Does braking make a meaningful positioning difference? Does a skilled player maintain momentum without sacrificing reasonable control? Are impacts and recovery predictable? Do not change the baseline tuning until the owner approves a test candidate.
+
+## Approved speed design direction
+
+Speed progression trades greater momentum and potential scoring opportunities for shorter reaction windows and more demanding control. Other tire stats should complement speed rather than making speed automatically superior. Higher-speed jump reach and impact force are candidate gameplay benefits requiring Studio validation; speed-dependent collision damage remains a proposal. The existing 125 studs/s cap remains the baseline, with the final upgraded cap unresolved. Track reachability and warning distances must be validated before raising speed.
