@@ -38,3 +38,7 @@ These questions do not change the current phase or authorize implementation.
 - [ ] Confirm combo resets only on hazard damage and expiry, not ordinary wear or successful smashes.
 - [ ] Confirm each smash charges HP independently of hazard hit cooldown, and whether a final smash at zero HP still scores.
 - [ ] Determine how later durability upgrades affect maximum HP and wear rate.
+
+- [x] Include rare repair pickups that require effort to collect.
+- [ ] Approve repair restoration, minimum spacing and collection rules (candidate: 10 HP, at most one opportunity per 1,500 studs, direct contact and immediate use).
+- [ ] Determine repair pickup introduction phase and balance against higher-tier wear resistance.
