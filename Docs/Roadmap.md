@@ -83,4 +83,4 @@ Status: Not started, In progress or Done.
 
 - **Run length:** with the current speed build-up, a starter tire with no hits should last about 33 s over 2,000 studs (calculated, not measured). That is at the low end of the 30–60 s target, and hits shorten it. The 125 studs/s cap is only reached at 4,000 studs, beyond a starter tire's reach.
 - **Not scheduled:** curved roads, off-road ground, surfaces, bumps, branches and biomes are approved directions but belong to no roadmap phase yet. The prototype track is straight, so its edge is both the road edge and the fall edge.
-- **Needed before Phase 3:** what touching a breakable below 25 studs/s does, how much hazards slow the tire, and approval of the smash HP costs as test values.
+- **Needed before Phase 3:** what touching a breakable below 25 studs/s does, how much hazards slow the tire. The owner has given the smash HP costs (2 / 4 / 7) as test values, not final ones.
