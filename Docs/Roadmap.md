@@ -71,6 +71,7 @@ Approved 2026-12-10. One milestone at a time, each tested in Studio.
 - [ ] Leaving the road does not end the run; falling off the ground does
 - [ ] Surface-dependent rolling wear (road and grass built; dirt, gravel, rocky configured)
 - [ ] HUD shows surface and wear multiplier
+- [ ] Off-road boulders: avoidable, with a way back to the road; road stays the better scoring route
 - [ ] Recycling, distance, rebasing, fall detection and restart still work
 
 ### 4.5.2 Gentle curves
@@ -123,6 +124,7 @@ Approved 2026-12-10. One milestone at a time, each tested in Studio.
 
 ### Raised by Phase 4.5.1
 
-- **Grass is a safe bypass.** Obstacles and repairs are only on the road, and grass costs 1.25 HP more per 100 studs, while one boulder costs 30 HP. Staying on the grass avoids all danger (about 1,600 studs on a starter tire), at the price of smash score. Decide whether the shoulders need hazards, or a higher cost.
+- **Grass bypass, being tested:** the owner chose natural hazards over higher grass wear. Boulders now sit off-road at 40% of the road's obstacle density (approved range 30–50%), grass stays 1.25x. Trees, stumps, shrubs, branches and small rocks are planned later.
+- **Check the balance:** because only a quarter of road obstacles are hazards, 40% of *all* road obstacles gives the shoulders more hazards than the road (about 16 against 10 per 1,000 studs over the same area, calculated). Road breakables still cost HP when smashed but earn score.
 - **Resistance on extra wear** is still undecided. For now it reduces the whole multiplied wear (the starter tire has none, so nothing changes yet).
 - **Wear is measured on forward distance,** and a tire in the air is charged for the ground below it. Revisit with curves.

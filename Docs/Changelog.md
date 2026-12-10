@@ -13,6 +13,7 @@ Newest first. Say whether each change was tested.
 
 | Date | Area | Change | Tested |
 | --- | --- | --- | --- |
+| 2026-12-10 | Phase 4.5.1 | Off-road boulders added to stop grass being a safe bypass (owner request). Density 40% of the road's obstacles per area (test value, `ShoulderDensity`), at most one per shoulder per row, none on the road. Grass wear unchanged at 1.25x. Placement rules pass automated tests | Not yet |
 | 2026-12-10 | Phase 4.5.1 | Playable ground widened to 140 studs: 70-stud road plus 35-stud grass shoulders, red lines at the fall edge. Wear multiplied by surface (road 1.0, grass 1.25; dirt, gravel, rocky configured only). HUD shows surface and multiplier. Obstacles and repairs stay on the road. Road still straight. Wear rules pass automated tests | Not yet |
 | 2026-12-10 | Environment design | Approved Phase 4.5 prototype scope, initial road and shoulder dimensions, manual curves and surface wear multipliers; development scheduling and Studio validation pending | n/a |
 | 2026-12-10 | Phase 4 design | Confirmed fatal smash scoring and combo reset rules | n/a |

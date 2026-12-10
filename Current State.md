@@ -20,6 +20,7 @@ verified: false
 - **[Verified]** Obstacles and impacts: positive play test (2026-12-10); low-speed bump and back-to-back hazards not separately confirmed.
 
 ## Built but untested
+- **[Experimental]** Off-road boulders (`ShoulderLayout`, `ObstacleSpawner`), untested in Studio; placement passes `tests/ShoulderLayout.spec.luau`.
 - **[Experimental]** Wider terrain, surface wear and surface readout (`ChunkManager`, `RunRules.advance`), untested in Studio.
 - **[Assumption]** Phase 1 passes stylua, selene, luau-lsp and rojo build.
 - **[Experimental]** Batch combo rule, progress readout and floating points (`RunRules.smashAll`, `RunHud`), untested in Studio.

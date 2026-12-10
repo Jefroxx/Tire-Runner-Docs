@@ -10,7 +10,7 @@ verified: false
 # Next Tasks
 
 ## Now
-- [ ] Test Phase 4.5.1 (and the combo refinement) — done when: user accepts them
+- [ ] Test Phase 4.5.1 with off-road boulders (and the combo refinement) — done when: user accepts them
 - [ ] Then 4.5.2 gentle curves
 
 ## Later
