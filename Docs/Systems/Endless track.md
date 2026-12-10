@@ -70,3 +70,7 @@ The main road is the generally superior default route: lower rolling wear, more 
 ## Phase 4.5.2 — approved gentle road geometry
 
 Keep the overall landscape straight and 140 studs wide, with a 70-stud road whose center can wander up to 20 studs either side of the landscape center. Shoulders therefore vary between 15 and 55 studs. Use gentle, continuous road transitions; the proposed 5-degree maximum heading deviation is an initial test value. Preserve manual steering and existing downhill direction. Place hazards according to actual local shoulder widths, tire clearance and reachable re-entry; narrow shoulders must not become traps. The owner reports that current curves are small changes in road direction and accepts this initial approach. Larger curves involving the entire landscape, variable widths and more complex elevation remain later development. Specific Studio acceptance checks remain development-owned.
+
+## Phase 4.5.3 — surface prototype accepted
+
+Owner reports the multiple-surface prototype feels good in Studio. Development roadmap records acceptance of all five surface types, independent continuous shoulder stretches, HUD/wear, unchanged steering and recycling/rebasing/restart. Retain current implementation as baseline; next proposed milestone is gentle vertical terrain geometry. Specific bump dimensions and layouts are not yet approved.
