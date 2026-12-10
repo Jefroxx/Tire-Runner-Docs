@@ -32,3 +32,7 @@ The baseline warning is 1.5 seconds; at the documented 16 studs/s maximum latera
 - Master: mixed patterns with advance warning and a meaningful decision between safety and combo opportunities.
 
 No fixed distance thresholds, new biome rules or generator implementation are approved by this proposal.
+
+## Repair encounter placement
+
+Approved direction: repair opportunities are rare and require deliberate player effort. Proposed placement rules: optional precision routes with advance visibility, reachable gaps and a safe bypass; never require unavoidable damage to collect a repair. Use the [repair pickup design](../Content/Obstacles.md#repair-pickups) for proposed spacing and restoration. Validate reachability against actual steering and speed, not just the minimum warning time.
