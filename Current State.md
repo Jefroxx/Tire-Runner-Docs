@@ -10,7 +10,7 @@ verified: false
 # Current State
 
 **Phase:** 4.5.3
-**Focus:** multiple terrain surfaces, PC first
+**Focus:** 4.5.3 accepted; waiting for the next milestone
 
 ## Working (and how it was verified)
 - **[Verified]** Driving (speed, brake, steering, jump, bounce), animation and camera accepted by the user in Studio (2026-12-10).
@@ -23,8 +23,9 @@ verified: false
 
 - **[Verified]** Curved road, including rebasing, accepted by the user (2026-12-10).
 
+- **[Verified]** Dirt, gravel and rocky surfaces accepted by the user (2026-12-10).
+
 ## Built but untested
-- **[Experimental]** Dirt, gravel and rocky surfaces (`SurfaceLayout`, `ChunkManager`), untested in Studio; layout and wear tests pass.
 - **[Assumption]** Phase 1 passes stylua, selene, luau-lsp and rojo build.
 - **[Experimental]** Batch combo rule, progress readout and floating points (`RunRules.smashAll`, `RunHud`), untested in Studio.
 - **[Assumption]** Run loop, HUD and results: owner played them; restart and death cases not individually confirmed.

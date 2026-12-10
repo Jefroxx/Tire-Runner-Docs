@@ -19,7 +19,7 @@ One phase at a time, tested in Studio before the next starts. Phases 1–4 are t
 | 2 Endless track | Done | Accepted 2026-12-10; rebasing tried at a shortened 1,500 studs, not yet at 10,000 |
 | 3 Obstacles | Done | Owner play test 2026-12-10: feels good. Not separately confirmed: low-speed bump (T key), two hazards within 0.6 s |
 | 4 Run loop | In progress | Loop played by the owner; combo refinement waiting for a test. Restart and death cases not individually confirmed |
-| 4.5 Environmental gameplay | In progress | 4.5.1 and 4.5.2 accepted; 4.5.3 written, waiting for a Studio test |
+| 4.5 Environmental gameplay | 4.5.1–4.5.3 accepted | Curved ground and more complex terrain come in a later, unscheduled milestone |
 | 5 Progression | Not started | |
 | 6 Content | Not started | |
 | 7 Polish | Not started | |
@@ -82,10 +82,10 @@ Approved 2026-12-10. One milestone at a time, each tested in Studio.
 
 ### 4.5.3 Multiple terrain surfaces
 
-- [ ] Dirt, gravel and rocky stretches beside the road, each side separate, continuous across chunks
-- [ ] HUD and rolling wear correct on all five surfaces
-- [ ] No change to friction, speed or steering
-- [ ] Recycling, rebasing and restart still work
+- [x] Dirt, gravel and rocky stretches beside the road, each side separate, continuous across chunks
+- [x] HUD and rolling wear correct on all five surfaces
+- [x] No change to friction, speed or steering
+- [x] Recycling, rebasing and restart still work
 
 ## Phase 5: Progression
 
