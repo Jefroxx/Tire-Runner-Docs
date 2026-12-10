@@ -11,6 +11,7 @@ verified: false
 
 **Pitch:** Endless downhill tire runner.
 **Source repo:** the `Roblox Tires` project folder (authoritative)
+**Website:** https://jefroxx.github.io/Tire-Runner-Docs/ (publishes `Docs/` only; redeploys on every change to GitHub `main`)
 **Run / check:** `rojo serve` · `rojo build -o build/test.rbxl` · `stylua src` · `selene src` · luau-lsp (see repo CLAUDE.md)
 
 ## Always
