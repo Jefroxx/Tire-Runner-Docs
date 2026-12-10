@@ -36,3 +36,36 @@ Equip tire → countdown → roll, dodge, smash, collect → crash or run out of
 ## Scope
 
 Phases 1–4 are the MVP. Phases 5–8 come after the core is fun. See the [roadmap](../Roadmap.md).
+
+
+## Player experience
+
+The intended experience is a short, repeatable downhill run in which the player controls the tire itself. Forward motion is automatic; the challenge is choosing where to steer, when to jump or brake, and which objects are worth smashing. The player should feel increasingly skilled at reading the terrain rather than simply surviving higher speeds.
+
+## Design scope and status
+
+| Area | Current design baseline |
+| --- | --- |
+| Movement | Free steering, automatic rolling, jump and brake |
+| Track | Endless downhill corridor with a reachable route |
+| Challenge | Breakables reward points; solid hazards damage durability |
+| Run results | Distance, smash score, combo and durability determine the run experience |
+| Progression | Cash, tire unlocks and upgrades (Phase 5) |
+| Presentation | Placeholder Parts first; final art style remains open |
+
+The MVP is the playable movement-to-results loop (Phases 1–4), not the complete progression, lobby or monetization experience. Design specifications are not evidence of implementation or Studio acceptance.
+
+## Proposed experience direction — awaiting approval
+
+- A walkable mountain-top lobby with a physical launch area, rather than a menu-only entry point. This is intended for the later lobby phase; it does not expand the MVP.
+- Readable arcade-style environments where breakables, dangerous hazards and safe routes are distinguishable at a glance.
+- Fast replay with minimal interruption between runs.
+
+## Design references
+
+- [Driving and controls](../Systems/Driving%20and%20controls.md)
+- [Endless track](../Systems/Endless%20track.md)
+- [Obstacles and model requirements](../Content/Obstacles.md)
+- [Run loop and scoring](../Systems/Run%20loop%20and%20scoring.md)
+- [Progression](../Systems/Progression.md)
+- [Open design questions](../Open%20questions.md)
