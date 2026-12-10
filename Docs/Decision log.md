@@ -13,6 +13,7 @@ Newest first.
 
 | Date | Decision | Why |
 | --- | --- | --- |
+| 2026-12-10 | Distance-based terrain evolution using biome, terrain behavior and encounter overlays | Owner approved varied terrain throughout longer runs; individual effects, order and thresholds remain open |
 | 2026-12-10 | Rare repair pickups require deliberate player effort to collect | Owner approved scarce, skill-earned recovery; exact tuning and placement rules remain proposals |
 | 2026-12-10 | Typical starter-tire runs target 30–60 seconds of active gameplay | Owner approved quick arcade runs; not a hard timer, wear tuning remains open |
 | 2026-12-10 | Physics-based movement plus exaggerated arcade destruction (Option C) | Owner approved physical handling with satisfying arcade impacts |
