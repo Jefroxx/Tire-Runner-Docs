@@ -13,6 +13,8 @@ Newest first.
 
 | Date | Decision | Why |
 | --- | --- | --- |
+| 2026-12-10 | Physics-based movement plus exaggerated arcade destruction (Option C) | Owner approved physical handling with satisfying arcade impacts |
+| 2026-12-10 | Rolling naturally reduces tire HP and successful destruction also costs HP | Owner wants finite runs and meaningful progression; exact rates remain open |
 | 2026-12-10 | The tire stays on the ground and moves sideways only by turning gradually | Sliding sideways looked like floating |
 | 2026-12-10 | Driving should feel like a heavy tire on a slope: gradual speed, gentle brake, heavier steering, big landing bounce | Play test: brake too strong, steering too quick. Replaces the GDD's 65% brake |
 | 2026-12-01 | The client drives its own tire; the server checks speed and position | Steering felt unresponsive with server-owned physics |
