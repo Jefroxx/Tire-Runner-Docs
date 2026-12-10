@@ -65,3 +65,25 @@ These are design proposals, not a request to change the current spawner. Avoid p
 - [ ] Scale reviewed against the actual tire and track in Studio.
 - [ ] Breakable intact and impact visuals are distinguishable.
 - [ ] No extra gameplay behavior inferred from cosmetic debris.
+
+## Repair pickups
+
+**Approved:** rare, effort-based tire repair pickups. Collection must reward deliberate maneuvering rather than automatic travel or luck alone.
+
+### Proposed tuning and behavior — pending approval
+
+| Property | Candidate |
+| --- | --- |
+| Restoration | 10 HP, capped at maximum tire HP |
+| Availability | At most one opportunity per 1,500 studs; not guaranteed |
+| Collection | Direct contact during an active run; consumed once |
+| Storage | None; instant restoration |
+| Combo | No multiplier increase or reset |
+
+Place pickups on optional, clearly visible precision routes. Example: steer through a narrow but reachable gap between hazards, or choose a longer lateral approach that requires early positioning. Missing the pickup must leave a viable safe route. Do not require taking guaranteed damage. No automatic regeneration or post-death revival from pickups.
+
+At the proposed wear of 2 HP per 100 studs, 10 HP buys 500 studs (about 6.7 seconds at an illustrative 75 studs/s). A 1,500-stud minimum spacing would consume at least 30 HP in rolling wear between opportunities, before impact damage. Revisit spacing and restoration for future upgraded tires; avoid net-positive durability loops. These numerical settings are not approved or tested.
+
+### Proposed asset brief
+
+TR-PUP-001: tire repair kit, one readable base model with a distinct repair symbol (e.g. wrench and tire patch), optional subtle glow and collection effect. Must read differently from coins and hazards at speed. Final art style and scale pending. No asset completion claimed.
