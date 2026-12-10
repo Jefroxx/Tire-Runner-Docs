@@ -14,8 +14,18 @@ Tick a question once it is decided, and record the answer in the [Decision log](
 - [ ] **Game name:** the GDD title is "Roll a Tire Down an Infinite Hill!" but the file says "Infinite Tire Runner". Put off for now.
 - [ ] **Speed cap against upgrades:** speed upgrades and fast tires push past 125 studs/s. Do we cap final speed so the 1.5 s warning still holds?
 - [ ] **Brake:** no limit is set on how long brake can be held (the GDD says "avoid indefinite stopping"). Time limit or cooldown?
-- [ ] **Art style:** classic Roblox Parts look (like Project M) or the GDD's colorful low-poly? Placeholder Parts until then.
+- [ ] **Art style:** classic Roblox Parts look or the GDD's colorful low-poly? Placeholder Parts until then.
 
 ## Design workflow
 
 New design proposals remain open until approved by the project owner. Approval does not imply implementation or successful Studio testing.
+
+
+## Design decisions to prioritize
+
+- [ ] **Player entry:** approve a walkable mountain-top lobby and physical launch area for the later lobby phase, or choose another entry experience?
+- [ ] **Obstacle readability:** approve a consistent visual language for breakables and solid hazards before final models are made?
+- [ ] **Low-speed impacts:** what happens when the tire contacts a breakable below its 25 studs/s smash threshold?
+- [ ] **Model direction:** approve the base obstacle model briefs, then establish scale using the actual tire and track before producing variants?
+
+These questions do not change the current phase or authorize implementation.
