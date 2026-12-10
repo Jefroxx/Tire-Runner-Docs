@@ -37,3 +37,7 @@ Can a new player understand the controls in one run? Does braking make a meaning
 ## Approved speed design direction
 
 Speed progression trades greater momentum and potential scoring opportunities for shorter reaction windows and more demanding control. Other tire stats should complement speed rather than making speed automatically superior. Higher-speed jump reach and impact force are candidate gameplay benefits requiring Studio validation; speed-dependent collision damage remains a proposal. The existing 125 studs/s cap remains the baseline, with the final upgraded cap unresolved. Track reachability and warning distances must be validated before raising speed.
+
+## Handling, grip and off-road direction
+
+Handling and grip are separate stats: handling describes steering response, while grip describes the tire's ability to maintain traction on varying surfaces. Players can leave the main road and steer over traversable surrounding terrain at increased wear cost. Grip may reduce surface-induced sliding or drag; exact effects and steering curves remain proposals. Preserve free steering and no-air-steering baseline; validate curved routes against actual movement before changing controls.
