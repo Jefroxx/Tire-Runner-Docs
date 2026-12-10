@@ -13,6 +13,7 @@ Newest first. Say whether each change was tested.
 
 | Date | Area | Change | Tested |
 | --- | --- | --- | --- |
+| 2026-12-10 | Core design | Approved typical starter run target of 30–60 seconds; revised proposed wear rate and added proposed later progression durations | n/a |
 | 2026-12-10 | Core design | Owner approved physics plus arcade destruction, passive rolling wear and smash HP costs; candidate tuning and combo exceptions documented as proposals | n/a |
 | 2026-12-10 | Core design | Added pending proposals for momentum, braking, speed cap, reachable encounters, combo scoring and run feedback; baseline unchanged | n/a |
 | 2026-12-10 | Design docs | Expanded player experience, MVP scope, obstacle model briefs and open design questions; no gameplay tuning or implementation changes | n/a |
