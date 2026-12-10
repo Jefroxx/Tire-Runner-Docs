@@ -82,7 +82,7 @@ These are design proposals, not a request to change the current spawner. Avoid p
 
 Place pickups on optional, clearly visible precision routes. Example: steer through a narrow but reachable gap between hazards, or choose a longer lateral approach that requires early positioning. Missing the pickup must leave a viable safe route. Do not require taking guaranteed damage. No automatic regeneration or post-death revival from pickups.
 
-At the proposed wear of 2 HP per 100 studs, 10 HP buys 500 studs (about 6.7 seconds at an illustrative 75 studs/s). A 1,500-stud minimum spacing would consume at least 30 HP in rolling wear between opportunities, before impact damage. Revisit spacing and restoration for future upgraded tires; avoid net-positive durability loops. These numerical settings are not approved or tested.
+At the approved base wear of 5 HP per 100 studs and zero resistance, a proposed 10 HP repair buys 200 studs (about 2.7 seconds at an illustrative 75 studs/s). A proposed 1,500-stud minimum spacing consumes 75 HP in rolling wear between opportunities, before impact damage. Revisit spacing and restoration for future upgraded tires; avoid net-positive durability loops. These numerical settings are not approved or tested.
 
 ### Proposed asset brief
 
@@ -90,4 +90,4 @@ TR-PUP-001: tire repair kit, one readable base model with a distinct repair symb
 
 ### HP scale review — pending
 
-The 200 starter HP candidate is withdrawn; retain the 100 HP starter baseline. Latest proposed wear is 3 HP per 100 studs. Candidate smash costs: cone 2 HP, crate 4 HP, fence 7 HP. Existing hazard defaults remain boulder 30 HP and wall 50 HP. Candidate repair stays 10 HP, restoring about 333 studs at zero resistance. At the candidate 1,500-stud minimum spacing, base wear consumes 45 HP; review spacing and restoration at maximum resistance. Earlier balance examples are historical, not current candidates. No new numerical tuning is approved.
+The 200 starter HP candidate is withdrawn; retain the 100 HP starter baseline. Approved base wear is 5 HP per 100 studs. Candidate smash costs: cone 2 HP, crate 4 HP, fence 7 HP. Existing hazard defaults remain boulder 30 HP and wall 50 HP. Candidate repair stays 10 HP, restoring 200 studs at zero resistance. At the candidate 1,500-stud minimum spacing, base wear consumes 75 HP; review spacing and restoration at maximum resistance. Earlier balance examples are historical, not current candidates. Impact and repair numerical tuning remains unapproved.
