@@ -35,12 +35,13 @@ Compare a cautious run with a skilled destruction-focused run at similar distanc
 ## Approved durability mechanics
 
 - The track remains endless, but rolling naturally consumes tire HP even without collisions.
+- Approved target: a typical starter-tire run lasts 30–60 seconds of active gameplay, excluding countdown and results. This is a balance target, not a hard timer; skilled players can exceed it.
 - Successful destruction consumes tire HP in exchange for score and combo opportunities.
 - Solid hazards continue to deal damage. Zero HP or falling off ends the run.
 - Physics-based handling combined with exaggerated arcade destruction is the approved gameplay direction.
 
 ## Proposed initial tuning — not approved or tested
 
-Use distance-based wear as the first candidate: 1 HP per 100 studs traveled (100 HP gives a theoretical 10,000-stud collision-free run). Starting HP remains 100. Example smash costs: cone 1 HP, crate 3 HP, fence 5 HP. Existing hazard defaults remain 30 and 50 HP.
+Use distance-based wear as a candidate. Revise the earlier 1 HP per 100 studs candidate to 2 HP per 100 studs for initial discussion (100 HP gives 5,000 studs without impacts). At an illustrative average speed of 75 studs/s, this is about 67 seconds without impacts or 40–53 seconds if 20–40 HP is spent on impacts. Actual speed and collision frequency must be measured; the rate is not approved or tested. Starting HP remains 100. Example smash costs: cone 1 HP, crate 3 HP, fence 5 HP. Existing hazard defaults remain 30 and 50 HP.
 
 Apply passive wear only during active movement in a run. Suggested scoring clarification: wear and successful smash damage do not reset combo; hazard damage and the existing four-second expiry do. Each successful smash should cost HP once even if another object was hit recently; review the existing hazard cooldown separately. Decide whether the final smash awards points before ending at zero HP (recommend yes). All these detailed rules and rates require approval and playtesting.
