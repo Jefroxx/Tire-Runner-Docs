@@ -97,3 +97,9 @@ These questions do not change the current phase or authorize implementation.
 - [x] Phase 4.5 before permanent progression: 70-stud road, 35-stud shoulders each side, 140 studs total, existing 250-stud chunks, gentle manual curves and temporary Parts.
 - [x] Initial surface wear multipliers: road 1.0, grass 1.25, dirt/gravel 1.5, rocky ground 2.0.
 - [ ] Validate prototype geometry, surface wear, re-entry and reachability in Studio; coordinate roadmap sequencing with development.
+
+## Off-road bypass balance
+
+- [x] Main road is the preferred default; off-road is a situational evasion or shortcut option, not a permanent safe bypass.
+- [x] Retain 1.25× grass wear and introduce sparse existing boulders on off-road ground for initial testing; approximately 30–50% of road obstacle density per comparable area, with most destructibles on the road.
+- [ ] Validate off-road hazard density, avoidance and re-entry; adjust only after playtesting. Future natural obstacle roster and exact values remain open.
