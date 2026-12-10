@@ -51,3 +51,7 @@ Apply passive wear only during active movement in a run. Suggested scoring clari
 ## Approved damage-source distinction
 
 Wear resistance affects passive rolling wear; impact resistance affects successful smash damage and solid hazard damage. Neither prevents the run ending when the tire falls off the hill. See [Progression](Progression.md) for the proposed impact resistance curve. Exact collision costs and combo reset rules remain pending.
+
+## Off-road wear
+
+Approved: traversing off-road terrain increases rolling wear relative to the normal main route. Leaving the road does not itself end a run. Proposed formula: effective wear = 5 HP per 100 studs × surface wear multiplier × (1 − effective wear resistance). Candidate multipliers: normal route 1.0, grass 1.25, dirt/gravel 1.5, rough rock 2.0. Surface multipliers and application of resistance to the extra wear remain pending approval. For curved and branching routes, propose measuring actual grounded travel for wear, while keeping forward downhill progress for distance scoring and biome gates; validate against jumping exploits and path geometry. No changes to approved base HP or wear.
