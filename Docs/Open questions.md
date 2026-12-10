@@ -78,7 +78,7 @@ These questions do not change the current phase or authorize implementation.
 
 - [x] Include traversable off-road areas with increased rolling wear, rather than restricting runs to a straight road.
 - [x] Keep handling and grip distinct: steering response versus terrain traction.
-- [ ] Approve surface wear multipliers, grip and wear resistance interactions, and how wear distance is measured on curved routes.
+- [ ] Determine grip and wear resistance interactions and how wear distance is measured on curved routes; initial surface multipliers approved.
 - [ ] Determine road curves, playable terrain widths, route re-entry, optional reward placement and the phase for expanding the prototype.
 
 ## Phase 3 collision tuning candidates
@@ -94,4 +94,6 @@ These questions do not change the current phase or authorize implementation.
 - [ ] Validate batch grouping, duplicate-contact protection, timer/reset behavior and HUD feedback in Studio. Owner reported Phase 4 completed; specific combo refinements remain unverified.
 
 - [x] Manual road following: player steers through curves; no automatic centerline following or forced return to road.
-- [ ] Confirm initial environmental prototype dimensions and surface wear values, and schedule environmental milestones before permanent progression.
+- [x] Phase 4.5 before permanent progression: 70-stud road, 35-stud shoulders each side, 140 studs total, existing 250-stud chunks, gentle manual curves and temporary Parts.
+- [x] Initial surface wear multipliers: road 1.0, grass 1.25, dirt/gravel 1.5, rocky ground 2.0.
+- [ ] Validate prototype geometry, surface wear, re-entry and reachability in Studio; coordinate roadmap sequencing with development.
