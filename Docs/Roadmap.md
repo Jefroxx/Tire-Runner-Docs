@@ -19,7 +19,7 @@ One phase at a time, tested in Studio before the next starts. Phases 1–4 are t
 | 2 Endless track | Done | Accepted 2026-12-10; rebasing tried at a shortened 1,500 studs, not yet at 10,000 |
 | 3 Obstacles | Done | Owner play test 2026-12-10: feels good. Not separately confirmed: low-speed bump (T key), two hazards within 0.6 s |
 | 4 Run loop | In progress | Loop played by the owner; combo refinement waiting for a test. Restart and death cases not individually confirmed |
-| 4.5 Environmental gameplay | 4.5.1–4.5.3 accepted | Curved ground and more complex terrain come in a later, unscheduled milestone |
+| 4.5 Environmental gameplay | In progress | 4.5.1–4.5.3 accepted; 4.5.4 written, waiting for a Studio test |
 | 5 Progression | Not started | |
 | 6 Content | Not started | |
 | 7 Polish | Not started | |
@@ -87,6 +87,13 @@ Approved 2026-12-10. One milestone at a time, each tested in Studio.
 - [x] No change to friction, speed or steering
 - [x] Recycling, rebasing and restart still work
 
+### 4.5.4 Bumps, dips and uneven terrain
+
+- [ ] Smooth transitions with no gaps, edges or launches
+- [ ] Road, surfaces, obstacles and repairs sit on the ground
+- [ ] No hazards just past crests; steering, jumping, bouncing and camera unchanged
+- [ ] Recycling, rebasing and restart still work
+
 ## Phase 5: Progression
 
 - [ ] Cash payout, coins, DataStore profile with retries
@@ -130,6 +137,14 @@ Approved 2026-12-10. One milestone at a time, each tested in Studio.
 | Impact resistance as a straight percentage | Experimental |
 
 **Impact grouping (development choice):** objects touched in the same server physics step are one impact. Two objects a few studs apart along the track count as two impacts, so the second can earn a higher multiplier.
+
+### Raised by Phase 4.5.4
+
+- **Bumps are rolling motion, not jumps.** Simulated: the tire stays on the ground over all approved shapes up to about 110 studs/s, reached near 3,250 studs. A starter run reaches about 85.
+- **At the 125 cap the largest bumps can cause brief hops.** Staying grounded there needs about 44 studs length for 2 high (maximum now 40) and 66 for 4 high (maximum now 60). Decide whether to lengthen them or keep the hops.
+- **Within a stretch, taller bumps are longer** (length at least 12 × height + 14, capped at the approved maximum).
+- **About 1 row in 5 has no hazards** because it is past a crest or in a dip (calculated), so road hazards are fewer and off-road boulders fall to roughly 32% of road density.
+- **Test values:** stretch mix 35% smooth, 20% small bumps, 15% large, 15% dips, 15% steep.
 
 ### Raised by Phase 4.5.3
 

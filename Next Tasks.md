@@ -10,7 +10,7 @@ verified: false
 # Next Tasks
 
 ## Now
-- [ ] Choose the next milestone (design approval needed)
+- [ ] Test Phase 4.5.4 terrain — done when: user accepts it
 - [ ] Confirm the combo refinement (progress readout, floating points)
 - [ ] Decide whether curves should force steering (see Roadmap)
 
