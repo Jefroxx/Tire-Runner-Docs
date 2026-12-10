@@ -10,7 +10,7 @@ verified: false
 # Tire Runner
 
 **Pitch:** Endless downhill tire runner.
-**Source repo:** `C:\Users\matto\Documents\Roblox Tires` (authoritative)
+**Source repo:** the `Roblox Tires` project folder (authoritative)
 **Run / check:** `rojo serve` · `rojo build -o build/test.rbxl` · `stylua src` · `selene src` · luau-lsp (see repo CLAUDE.md)
 
 ## Always
