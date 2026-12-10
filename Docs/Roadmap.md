@@ -19,6 +19,7 @@ One phase at a time, tested in Studio before the next starts. Phases 1–4 are t
 | 2 Endless track | Done | Accepted 2026-12-10; rebasing tried at a shortened 1,500 studs, not yet at 10,000 |
 | 3 Obstacles | Done | Owner play test 2026-12-10: feels good. Not separately confirmed: low-speed bump (T key), two hazards within 0.6 s |
 | 4 Run loop | In progress | Loop played by the owner; combo refinement waiting for a test. Restart and death cases not individually confirmed |
+| 4.5 Environmental gameplay | In progress | 4.5.1 written, waiting for a Studio test. Comes before permanent progression |
 | 5 Progression | Not started | |
 | 6 Content | Not started | |
 | 7 Polish | Not started | |
@@ -59,6 +60,22 @@ Status: Not started, In progress or Done.
 - [ ] Durability bar; death by damage or falling
 - [ ] Repair pickups, once their phase and values are confirmed
 - [ ] HUD and results screen; Roll Again with no double payout
+
+## Phase 4.5: Environmental gameplay
+
+Approved 2026-12-10. One milestone at a time, each tested in Studio.
+
+### 4.5.1 Wider playable terrain
+
+- [ ] 70-stud road with 35-stud traversable shoulders (140 studs total), 250-stud chunks
+- [ ] Leaving the road does not end the run; falling off the ground does
+- [ ] Surface-dependent rolling wear (road and grass built; dirt, gravel, rocky configured)
+- [ ] HUD shows surface and wear multiplier
+- [ ] Recycling, distance, rebasing, fall detection and restart still work
+
+### 4.5.2 Gentle curves
+
+- [ ] Gentle road curves followed by hand, with no automatic steering
 
 ## Phase 5: Progression
 
@@ -103,3 +120,9 @@ Status: Not started, In progress or Done.
 | Impact resistance as a straight percentage | Experimental |
 
 **Impact grouping (development choice):** objects touched in the same server physics step are one impact. Two objects a few studs apart along the track count as two impacts, so the second can earn a higher multiplier.
+
+### Raised by Phase 4.5.1
+
+- **Grass is a safe bypass.** Obstacles and repairs are only on the road, and grass costs 1.25 HP more per 100 studs, while one boulder costs 30 HP. Staying on the grass avoids all danger (about 1,600 studs on a starter tire), at the price of smash score. Decide whether the shoulders need hazards, or a higher cost.
+- **Resistance on extra wear** is still undecided. For now it reduces the whole multiplied wear (the starter tire has none, so nothing changes yet).
+- **Wear is measured on forward distance,** and a tire in the air is charged for the ground below it. Revisit with curves.

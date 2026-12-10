@@ -9,8 +9,8 @@ verified: false
 ---
 # Current State
 
-**Phase:** 4
-**Focus:** full run loop, PC first
+**Phase:** 4.5.1
+**Focus:** wider terrain and surface wear, PC first
 
 ## Working (and how it was verified)
 - **[Verified]** Driving (speed, brake, steering, jump, bounce), animation and camera accepted by the user in Studio (2026-12-10).
@@ -20,6 +20,7 @@ verified: false
 - **[Verified]** Obstacles and impacts: positive play test (2026-12-10); low-speed bump and back-to-back hazards not separately confirmed.
 
 ## Built but untested
+- **[Experimental]** Wider terrain, surface wear and surface readout (`ChunkManager`, `RunRules.advance`), untested in Studio.
 - **[Assumption]** Phase 1 passes stylua, selene, luau-lsp and rojo build.
 - **[Experimental]** Batch combo rule, progress readout and floating points (`RunRules.smashAll`, `RunHud`), untested in Studio.
 - **[Assumption]** Run loop, HUD and results: owner played them; restart and death cases not individually confirmed.

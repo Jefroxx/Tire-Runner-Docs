@@ -10,8 +10,8 @@ verified: false
 # Next Tasks
 
 ## Now
-- [ ] Test the combo refinement — done when: user accepts it
-- [ ] Then tick Phase 4 and review balance (run length, density, walls)
+- [ ] Test Phase 4.5.1 (and the combo refinement) — done when: user accepts them
+- [ ] Then 4.5.2 gentle curves
 
 ## Later
 - Decide game name and art style
