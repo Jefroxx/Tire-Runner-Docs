@@ -10,8 +10,8 @@ verified: false
 # Next Tasks
 
 ## Now
-- [ ] Play-test the full run loop — done when: user accepts it
-- [ ] Then commit Phase 4 and review balance (run length, density, walls)
+- [ ] Test the combo refinement — done when: user accepts it
+- [ ] Then tick Phase 4 and review balance (run length, density, walls)
 
 ## Later
 - Decide game name and art style

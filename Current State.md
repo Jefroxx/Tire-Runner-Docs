@@ -21,7 +21,8 @@ verified: false
 
 ## Built but untested
 - **[Assumption]** Phase 1 passes stylua, selene, luau-lsp and rojo build.
-- **[Experimental]** Run loop, HUD, results and repairs (`RunRules`, `TireMovementService`, `RunHud`, `ResultsScreen`), untested in Studio.
+- **[Experimental]** Batch combo rule, progress readout and floating points (`RunRules.smashAll`, `RunHud`), untested in Studio.
+- **[Assumption]** Run loop, HUD and results: owner played them; restart and death cases not individually confirmed.
 - **[Verified]** Run rules pass `tests/RunRules.spec.luau` (standalone Luau, 2026-12-10).
 - **[Assumption]** Client and server detect hits separately; a graze could show an effect without HP change, or the reverse.
 - Put off: mobile buttons and server speed check tests.

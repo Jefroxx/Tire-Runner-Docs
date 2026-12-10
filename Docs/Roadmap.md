@@ -18,7 +18,7 @@ One phase at a time, tested in Studio before the next starts. Phases 1–4 are t
 | 1 Movement | In progress | Driving and camera accepted 2026-12-10. Put off while PC comes first: mobile buttons, server speed check. Reduced-shake setting has no effect until impacts add shake (Phase 3) |
 | 2 Endless track | Done | Accepted 2026-12-10; rebasing tried at a shortened 1,500 studs, not yet at 10,000 |
 | 3 Obstacles | Done | Owner play test 2026-12-10: feels good. Not separately confirmed: low-speed bump (T key), two hazards within 0.6 s |
-| 4 Run loop | In progress | Written, waiting for a Studio play test of the full loop |
+| 4 Run loop | In progress | Loop played by the owner; combo refinement waiting for a test. Restart and death cases not individually confirmed |
 | 5 Progression | Not started | |
 | 6 Content | Not started | |
 | 7 Polish | Not started | |
@@ -94,9 +94,12 @@ Status: Not started, In progress or Done.
 | 100 starter HP, 5 HP wear per 100 studs | Approved design |
 | Wear resistance reduces rolling wear only; impact resistance reduces smash and hazard damage | Approved direction (both 0 on the starter tire) |
 | Rare, effort-based repair pickups | Approved direction |
-| 1 point per 10 studs; multiplier on smash points only | Experimental |
-| Combo +1 every 3 smashes, cap x10, 4 s window; reset by hazards, not by wear or smash damage | Experimental |
+| Multiplier on smash points only | Approved |
+| 1 point per 10 studs | Experimental |
+| Combo +1 every 3 destroyed objects, cap x10, 4 s window; reset by hazard contact, not by wear or smash damage; simultaneous objects score at the pre-impact multiplier | Approved |
 | A smash that empties the tire still scores | Experimental |
 | Smash HP 2 / 4 / 7, boulder 30, wall 50, hazard cooldown 0.6 s | Experimental |
 | Repair +10 HP; first after 800 studs, 1,500 apart, not guaranteed, between two boulders | Experimental |
 | Impact resistance as a straight percentage | Experimental |
+
+**Impact grouping (development choice):** objects touched in the same server physics step are one impact. Two objects a few studs apart along the track count as two impacts, so the second can earn a higher multiplier.
