@@ -53,8 +53,24 @@ Breakable-heavy, hazard-heavy, repair challenge, coin route, and mixed risk/rewa
 
 ### Proposed progression bands
 
-Intro: forgiving foothills and smooth slopes. Intermediate: forest, bumps, rock and mud. Advanced: snow, canyon, banked and narrow paths. Extreme: alpine, cliffside and dramatic later themes. Exact order and distance gates are open. A new terrain should appear before it is required in a demanding encounter. Starter runs should experience noticeable variety within the approved 30–60 second target; test transition timing rather than assuming a fixed distance.
+Intro: forgiving foothills and smooth slopes. Intermediate: forest, bumps, rock and mud. Advanced: snow, canyon, banked and narrow paths. Extreme: alpine, cliffside and dramatic later themes. Hybrid selection is approved: start in Grassy Foothills, then vary biome choices from distance-gated pools. Specific pool membership and distance gates remain open. A new terrain should appear before it is required in a demanding encounter. Starter runs should experience noticeable variety within the approved 30–60 second target; test transition timing rather than assuming a fixed distance.
 
 ### Production notes
 
 Start with reusable smooth segments and transition pieces, then add terrain variants and biome props in batches. Confirm scale, camera readability, collision feel and seamless joins in Studio. These requirements are design briefs, not claims that models exist. Final art direction remains open. Do not expand the current MVP or bypass phase acceptance based on this catalog.
+
+### Candidate hybrid biome schedule
+
+These illustrative distances and pools are proposed for eventual content balancing, not implementation requirements. At an illustrative average speed of 75 studs/s, 1,500 studs takes about 20 seconds; a typical starter run of 30–60 seconds may reach the intermediate band and potentially the start of the advanced band. Actual speeds and durability losses vary.
+
+| Forward distance | Band | Candidate eligible biome pool |
+| --- | --- | --- |
+| 0–1,500 studs | Intro | Grassy Foothills (fixed opening) |
+| 1,500–4,000 studs | Intermediate | Pine Forest, Rocky Mountain Pass, Muddy Trail |
+| 4,000–8,000 studs | Advanced | Canyon, Snow Mountain, Construction Zone |
+| 8,000–15,000 studs | Expert | Cliffside Road, Alpine Ridge |
+| 15,000+ studs | Extreme / future | Volcanic Zone, Fantasy Highlands, compatible expert biomes |
+
+Distance bands are eligibility thresholds, not forced instantaneous swaps. A transition may wait for a safe, compatible segment boundary. Candidate rule: retain occasional easier stretches for pacing and choose a different compatible biome at transitions when possible. Avoid selecting a theme whose terrain effects or models are not yet validated. If a pool is unavailable, continue with tested content rather than introducing an untested hazard.
+
+Example possible runs (illustrative): Foothills → Forest → Snow → Alpine; Foothills → Mud → Canyon → Cliffside; Foothills → Rocky Pass → Construction → Alpine. No fixed sequence beyond the opening is required. Do not assume that later distance bands are reachable with the starter tire; validate against progression, wear and track capacity.
