@@ -10,8 +10,9 @@ verified: false
 # Next Tasks
 
 ## Now
-- [ ] Test Phase 4.5.1 with off-road boulders (and the combo refinement) — done when: user accepts them
-- [ ] Then 4.5.2 gentle curves
+- [ ] Test Phase 4.5.2 curves — done when: user accepts it
+- [ ] Confirm the combo refinement (progress readout, floating points)
+- [ ] Decide whether curves should force steering (see Roadmap)
 
 ## Later
 - Decide game name and art style

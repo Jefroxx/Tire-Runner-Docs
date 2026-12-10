@@ -13,6 +13,8 @@ Newest first. Say whether each change was tested.
 
 | Date | Area | Change | Tested |
 | --- | --- | --- | --- |
+| 2026-12-10 | Phase 4.5.2 | Road now winds across the straight 140-stud ground: straight start (500 studs), left and right curves up to 5° over 250–500 studs, straight recovery sections, centre within 20 studs of the middle. Road obstacles, repairs and surface detection follow it; off-road boulders stay off it; shoulders vary 15–55 studs. Steering stays manual. Automated shape and placement tests pass | Not yet |
+| 2026-12-10 | Phase 4.5.1 | Owner tested in Studio: grass traversal and falling, surface readout and wear, boulder and open stretches with no unavoidable hit, restart | Yes |
 | 2026-12-10 | Phase 4.5.1 | Off-road boulders now come in open and hazardous stretches (3–6 rows, 35% open, per side), with a 12-stud clear line through each shoulder. Overall density still 40% of road; grass wear 1.25x; no new obstacle types. All values in `GameConfig`. Automated placement tests pass | Not yet |
 | 2026-12-10 | Environment design | Approved road-first route balance and situational off-road evasion; retained grass wear and added sparse boulder placement test direction | n/a |
 | 2026-12-10 | Phase 4.5.1 | Off-road boulders added to stop grass being a safe bypass (owner request). Density 40% of the road's obstacles per area (test value, `ShoulderDensity`), at most one per shoulder per row, none on the road. Grass wear unchanged at 1.25x. Placement rules pass automated tests | Not yet |

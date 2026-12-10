@@ -19,7 +19,7 @@ One phase at a time, tested in Studio before the next starts. Phases 1–4 are t
 | 2 Endless track | Done | Accepted 2026-12-10; rebasing tried at a shortened 1,500 studs, not yet at 10,000 |
 | 3 Obstacles | Done | Owner play test 2026-12-10: feels good. Not separately confirmed: low-speed bump (T key), two hazards within 0.6 s |
 | 4 Run loop | In progress | Loop played by the owner; combo refinement waiting for a test. Restart and death cases not individually confirmed |
-| 4.5 Environmental gameplay | In progress | 4.5.1 written, waiting for a Studio test. Comes before permanent progression |
+| 4.5 Environmental gameplay | In progress | 4.5.1 accepted; 4.5.2 written, waiting for a Studio test |
 | 5 Progression | Not started | |
 | 6 Content | Not started | |
 | 7 Polish | Not started | |
@@ -67,16 +67,18 @@ Approved 2026-12-10. One milestone at a time, each tested in Studio.
 
 ### 4.5.1 Wider playable terrain
 
-- [ ] 70-stud road with 35-stud traversable shoulders (140 studs total), 250-stud chunks
-- [ ] Leaving the road does not end the run; falling off the ground does
-- [ ] Surface-dependent rolling wear (road and grass built; dirt, gravel, rocky configured)
-- [ ] HUD shows surface and wear multiplier
-- [ ] Off-road boulders: avoidable, with a way back to the road; road stays the better scoring route
+- [x] 70-stud road with 35-stud traversable shoulders (140 studs total), 250-stud chunks
+- [x] Leaving the road does not end the run; falling off the ground does
+- [x] Surface-dependent rolling wear (road and grass built; dirt, gravel, rocky configured)
+- [x] HUD shows surface and wear multiplier
+- [x] Off-road boulders: avoidable, with a way back to the road; road stays the better scoring route
 - [ ] Recycling, distance, rebasing, fall detection and restart still work
 
 ### 4.5.2 Gentle curves
 
 - [ ] Gentle road curves followed by hand, with no automatic steering
+- [ ] Obstacles, repairs and surface detection follow the road; boulders stay off it
+- [ ] Rebasing, distance, scoring, durability and restart still work
 
 ## Phase 5: Progression
 
@@ -121,6 +123,11 @@ Approved 2026-12-10. One milestone at a time, each tested in Studio.
 | Impact resistance as a straight percentage | Experimental |
 
 **Impact grouping (development choice):** objects touched in the same server physics step are one impact. Two objects a few studs apart along the track count as two impacts, so the second can earn a higher multiplier.
+
+### Raised by Phase 4.5.2
+
+- **Curves do not yet force steering.** The road is 70 wide and its centre moves at most 20 studs, so a tire that never steers from the middle stays on the road. Following the road only matters near its edges. Options to decide: a narrower road, or letting the ground bend with the road so it can travel further.
+- **Curve values are experimental:** 5°, 250–500 studs, straights 100–250 studs.
 
 ### Raised by Phase 4.5.1
 

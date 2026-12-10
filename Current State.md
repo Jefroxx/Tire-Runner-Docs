@@ -9,8 +9,8 @@ verified: false
 ---
 # Current State
 
-**Phase:** 4.5.1
-**Focus:** wider terrain and surface wear, PC first
+**Phase:** 4.5.2
+**Focus:** curved road and manual navigation, PC first
 
 ## Working (and how it was verified)
 - **[Verified]** Driving (speed, brake, steering, jump, bounce), animation and camera accepted by the user in Studio (2026-12-10).
@@ -19,9 +19,10 @@ verified: false
 
 - **[Verified]** Obstacles and impacts: positive play test (2026-12-10); low-speed bump and back-to-back hazards not separately confirmed.
 
+- **[Verified]** Wider terrain, surface wear and off-road boulders accepted by the user (2026-12-10).
+
 ## Built but untested
-- **[Experimental]** Off-road boulders in open and hazardous stretches (`ShoulderLayout`, `ObstacleSpawner`), untested in Studio; placement passes `tests/ShoulderLayout.spec.luau`.
-- **[Experimental]** Wider terrain, surface wear and surface readout (`ChunkManager`, `RunRules.advance`), untested in Studio.
+- **[Experimental]** Curved road (`RoadPath`, `ChunkManager`, `ObstacleSpawner`), untested in Studio; shape and placement tests pass.
 - **[Assumption]** Phase 1 passes stylua, selene, luau-lsp and rojo build.
 - **[Experimental]** Batch combo rule, progress readout and floating points (`RunRules.smashAll`, `RunHud`), untested in Studio.
 - **[Assumption]** Run loop, HUD and results: owner played them; restart and death cases not individually confirmed.
