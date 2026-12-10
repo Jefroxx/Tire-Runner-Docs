@@ -13,6 +13,7 @@ Newest first.
 
 | Date | Decision | Why |
 | --- | --- | --- |
+| 2026-12-10 | Base rolling wear is 5 HP per 100 studs; starter HP remains 100 | Owner approved higher wear without HP inflation; starter duration needs playtest validation |
 | 2026-12-10 | Keep 100 starter HP rather than increasing HP to offset higher wear | Owner rejected compensating HP inflation; revised wear and impact values remain proposals |
 | 2026-12-10 | Retain wear resistance as a tire stat and increase baseline rolling wear | Owner prefers meaningful wear resistance rather than removing the stat; exact numbers remain open |
 | 2026-12-10 | Hybrid biome progression: fixed grassy opening followed by variable distance-gated biome pools | Owner approved replay variety with predictable difficulty progression; specific gates and pools remain proposals |
