@@ -10,7 +10,8 @@ verified: false
 # Next Tasks
 
 ## Now
-- [ ] Test mobile buttons and the server speed check — done when: both seen working in Studio
+- [ ] Test the endless track in Studio — done when: user accepts it
+- [ ] Rebasing near 10,000 studs — done when: a run passes it with no visible jump
 
 ## Later
 - Decide game name and art style

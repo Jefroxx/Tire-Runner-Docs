@@ -15,8 +15,8 @@ One phase at a time, tested in Studio before the next starts. Phases 1–4 are t
 
 | Phase | Status | Notes |
 | --- | --- | --- |
-| 1 Movement | In progress | Driving and camera accepted 2026-12-10. Still to test: mobile buttons, server speed check. Reduced-shake setting has no effect until impacts add shake (Phase 3) |
-| 2 Endless track | Not started | |
+| 1 Movement | In progress | Driving and camera accepted 2026-12-10. Put off while PC comes first: mobile buttons, server speed check. Reduced-shake setting has no effect until impacts add shake (Phase 3) |
+| 2 Endless track | In progress | Pooled track written, waiting for a Studio test; rebasing still to do |
 | 3 Obstacles | Not started | |
 | 4 Run loop | Not started | |
 | 5 Progression | Not started | |

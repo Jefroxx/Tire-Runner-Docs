@@ -9,15 +9,16 @@ verified: false
 ---
 # Current State
 
-**Phase:** 1
-**Focus:** driving feel
+**Phase:** 2
+**Focus:** endless track, PC first
 
 ## Working (and how it was verified)
 - **[Verified]** Driving (speed, brake, steering, jump, bounce), animation and camera accepted by the user in Studio (2026-12-10).
 
 ## Built but untested
 - **[Assumption]** Phase 1 passes stylua, selene, luau-lsp and rojo build.
-- **[Experimental]** Mobile buttons and the server's speed check are untested.
+- **[Experimental]** Endless pooled track (`src/server/Services/ChunkManager.luau`), untested in Studio.
+- Put off: mobile buttons and server speed check tests.
 
 ## Broken or blocked
 - **[Assumption]** Open questions: speed cap vs upgrades, brake limit.
