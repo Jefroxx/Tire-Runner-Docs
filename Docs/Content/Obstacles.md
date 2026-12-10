@@ -15,9 +15,9 @@ MVP set. GDD suggested defaults, not tested balance.
 
 | Object | Points | Proposed HP cost per successful smash |
 | --- | --- | --- |
-| Cone | 5 | 1 |
-| Crate | 25 | 3 |
-| Fence | 50 | 5 |
+| Cone | 5 | 2 |
+| Crate | 25 | 4 |
+| Fence | 50 | 7 |
 
 Minimum impact speed to smash: 25 studs/s.
 
@@ -90,4 +90,4 @@ TR-PUP-001: tire repair kit, one readable base model with a distinct repair symb
 
 ### HP scale review — pending
 
-The latest wear candidate is 200 starter HP and 5 HP per 100 studs before resistance; these numbers are not approved. The earlier repair example above uses the old 100 HP / 2 HP wear candidate and should not be used as the latest balance estimate. At the new candidate rate, 10 HP restores 200 studs at zero resistance; a proposed 20 HP alternative restores 400 studs. Review repair amount and spacing jointly with maximum resistance. Example impact scaling for discussion only: cone 2 HP, crate 6 HP, fence 10 HP, boulder 60 HP, wall 100 HP, preserving the prior candidate damage fractions at 200 HP. No existing impact defaults are replaced until approved.
+The 200 starter HP candidate is withdrawn; retain the 100 HP starter baseline. Latest proposed wear is 3 HP per 100 studs. Candidate smash costs: cone 2 HP, crate 4 HP, fence 7 HP. Existing hazard defaults remain boulder 30 HP and wall 50 HP. Candidate repair stays 10 HP, restoring about 333 studs at zero resistance. At the candidate 1,500-stud minimum spacing, base wear consumes 45 HP; review spacing and restoration at maximum resistance. Earlier balance examples are historical, not current candidates. No new numerical tuning is approved.
