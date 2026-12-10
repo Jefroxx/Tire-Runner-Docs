@@ -41,3 +41,7 @@ Speed progression trades greater momentum and potential scoring opportunities fo
 ## Handling, grip and off-road direction
 
 Handling and grip are separate stats: handling describes steering response, while grip describes the tire's ability to maintain traction on varying surfaces. Players can leave the main road and steer over traversable surrounding terrain at increased wear cost. Grip may reduce surface-induced sliding or drag; exact effects and steering curves remain proposals. Preserve free steering and no-air-steering baseline; validate curved routes against actual movement before changing controls.
+
+## Manual road following — approved
+
+The tire follows its physical downhill momentum; the player actively steers to follow road curves. No automatic road following, lane snapping or forced steering back onto the road. Leaving the road onto traversable ground is allowed and increases rolling wear; returning restores normal surface wear. Falling off the actual playable landscape ends the run. Preserve the accepted heavy steering feel and validate road curvature against actual steering capability. Exact geometry and tuning remain open.
