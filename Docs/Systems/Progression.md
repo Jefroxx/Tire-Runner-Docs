@@ -55,3 +55,7 @@ Proposed percentage-based calculation: effective impact damage = base impact dam
 ## Speed — approved stat direction
 
 Speed is a high-risk, high-reward statistic rather than a direct distance or durability bonus. Faster travel reduces real-time reaction windows and consumes distance-based wear faster per second, but does not increase wear per stud. Handling, grip, impact resistance, wear resistance and durability provide complementary ways to manage these risks. Intended benefits include faster access to combo opportunities, more momentum, potentially longer jumps and more runs per unit time. Heavier speed-gated breakables and speed-dependent impact damage are candidate mechanics, not approved numerical rules. Exact speed upgrade curve, tire-specific speed limits and reward balance remain open. Preserve existing movement tuning until approved and tested.
+
+## Handling and grip — approved distinction
+
+Handling improves responsiveness to steering input; grip improves traction and predictability across surfaces. Off-road travel is approved with additional rolling wear, making terrain specialization meaningful. Proposed: grip moderates surface handling penalties, while wear resistance reduces rolling HP loss including off-road wear; neither should erase all tradeoffs. Exact stat curves, surface interactions and innate tire bonuses remain open.
