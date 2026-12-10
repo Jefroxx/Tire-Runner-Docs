@@ -87,3 +87,7 @@ At the proposed wear of 2 HP per 100 studs, 10 HP buys 500 studs (about 6.7 seco
 ### Proposed asset brief
 
 TR-PUP-001: tire repair kit, one readable base model with a distinct repair symbol (e.g. wrench and tire patch), optional subtle glow and collection effect. Must read differently from coins and hazards at speed. Final art style and scale pending. No asset completion claimed.
+
+### HP scale review — pending
+
+The latest wear candidate is 200 starter HP and 5 HP per 100 studs before resistance; these numbers are not approved. The earlier repair example above uses the old 100 HP / 2 HP wear candidate and should not be used as the latest balance estimate. At the new candidate rate, 10 HP restores 200 studs at zero resistance; a proposed 20 HP alternative restores 400 studs. Review repair amount and spacing jointly with maximum resistance. Example impact scaling for discussion only: cone 2 HP, crate 6 HP, fence 10 HP, boulder 60 HP, wall 100 HP, preserving the prior candidate damage fractions at 200 HP. No existing impact defaults are replaced until approved.
