@@ -45,3 +45,9 @@ Levels 0–10 grant cumulative percentage resistance as follows. Apply the resis
 | 10 | 50% | 2.50 HP |
 
 At 100 HP, zero innate resistance, no impacts and no repairs, the starter tire reaches 2,000 studs at level 0 and 4,000 studs at level 10. Diminishing percentage-point gains make the earliest purchases especially meaningful. Higher-tier tires may have innate wear resistance (approved direction); exact values, how innate and upgraded resistance combine, and overall resistance caps remain open. The 50% figure is the starter upgrade curve endpoint, not a confirmed global cap. Maintain positive wear and validate repair balance, affordability and run duration. No new upgrade cost formula is approved here.
+
+## Impact resistance — approved stat direction
+
+Impact resistance reduces HP loss from successful destruction and solid hazard collisions, not passive rolling wear or falling off the hill. Endurance builds prioritize wear resistance and exploration; destruction builds prioritize impact resistance and combo scoring. Both should be viable reward paths, subject to economy balancing.
+
+Proposed percentage-based calculation: effective impact damage = base impact damage × (1 − impact resistance). Proposed cumulative upgrade levels 0–10: 0%, 8%, 15%, 21%, 26%, 30%, 33%, 36%, 38%, 39%, 40%. This is a candidate curve, not an approved cap or tested tuning. Retain fractional damage internally; avoid zero-cost destruction. Innate impact resistance and stacking rules remain open.
