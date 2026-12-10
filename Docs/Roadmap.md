@@ -17,7 +17,7 @@ One phase at a time, tested in Studio before the next starts. Phases 1–4 are t
 | --- | --- | --- |
 | 1 Movement | In progress | Driving and camera accepted 2026-12-10. Put off while PC comes first: mobile buttons, server speed check. Reduced-shake setting has no effect until impacts add shake (Phase 3) |
 | 2 Endless track | Done | Accepted 2026-12-10; rebasing tried at a shortened 1,500 studs, not yet at 10,000 |
-| 3 Obstacles | In progress | Written, waiting for a Studio test |
+| 3 Obstacles | Done | Owner play test 2026-12-10: feels good. Not separately confirmed: low-speed bump (T key), two hazards within 0.6 s |
 | 4 Run loop | Not started | |
 | 5 Progression | Not started | |
 | 6 Content | Not started | |
@@ -46,10 +46,10 @@ Status: Not started, In progress or Done.
 
 ## Phase 3: Obstacles
 
-- [ ] ObstacleConfig: cone, crate, fence, boulder, concrete wall
-- [ ] Spawner that always leaves a reachable route
-- [ ] Breakables smash once; hazards damage and slow
-- [ ] High-speed collision checks so nothing is skipped
+- [x] ObstacleConfig: cone, crate, fence, boulder, concrete wall
+- [x] Spawner that always leaves a reachable route
+- [x] Breakables smash once; hazards damage and slow
+- [x] High-speed collision checks so nothing is skipped
 
 ## Phase 4: Run loop
 
