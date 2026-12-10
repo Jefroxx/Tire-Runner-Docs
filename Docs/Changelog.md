@@ -13,6 +13,7 @@ Newest first. Say whether each change was tested.
 
 | Date | Area | Change | Tested |
 | --- | --- | --- | --- |
+| 2026-12-10 | Environment design | Recorded owner acceptance of multiple terrain surfaces and retained current baseline | Owner reports good playtest; individual checks per development roadmap |
 | 2026-12-10 | Phase 4.5.3 | Owner tested in Studio: surfaces, wear and readout work as they should | Yes |
 | 2026-12-10 | Phase 4.5.3 | Dirt, gravel and rocky ground added beside the road (60/20/15/5% with grass, stretches of 100–300 studs, each side separate, first 300 studs grass). Surfaces are visual only and change nothing but rolling wear. Layout, detection and wear tests pass; chunk recycling, rebasing and restart with surfaces need Studio | Not yet |
 | 2026-12-10 | Phase 4.5.2 | Owner tested in Studio: curves and joints, surface readout on bends, obstacle and boulder placement, shoulders and return to road, restart, rebasing | Yes |
