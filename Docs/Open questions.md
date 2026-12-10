@@ -66,3 +66,9 @@ These questions do not change the current phase or authorize implementation.
 - [ ] Approve percentage formula and candidate levels 0–10 (0%, 8%, 15%, 21%, 26%, 30%, 33%, 36%, 38%, 39%, 40%).
 - [ ] Decide innate resistance, stacking, overall cap and minimum effective collision damage.
 - [ ] Balance endurance and destruction rewards against one another.
+
+## Speed progression
+
+- [x] Speed is a high-risk, high-reward stat complemented by handling, grip, durability and resistance upgrades.
+- [ ] Determine speed upgrade curve and final speed cap; validate encounter reachability at upgraded speeds.
+- [ ] Decide whether speed gates heavier destruction or changes impact damage and jump reach; test combo and reward pacing.
