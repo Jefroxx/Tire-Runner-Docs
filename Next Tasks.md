@@ -11,7 +11,8 @@ verified: false
 
 ## Now
 - [ ] Test the endless track in Studio — done when: user accepts it
-- [ ] Rebasing near 10,000 studs — done when: a run passes it with no visible jump
+- [ ] Test rebasing — done when: a run passes 10,000 studs with no visible jump
+- [ ] Then commit Phase 2
 
 ## Later
 - Decide game name and art style

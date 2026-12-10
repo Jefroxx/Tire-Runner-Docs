@@ -16,7 +16,7 @@ One phase at a time, tested in Studio before the next starts. Phases 1–4 are t
 | Phase | Status | Notes |
 | --- | --- | --- |
 | 1 Movement | In progress | Driving and camera accepted 2026-12-10. Put off while PC comes first: mobile buttons, server speed check. Reduced-shake setting has no effect until impacts add shake (Phase 3) |
-| 2 Endless track | In progress | Pooled track written, waiting for a Studio test; rebasing still to do |
+| 2 Endless track | In progress | Pooled track and rebasing written, waiting for a Studio test |
 | 3 Obstacles | Not started | |
 | 4 Run loop | Not started | |
 | 5 Progression | Not started | |
@@ -55,7 +55,9 @@ Status: Not started, In progress or Done.
 
 - [ ] Run state machine with run ID
 - [ ] Distance score, smash score, combo
+- [ ] Passive rolling wear, 5 HP per 100 studs (approved 2026-12-10)
 - [ ] Durability bar; death by damage or falling
+- [ ] Repair pickups, once their phase and values are confirmed
 - [ ] HUD and results screen; Roll Again with no double payout
 
 ## Phase 5: Progression
@@ -76,3 +78,9 @@ Status: Not started, In progress or Done.
 ## Phase 8: Expansion
 
 - [ ] Leaderboards, races, cosmetics, optional monetization
+
+## From development, for design review
+
+- **Run length:** with the current speed build-up, a starter tire with no hits should last about 33 s over 2,000 studs (calculated, not measured). That is at the low end of the 30–60 s target, and hits shorten it. The 125 studs/s cap is only reached at 4,000 studs, beyond a starter tire's reach.
+- **Not scheduled:** curved roads, off-road ground, surfaces, bumps, branches and biomes are approved directions but belong to no roadmap phase yet. The prototype track is straight, so its edge is both the road edge and the fall edge.
+- **Needed before Phase 3:** what touching a breakable below 25 studs/s does, how much hazards slow the tire, and approval of the smash HP costs as test values.

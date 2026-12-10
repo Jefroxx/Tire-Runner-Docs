@@ -17,7 +17,8 @@ verified: false
 
 ## Built but untested
 - **[Assumption]** Phase 1 passes stylua, selene, luau-lsp and rojo build.
-- **[Experimental]** Endless pooled track (`src/server/Services/ChunkManager.luau`), untested in Studio.
+- **[Experimental]** Endless pooled track and rebasing (`src/server/Services/ChunkManager.luau`, `TireMovementService`), untested in Studio.
+- **[Assumption]** Rebasing relies on track moves and the remote arriving in the same frame; check for a flicker.
 - Put off: mobile buttons and server speed check tests.
 
 ## Broken or blocked
