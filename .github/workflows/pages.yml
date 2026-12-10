@@ -1,0 +1,39 @@
+# Builds the Docs folder with Quartz and publishes it to GitHub Pages. Nothing outside Docs/ is published.
+name: Docs site
+on:
+  push:
+    branches: [main]
+  workflow_dispatch:
+permissions:
+  contents: read
+  pages: write
+  id-token: write
+concurrency:
+  group: pages
+  cancel-in-progress: false
+jobs:
+  deploy:
+    runs-on: ubuntu-latest
+    environment:
+      name: github-pages
+      url: ${{ steps.deploy.outputs.page_url }}
+    steps:
+      - uses: actions/checkout@v4
+      - name: Lay out the files the way publish.mjs expects
+        run: |
+          mkdir -p "_vault/00 - Studio Site"
+          cp -r Docs/. "_vault/00 - Studio Site/"
+          cp -r .github/site _vault/.website
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 24
+          cache: npm
+          cache-dependency-path: .github/site/package-lock.json
+      - run: npm ci
+        working-directory: _vault/.website
+      - run: node _vault/.website/publish.mjs
+      - uses: actions/upload-pages-artifact@v3
+        with:
+          path: _vault/.website/public
+      - id: deploy
+        uses: actions/deploy-pages@v4

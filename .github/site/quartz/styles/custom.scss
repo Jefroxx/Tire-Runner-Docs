@@ -1,0 +1,12 @@
+@use "./variables.scss" as *;
+
+// put your custom CSS here!
+
+// Studio identity: blue links, amber accents, readable wide tables.
+.page-title a { letter-spacing: 0.02em; border-left: 4px solid var(--tertiary); padding-left: 0.5rem; }
+article h2 { border-bottom: 1px solid var(--lightgray); padding-bottom: 0.25rem; }
+.table-container { overflow-x: auto; }
+.table-container table { font-size: 0.92rem; }
+.table-container th { color: var(--tertiary); text-align: left; }
+.table-container th, .table-container td { min-width: 7rem; vertical-align: top; }
+.table-container tbody tr:nth-child(even) { background: var(--highlight); }
