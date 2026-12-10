@@ -25,7 +25,7 @@ Point and damage values per object are on [Obstacles](../Content/Obstacles.md).
 - Use the combo multiplier for smash points only, not passive distance or collected currency. This is a proposed clarification; the existing multiplier and timer values stay unchanged pending approval.
 - Proposed award order: the successful smash receives the multiplier active immediately before the hit; every third smash then raises the multiplier for subsequent hits.
 - Safe routes should remain valid even when taking one means letting a combo expire. Hazard damage should reset the combo; ordinary rolling wear and successful smash damage should not reset it (proposed clarification).
-- Passive durability drain is now an approved requirement, as is HP loss from destructible impacts. Automatic healing is not approved.
+- Passive durability drain is now an approved requirement, as is HP loss from destructible impacts. Automatic regeneration is not approved; rare skill-earned repair pickups are approved.
 - A run should communicate the cause of failure, distance, destruction score and best combo, followed by a clear restart option. Cash and unlocks are for the later progression phase.
 
 ### Balance checks
@@ -38,6 +38,7 @@ Compare a cautious run with a skilled destruction-focused run at similar distanc
 - Approved target: a typical starter-tire run lasts 30–60 seconds of active gameplay, excluding countdown and results. This is a balance target, not a hard timer; skilled players can exceed it.
 - Successful destruction consumes tire HP in exchange for score and combo opportunities.
 - Solid hazards continue to deal damage. Zero HP or falling off ends the run.
+- Rare repair pickups extend runs only when the player successfully navigates a challenging route. They must not make sustained infinite runs easy. See the [repair pickup design](../Content/Obstacles.md#repair-pickups).
 - Physics-based handling combined with exaggerated arcade destruction is the approved gameplay direction.
 
 ## Proposed initial tuning — not approved or tested
