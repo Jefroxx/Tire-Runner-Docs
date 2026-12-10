@@ -15,16 +15,16 @@ Run states: Lobby → Countdown → Running → Ending → Results.
 | --- | --- |
 | Durability | 100 to start; base rolling wear 5 HP per 100 studs; impact damage; existing 0.6 s hit cooldown (interaction with breakables needs review) |
 | Distance score | 1 point per 10 studs forward |
-| Combo | Starts x1, +1 every 3 smashes, cap x10; resets after 4 s or on damage (legacy rule; distinguish damage sources as proposed below) |
+| Combo | Starts x1, +1 every 3 destroyed objects, cap x10; resets after 4 s without destruction or solid hazard contact |
 
 Point and damage values per object are on [Obstacles](../Content/Obstacles.md).
 
 ## Proposed core design — awaiting approval
 
 - Surviving should earn a reliable distance score. Destruction should be the higher-skill path to larger scores, not a mandatory survival mechanic.
-- Use the combo multiplier for smash points only, not passive distance or collected currency. This is a proposed clarification; the existing multiplier and timer values stay unchanged pending approval.
-- Proposed award order: the successful smash receives the multiplier active immediately before the hit; every third smash then raises the multiplier for subsequent hits.
-- Safe routes should remain valid even when taking one means letting a combo expire. Hazard damage should reset the combo; ordinary rolling wear and successful smash damage should not reset it (proposed clarification).
+- Approved: use the combo multiplier for smash points only, not passive distance or collected currency.
+- Approved award order: each distinct destroyed object counts toward progression; simultaneous objects receive the multiplier active before the impact batch, and earned increases apply to subsequent impacts.
+- Safe routes should remain valid even when taking one means letting a combo expire. Solid hazard contact resets the combo; ordinary rolling wear and successful smash damage do not (approved).
 - Passive durability drain is now an approved requirement, as is HP loss from destructible impacts. Automatic regeneration is not approved; rare skill-earned repair pickups are approved.
 - A run should communicate the cause of failure, distance, destruction score and best combo, followed by a clear restart option. Cash and unlocks are for the later progression phase.
 
@@ -46,7 +46,7 @@ Compare a cautious run with a skilled destruction-focused run at similar distanc
 
 The owner approved 5 HP per 100 studs and retained 100 starter HP. This replaces the 3 HP candidate; no compensating HP inflation. At zero resistance, collision-free distance is 2,000 studs (about 27 seconds at an illustrative 75 studs/s), or 1,600 studs (about 21 seconds) after 20 HP impact loss. This exposes a potential conflict with the approved 30–60 second typical starter target. Measure real speed, impacts and repairs in Studio before deciding whether to revise the duration target or other tuning. The starter wear resistance upgrade begins at 0% and reaches 50% at level 10, as approved in [Progression](Progression.md). Higher-tier innate resistance and total caps remain open. The wear rate is approved for design but not yet verified in gameplay.
 
-Apply passive wear only during active movement in a run. Suggested scoring clarification: wear and successful smash damage do not reset combo; hazard damage and the existing four-second expiry do. Each successful smash should cost HP once even if another object was hit recently; review the existing hazard cooldown separately. Decide whether the final smash awards points before ending at zero HP (recommend yes). All these detailed rules and rates require approval and playtesting.
+Apply passive wear only during active movement in a run. Approved scoring clarification: wear and successful smash damage do not reset combo; solid hazard contact and the existing four-second expiry do. Each successful smash should cost HP once even if another object was hit recently; review the existing hazard cooldown separately. Decide whether the final smash awards points before ending at zero HP (recommend yes). All these detailed rules and rates require approval and playtesting.
 
 ## Approved damage-source distinction
 
@@ -55,3 +55,7 @@ Wear resistance affects passive rolling wear; impact resistance affects successf
 ## Off-road wear
 
 Approved: traversing off-road terrain increases rolling wear relative to the normal main route. Leaving the road does not itself end a run. Proposed formula: effective wear = 5 HP per 100 studs × surface wear multiplier × (1 − effective wear resistance). Candidate multipliers: normal route 1.0, grass 1.25, dirt/gravel 1.5, rough rock 2.0. Surface multipliers and application of resistance to the extra wear remain pending approval. For curved and branching routes, propose measuring actual grounded travel for wear, while keeping forward downhill progress for distance scoring and biome gates; validate against jumping exploits and path geometry. No changes to approved base HP or wear.
+
+## Approved combo counting and feedback
+
+Count each unique successfully destroyed object once, including multiple objects destroyed in a simultaneous impact. Duplicate contact callbacks do not count. At x1, two simultaneous crates award 50 destruction points and advance progress to 2/3; a later third crate awards 25 and unlocks x2 for the next impact. A batch of three crates at x1 awards 75 and unlocks x2. Apply all batch score awards at the pre-batch multiplier, then advance progression by the number of distinct destroyed objects; cap at x10. Refresh the four-second expiry after successful destruction; a reset clears the multiplier and partial progress, not previously earned score. Show multiplier and progress toward next multiplier, a visible expiry bar and floating destruction score feedback. More elaborate sound and effects are deferred to polish. Exact technical grouping of simultaneous impacts is for development to determine and test. Owner reported Phase 4 completed; actual implementation of these refinements is not verified.
