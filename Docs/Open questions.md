@@ -54,5 +54,8 @@ These questions do not change the current phase or authorize implementation.
 ## Tire stat direction
 
 - [x] Retain wear resistance and increase base rolling wear so it has meaningful progression value.
-- [ ] Retain 100 starter HP (approved); base wear 5 HP per 100 studs (approved); approve resistance formula and maximum resistance; test alongside impact costs and repair values.
+- [x] Starter wear resistance: percentage-based levels 0–10, cumulative 0%, 10%, 18%, 25%, 31%, 36%, 40%, 44%, 47%, 49%, 50%.
+- [x] Higher-tier tires may have innate wear resistance.
+- [ ] Determine innate resistance values, stacking rule and overall cap; test alongside impact costs, repair values and starter run duration.
+- [ ] Validate upgrade affordability and whether the existing cost formula is suitable for early wear resistance purchases.
 - [ ] Finalize other tire statistics and upgrade effects.
