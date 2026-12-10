@@ -1,0 +1,34 @@
+---
+title: "Tire Runner Index"
+type: project-index
+project: "Tire Runner"
+status: active
+tags: [project]
+last_updated: "2026-12-10"
+verified: false
+---
+# Tire Runner
+
+**Pitch:** Endless downhill tire runner.
+**Source repo:** `C:\Users\matto\Documents\Roblox Tires` (authoritative)
+**Run / check:** `rojo serve` · `rojo build -o build/test.rbxl` · `stylua src` · `selene src` · luau-lsp (see repo CLAUDE.md)
+
+## Always
+- [Current State](Current%20State.md)
+- [Next Tasks](Next%20Tasks.md)
+
+## When needed
+- **Design (published to the website):** [Docs home](Docs/index.md) (not migrated yet)
+- [Design sources](Game%20Design.md) · [Architecture](Architecture.md)
+- [Development Decisions](Development%20Decisions.md) · [Known Bugs](Known%20Bugs.md)
+- `Systems/` · `References/` · `Testing/` · `Session History/`
+
+## Systems map
+| System | Note | Source |
+|---|---|---|
+
+## Project rules
+- One GDD phase at a time; the user tests in Studio before the next.
+- Client drives its own tire; server owns distance, score, collisions and currency.
+- All tuning numbers in `GameConfig`. Don't name a module `RunService`.
+- After every change, add a Change log row in the tracker doc; tick tasks only once tested.
