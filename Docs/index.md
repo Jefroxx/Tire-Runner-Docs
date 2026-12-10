@@ -2,16 +2,16 @@
 title: "Tire Runner"
 type: project-home
 project: "Tire Runner"
-status: draft
-tags: [project]
+status: active
+tags: [tire-runner]
 last_updated: 2026-12-10
 verified: false
+source: "Claude Doc: Infinite Tire Runner Dev Tracker"
 ---
 
-Endless downhill tire runner.
+A Roblox endless downhill runner: steer a rolling tire, dodge hazards, smash breakables for score, then spend cash on new tires and upgrades.
 
-> [!note] Not migrated yet
-> The design document for this game has not been moved into these pages.
+**Current target:** Phase 1 (Movement). The code is written and passes the code checks, but is not yet accepted in a Studio test.
 
 ## Documentation
 - [Overview](Design/Overview.md)

@@ -18,7 +18,7 @@ verified: false
 - [Next Tasks](Next%20Tasks.md)
 
 ## When needed
-- **Design (published to the website):** [Docs home](Docs/index.md) (not migrated yet)
+- **Design (published to the website):** [Docs home](Docs/index.md) (design, roadmap, changelog)
 - [Design sources](Game%20Design.md) · [Architecture](Architecture.md)
 - [Development Decisions](Development%20Decisions.md) · [Known Bugs](Known%20Bugs.md)
 - `Systems/` · `References/` · `Testing/` · `Session History/`
@@ -31,4 +31,4 @@ verified: false
 - One GDD phase at a time; the user tests in Studio before the next.
 - Client drives its own tire; server owns distance, score, collisions and currency.
 - All tuning numbers in `GameConfig`. Don't name a module `RunService`.
-- After every change, add a Change log row in the tracker doc; tick tasks only once tested.
+- After every change, add a row to `Docs/Changelog.md`; tick `Docs/Roadmap.md` only once tested.

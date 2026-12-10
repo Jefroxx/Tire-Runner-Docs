@@ -2,10 +2,23 @@
 title: "Changelog"
 type: changelog
 project: "Tire Runner"
-status: draft
-tags: [project]
+status: active
+tags: [tire-runner]
 last_updated: 2026-12-10
 verified: false
+source: "Claude Doc: Infinite Tire Runner Dev Tracker"
 ---
 
 Newest first. Say whether each change was tested.
+
+| Date | Area | Change | Tested |
+| --- | --- | --- | --- |
+| 2026-12-10 | Phase 1 | Steering still too fast and the tire looked like it floated: removed the lean (it lifted one edge), sideways movement now comes from turning while rolling, no air steering | Not yet |
+| 2026-12-10 | Phase 1 | Tire reached the edge too fast: sideways speed 40 → 22 studs/s | Not yet |
+| 2026-12-10 | Phase 1 | After a play test: gentler brake (85%, slower to take hold), speed builds up gradually from rest, heavier steering, bounce on landing. Camera accepted as is; track edges left alone | Not yet |
+| 2026-12-10 | Docs | Tracker moved from the Claude Doc into these pages | n/a |
+| 2026-12-01 | Phase 1 | Controls felt unresponsive, so the tire is now driven on the player's device; the server holds it during the start delay, hands over control, and resets it if it moves impossibly fast. Steering is quicker (50 studs/s sideways, full speed in about 0.1 s, extra grip when reversing). A jump press counts up to 0.15 s before landing and 0.1 s after leaving the ground; cooldown 0.5 s. InputUpdate remote removed | Not yet |
+| 2026-11-30 | Phase 1 fix | First Studio test showed only empty sky: the client waited forever for Roblox's PlayerModule (never added when characters are off), so the camera never started. That wait now times out in the background and each client part starts on its own | Not recorded |
+| 2026-11-30 | Phase 1 | Movement code written: test slope, tire (collider + spinning visual), server-owned driving, steer/jump/brake, follow camera, touch buttons, debug speed readout | Not at the time |
+| 2026-11-30 | Setup | Project folder with Rojo, StyLua, Selene, luau-lsp, VS Code settings, Studio MCP, Roblox skills | n/a |
+| 2026-11-30 | Docs | Tracker made from GDD v1.0 | n/a |

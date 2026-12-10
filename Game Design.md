@@ -10,4 +10,4 @@ verified: false
 # Game Design
 
 **Authoritative design doc:** `C:\Users\matto\Downloads\Infinite_Tire_Runner_GDD.docx` (v1.0)
-**Tracker:** https://claude.ai/artifact/4mQaoHUGks98ZN1t8pR6Be
+**Tracker:** [Docs home](Docs/index.md) (replaced the Claude Doc on 2026-12-10)
