@@ -9,17 +9,20 @@ verified: false
 ---
 # Current State
 
-**Phase:** 3
-**Focus:** obstacles and impacts, PC first
+**Phase:** 4
+**Focus:** full run loop, PC first
 
 ## Working (and how it was verified)
 - **[Verified]** Driving (speed, brake, steering, jump, bounce), animation and camera accepted by the user in Studio (2026-12-10).
 
 - **[Verified]** Endless track and rebasing accepted by the user (2026-12-10).
 
+- **[Verified]** Obstacles and impacts: positive play test (2026-12-10); low-speed bump and back-to-back hazards not separately confirmed.
+
 ## Built but untested
 - **[Assumption]** Phase 1 passes stylua, selene, luau-lsp and rojo build.
-- **[Experimental]** Obstacles and impacts (`ObstacleSpawner`, `ImpactService`, `ImpactController`), untested in Studio.
+- **[Experimental]** Run loop, HUD, results and repairs (`RunRules`, `TireMovementService`, `RunHud`, `ResultsScreen`), untested in Studio.
+- **[Verified]** Run rules pass `tests/RunRules.spec.luau` (standalone Luau, 2026-12-10).
 - **[Assumption]** Client and server detect hits separately; a graze could show an effect without HP change, or the reverse.
 - Put off: mobile buttons and server speed check tests.
 

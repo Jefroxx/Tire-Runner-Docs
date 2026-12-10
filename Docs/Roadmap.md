@@ -18,7 +18,7 @@ One phase at a time, tested in Studio before the next starts. Phases 1–4 are t
 | 1 Movement | In progress | Driving and camera accepted 2026-12-10. Put off while PC comes first: mobile buttons, server speed check. Reduced-shake setting has no effect until impacts add shake (Phase 3) |
 | 2 Endless track | Done | Accepted 2026-12-10; rebasing tried at a shortened 1,500 studs, not yet at 10,000 |
 | 3 Obstacles | Done | Owner play test 2026-12-10: feels good. Not separately confirmed: low-speed bump (T key), two hazards within 0.6 s |
-| 4 Run loop | Not started | |
+| 4 Run loop | In progress | Written, waiting for a Studio play test of the full loop |
 | 5 Progression | Not started | |
 | 6 Content | Not started | |
 | 7 Polish | Not started | |
@@ -86,3 +86,17 @@ Status: Not started, In progress or Done.
 - **Phase 3 test values (owner-approved 2026-12-10, not final):** below 25 studs/s a breakable is bumped aside and costs 10% speed; smashes keep full speed; boulder 30 HP and keeps 60%; wall 50 HP and keeps 35%. The Obstacles page still says they await approval.
 - **Every obstacle can be jumped,** walls included (the jump rises about 9 studs). Decide whether walls should be too tall for that.
 - **Placement is a first guess:** 1–3 obstacles every 50 studs, empty first 300 studs, 12-stud safe lane. No design page covers density yet.
+
+## Phase 4 values: approved and experimental
+
+| Value | Status |
+| --- | --- |
+| 100 starter HP, 5 HP wear per 100 studs | Approved design |
+| Wear resistance reduces rolling wear only; impact resistance reduces smash and hazard damage | Approved direction (both 0 on the starter tire) |
+| Rare, effort-based repair pickups | Approved direction |
+| 1 point per 10 studs; multiplier on smash points only | Experimental |
+| Combo +1 every 3 smashes, cap x10, 4 s window; reset by hazards, not by wear or smash damage | Experimental |
+| A smash that empties the tire still scores | Experimental |
+| Smash HP 2 / 4 / 7, boulder 30, wall 50, hazard cooldown 0.6 s | Experimental |
+| Repair +10 HP; first after 800 studs, 1,500 apart, not guaranteed, between two boulders | Experimental |
+| Impact resistance as a straight percentage | Experimental |

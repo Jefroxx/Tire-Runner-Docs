@@ -10,8 +10,8 @@ verified: false
 # Next Tasks
 
 ## Now
-- [ ] Test Phase 3 obstacles in Studio — done when: user accepts them
-- [ ] Then commit Phase 3 and start Phase 4
+- [ ] Play-test the full run loop — done when: user accepts it
+- [ ] Then commit Phase 4 and review balance (run length, density, walls)
 
 ## Later
 - Decide game name and art style
