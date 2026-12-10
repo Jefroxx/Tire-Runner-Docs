@@ -10,9 +10,8 @@ verified: false
 # Next Tasks
 
 ## Now
-- [ ] Test the endless track in Studio — done when: user accepts it
-- [ ] Test rebasing — done when: a run passes 10,000 studs with no visible jump
-- [ ] Then commit Phase 2
+- [ ] Test Phase 3 obstacles in Studio — done when: user accepts them
+- [ ] Then commit Phase 3 and start Phase 4
 
 ## Later
 - Decide game name and art style

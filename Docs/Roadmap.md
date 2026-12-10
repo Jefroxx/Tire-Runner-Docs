@@ -16,8 +16,8 @@ One phase at a time, tested in Studio before the next starts. Phases 1–4 are t
 | Phase | Status | Notes |
 | --- | --- | --- |
 | 1 Movement | In progress | Driving and camera accepted 2026-12-10. Put off while PC comes first: mobile buttons, server speed check. Reduced-shake setting has no effect until impacts add shake (Phase 3) |
-| 2 Endless track | In progress | Pooled track and rebasing written, waiting for a Studio test |
-| 3 Obstacles | Not started | |
+| 2 Endless track | Done | Accepted 2026-12-10; rebasing tried at a shortened 1,500 studs, not yet at 10,000 |
+| 3 Obstacles | In progress | Written, waiting for a Studio test |
 | 4 Run loop | Not started | |
 | 5 Progression | Not started | |
 | 6 Content | Not started | |
@@ -39,10 +39,10 @@ Status: Not started, In progress or Done.
 
 ## Phase 2: Endless track
 
-- [ ] Chunk template with start/end attachments
-- [ ] ChunkManager: seeded, pooled, 2 behind / 1 current / 5 ahead
-- [ ] Distance tracked apart from world position
-- [ ] Rebasing near 10,000 studs (tested on its own)
+- [x] Chunk template with start/end attachments
+- [x] ChunkManager: seeded, pooled, 2 behind / 1 current / 5 ahead
+- [x] Distance tracked apart from world position
+- [x] Rebasing near 10,000 studs (tested on its own)
 
 ## Phase 3: Obstacles
 
@@ -83,4 +83,6 @@ Status: Not started, In progress or Done.
 
 - **Run length:** with the current speed build-up, a starter tire with no hits should last about 33 s over 2,000 studs (calculated, not measured). That is at the low end of the 30–60 s target, and hits shorten it. The 125 studs/s cap is only reached at 4,000 studs, beyond a starter tire's reach.
 - **Not scheduled:** curved roads, off-road ground, surfaces, bumps, branches and biomes are approved directions but belong to no roadmap phase yet. The prototype track is straight, so its edge is both the road edge and the fall edge.
-- **Needed before Phase 3:** what touching a breakable below 25 studs/s does, how much hazards slow the tire. The owner has given the smash HP costs (2 / 4 / 7) as test values, not final ones.
+- **Phase 3 test values (owner-approved 2026-12-10, not final):** below 25 studs/s a breakable is bumped aside and costs 10% speed; smashes keep full speed; boulder 30 HP and keeps 60%; wall 50 HP and keeps 35%. The Obstacles page still says they await approval.
+- **Every obstacle can be jumped,** walls included (the jump rises about 9 studs). Decide whether walls should be too tall for that.
+- **Placement is a first guess:** 1–3 obstacles every 50 studs, empty first 300 studs, 12-stud safe lane. No design page covers density yet.
