@@ -29,3 +29,11 @@ New design proposals remain open until approved by the project owner. Approval d
 - [ ] **Model direction:** approve the base obstacle model briefs, then establish scale using the actual tire and track before producing variants?
 
 These questions do not change the current phase or authorize implementation.
+
+## Durability tuning
+
+- [ ] Choose distance-based or time-based rolling wear and target starter-tire run length (candidate: 1 HP per 100 studs).
+- [ ] Approve smash HP costs (candidate: cone 1, crate 3, fence 5).
+- [ ] Confirm combo resets only on hazard damage and expiry, not ordinary wear or successful smashes.
+- [ ] Confirm each smash charges HP independently of hazard hit cooldown, and whether a final smash at zero HP still scores.
+- [ ] Determine how later durability upgrades affect maximum HP and wear rate.
