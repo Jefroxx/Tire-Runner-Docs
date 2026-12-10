@@ -19,7 +19,7 @@ Run states: Lobby → Countdown → Running → Ending → Results.
 
 Point and damage values per object are on [Obstacles](../Content/Obstacles.md).
 
-## Proposed core design — awaiting approval
+## Core design — approved rules and remaining proposals
 
 - Surviving should earn a reliable distance score. Destruction should be the higher-skill path to larger scores, not a mandatory survival mechanic.
 - Approved: use the combo multiplier for smash points only, not passive distance or collected currency.
@@ -46,11 +46,11 @@ Compare a cautious run with a skilled destruction-focused run at similar distanc
 
 The owner approved 5 HP per 100 studs and retained 100 starter HP. This replaces the 3 HP candidate; no compensating HP inflation. At zero resistance, collision-free distance is 2,000 studs (about 27 seconds at an illustrative 75 studs/s), or 1,600 studs (about 21 seconds) after 20 HP impact loss. This exposes a potential conflict with the approved 30–60 second typical starter target. Measure real speed, impacts and repairs in Studio before deciding whether to revise the duration target or other tuning. The starter wear resistance upgrade begins at 0% and reaches 50% at level 10, as approved in [Progression](Progression.md). Higher-tier innate resistance and total caps remain open. The wear rate is approved for design but not yet verified in gameplay.
 
-Apply passive wear only during active movement in a run. Approved scoring clarification: wear and successful smash damage do not reset combo; solid hazard contact and the existing four-second expiry do. Each successful smash should cost HP once even if another object was hit recently; review the existing hazard cooldown separately. Decide whether the final smash awards points before ending at zero HP (recommend yes). All these detailed rules and rates require approval and playtesting.
+Apply passive wear only during active movement in a run. Approved scoring clarification: wear and successful smash damage do not reset combo; solid hazard contact and the existing four-second expiry do. Each successful smash should cost HP once even if another object was hit recently; review the existing hazard cooldown separately. A successful fatal smash awards its normal multiplied score before ending the run at zero HP. Include the award in the results; no new destruction scores after the run ends. This is the accepted design rule, matching the reported implementation. Independent smash HP charging and other unresolved tuning still require confirmation and playtesting.
 
 ## Approved damage-source distinction
 
-Wear resistance affects passive rolling wear; impact resistance affects successful smash damage and solid hazard damage. Neither prevents the run ending when the tire falls off the hill. See [Progression](Progression.md) for the proposed impact resistance curve. Exact collision costs and combo reset rules remain pending.
+Wear resistance affects passive rolling wear; impact resistance affects successful smash damage and solid hazard damage. Neither prevents the run ending when the tire falls off the hill. See [Progression](Progression.md) for the proposed impact resistance curve. Exact collision costs remain subject to tuning. Combo reset rules are approved: solid hazard contact or four seconds without destruction resets the combo; passive wear and successful smash damage do not.
 
 ## Off-road wear
 
