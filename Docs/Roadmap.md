@@ -19,7 +19,7 @@ One phase at a time, tested in Studio before the next starts. Phases 1–4 are t
 | 2 Endless track | Done | Accepted 2026-12-10; rebasing tried at a shortened 1,500 studs, not yet at 10,000 |
 | 3 Obstacles | Done | Owner play test 2026-12-10: feels good. Not separately confirmed: low-speed bump (T key), two hazards within 0.6 s |
 | 4 Run loop | In progress | Loop played by the owner; combo refinement waiting for a test. Restart and death cases not individually confirmed |
-| 4.5 Environmental gameplay | In progress | 4.5.1 accepted; 4.5.2 written, waiting for a Studio test |
+| 4.5 Environmental gameplay | In progress | 4.5.1 and 4.5.2 accepted; 4.5.3 written, waiting for a Studio test |
 | 5 Progression | Not started | |
 | 6 Content | Not started | |
 | 7 Polish | Not started | |
@@ -76,9 +76,16 @@ Approved 2026-12-10. One milestone at a time, each tested in Studio.
 
 ### 4.5.2 Gentle curves
 
-- [ ] Gentle road curves followed by hand, with no automatic steering
-- [ ] Obstacles, repairs and surface detection follow the road; boulders stay off it
-- [ ] Rebasing, distance, scoring, durability and restart still work
+- [x] Gentle road curves followed by hand, with no automatic steering
+- [x] Obstacles, repairs and surface detection follow the road; boulders stay off it
+- [x] Rebasing, distance, scoring, durability and restart still work
+
+### 4.5.3 Multiple terrain surfaces
+
+- [ ] Dirt, gravel and rocky stretches beside the road, each side separate, continuous across chunks
+- [ ] HUD and rolling wear correct on all five surfaces
+- [ ] No change to friction, speed or steering
+- [ ] Recycling, rebasing and restart still work
 
 ## Phase 5: Progression
 
@@ -123,6 +130,11 @@ Approved 2026-12-10. One milestone at a time, each tested in Studio.
 | Impact resistance as a straight percentage | Experimental |
 
 **Impact grouping (development choice):** objects touched in the same server physics step are one impact. Two objects a few studs apart along the track count as two impacts, so the second can earn a higher multiplier.
+
+### Raised by Phase 4.5.3
+
+- **Grass often runs longer than 300 studs,** because neighbouring stretches can both be grass. Without that, grass could not reach 60% coverage.
+- **Off-road wear now averages about 1.375x** (calculated from the coverage mix), up from 1.25x on grass alone.
 
 ### Raised by Phase 4.5.2
 

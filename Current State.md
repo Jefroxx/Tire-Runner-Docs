@@ -9,8 +9,8 @@ verified: false
 ---
 # Current State
 
-**Phase:** 4.5.2
-**Focus:** curved road and manual navigation, PC first
+**Phase:** 4.5.3
+**Focus:** multiple terrain surfaces, PC first
 
 ## Working (and how it was verified)
 - **[Verified]** Driving (speed, brake, steering, jump, bounce), animation and camera accepted by the user in Studio (2026-12-10).
@@ -21,8 +21,10 @@ verified: false
 
 - **[Verified]** Wider terrain, surface wear and off-road boulders accepted by the user (2026-12-10).
 
+- **[Verified]** Curved road, including rebasing, accepted by the user (2026-12-10).
+
 ## Built but untested
-- **[Experimental]** Curved road (`RoadPath`, `ChunkManager`, `ObstacleSpawner`), untested in Studio; shape and placement tests pass.
+- **[Experimental]** Dirt, gravel and rocky surfaces (`SurfaceLayout`, `ChunkManager`), untested in Studio; layout and wear tests pass.
 - **[Assumption]** Phase 1 passes stylua, selene, luau-lsp and rojo build.
 - **[Experimental]** Batch combo rule, progress readout and floating points (`RunRules.smashAll`, `RunHud`), untested in Studio.
 - **[Assumption]** Run loop, HUD and results: owner played them; restart and death cases not individually confirmed.

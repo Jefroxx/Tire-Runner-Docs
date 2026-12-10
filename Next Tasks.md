@@ -10,7 +10,7 @@ verified: false
 # Next Tasks
 
 ## Now
-- [ ] Test Phase 4.5.2 curves — done when: user accepts it
+- [ ] Test Phase 4.5.3 surfaces — done when: user accepts it
 - [ ] Confirm the combo refinement (progress readout, floating points)
 - [ ] Decide whether curves should force steering (see Roadmap)
 

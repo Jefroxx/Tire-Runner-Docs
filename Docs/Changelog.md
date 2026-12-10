@@ -13,6 +13,8 @@ Newest first. Say whether each change was tested.
 
 | Date | Area | Change | Tested |
 | --- | --- | --- | --- |
+| 2026-12-10 | Phase 4.5.3 | Dirt, gravel and rocky ground added beside the road (60/20/15/5% with grass, stretches of 100–300 studs, each side separate, first 300 studs grass). Surfaces are visual only and change nothing but rolling wear. Layout, detection and wear tests pass; chunk recycling, rebasing and restart with surfaces need Studio | Not yet |
+| 2026-12-10 | Phase 4.5.2 | Owner tested in Studio: curves and joints, surface readout on bends, obstacle and boulder placement, shoulders and return to road, restart, rebasing | Yes |
 | 2026-12-10 | Environment design | Approved gentle curved-road prototype with ±20-stud center offset and variable shoulders; full landscape curvature deferred | n/a |
 | 2026-12-10 | Phase 4.5.2 | Road now winds across the straight 140-stud ground: straight start (500 studs), left and right curves up to 5° over 250–500 studs, straight recovery sections, centre within 20 studs of the middle. Road obstacles, repairs and surface detection follow it; off-road boulders stay off it; shoulders vary 15–55 studs. Steering stays manual. Automated shape and placement tests pass | Not yet |
 | 2026-12-10 | Phase 4.5.1 | Owner tested in Studio: grass traversal and falling, surface readout and wear, boulder and open stretches with no unavoidable hit, restart | Yes |
