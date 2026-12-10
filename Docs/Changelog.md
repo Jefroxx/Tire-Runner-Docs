@@ -13,6 +13,7 @@ Newest first. Say whether each change was tested.
 
 | Date | Area | Change | Tested |
 | --- | --- | --- | --- |
+| 2026-12-10 | Core design | Added pending proposals for momentum, braking, speed cap, reachable encounters, combo scoring and run feedback; baseline unchanged | n/a |
 | 2026-12-10 | Design docs | Expanded player experience, MVP scope, obstacle model briefs and open design questions; no gameplay tuning or implementation changes | n/a |
 | 2026-12-10 | Phase 2 | Endless track: 8 pooled 250-stud pieces that recycle, seeded 8–12° slope (at most 2° change between pieces), distance measured separately. No rebasing yet, so a run restarts at 28,000 studs. PC first: mobile and server speed checks put off | Not yet |
 | 2026-12-10 | Phase 1 | Old lean-and-turn animation restored (preferred for character), lean reduced from 14° to 6° so the edge lifts less | Yes, accepted in Studio (final feel) |
