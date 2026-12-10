@@ -11,7 +11,7 @@ source: "Claude Doc: Infinite Tire Runner Dev Tracker"
 
 | Item | Default |
 | --- | --- |
-| Corridor | 70 studs wide; falling off ends the run |
+| Corridor | 70 studs wide in current prototype; final road and playable landscape widths TBD; falling off actual terrain ends the run |
 | Chunks | 250 studs long, 8–12° slope |
 | Loaded chunks | 2 behind, 1 current, 5 ahead; pooled |
 | Rebasing | Move the run world back to the origin around 10,000 studs |
@@ -48,3 +48,9 @@ The [terrain catalog](../Content/index.md#terrain-catalog) records candidate typ
 Every run begins in Grassy Foothills. As forward distance increases, progressively more challenging biome pools become eligible. Subsequent biome choices vary between runs rather than following a single fixed sequence. Random selection must respect the unlocked difficulty band and compatible terrain/encounter combinations. Progression is measured within the current run, not by account level or elapsed time. Exact distance gates, biome weights and transition lengths are not yet approved.
 
 Proposed selection rules: choose coherent stretches of one biome rather than changing theme every chunk; avoid immediate repeats when another compatible biome is available; introduce new terrain behavior in a readable section before demanding mastery; never require a specific paid or upgraded tire to navigate a mandatory route. See the [candidate biome schedule](../Content/index.md#candidate-hybrid-biome-schedule). The new direction does not change the current phase acceptance gates.
+
+## Approved off-road landscape direction
+
+The downhill run is not confined to a straight road. Provide a readable main route through a wider traversable landscape, with optional off-road travel that increases tire wear. Leaving the main road is not itself a failure; falling off the playable terrain remains fatal. Road curves, natural shoulders, branching shortcuts and rejoining routes are proposed layout techniques. The current straight prototype is retained until the relevant phase is approved and tested.
+
+Proposed fairness rules: clearly distinguish road, traversable rough ground and actual cliff edges; provide sufficient advance visibility and reachable re-entry routes; avoid mandatory off-road detours or abrupt turns beyond the tire's steering capability. Optional off-road routes can contain reward clusters or rare repair challenges, but must not guarantee a net benefit. Validate road curvature, terrain width, camera, chunk joins and steering before implementation expansion.
