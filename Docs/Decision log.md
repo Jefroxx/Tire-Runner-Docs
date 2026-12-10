@@ -13,6 +13,7 @@ Newest first.
 
 | Date | Decision | Why |
 | --- | --- | --- |
+| 2026-12-10 | Impact resistance reduces successful smash and solid hazard damage, but not passive wear or fall failure | Owner approved distinct endurance and destruction playstyles; numerical tuning remains open |
 | 2026-12-10 | Diminishing-return wear resistance upgrades, levels 0–10 from 0% to 50%; higher-tier tires may have innate resistance | Owner approved rewarding early upgrades; innate values, stacking, overall cap and economy remain open |
 | 2026-12-10 | Base rolling wear is 5 HP per 100 studs; starter HP remains 100 | Owner approved higher wear without HP inflation; starter duration needs playtest validation |
 | 2026-12-10 | Keep 100 starter HP rather than increasing HP to offset higher wear | Owner rejected compensating HP inflation; revised wear and impact values remain proposals |
