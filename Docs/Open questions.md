@@ -72,3 +72,10 @@ These questions do not change the current phase or authorize implementation.
 - [x] Speed is a high-risk, high-reward stat complemented by handling, grip, durability and resistance upgrades.
 - [ ] Determine speed upgrade curve and final speed cap; validate encounter reachability at upgraded speeds.
 - [ ] Decide whether speed gates heavier destruction or changes impact damage and jump reach; test combo and reward pacing.
+
+## Off-road and surface design
+
+- [x] Include traversable off-road areas with increased rolling wear, rather than restricting runs to a straight road.
+- [x] Keep handling and grip distinct: steering response versus terrain traction.
+- [ ] Approve surface wear multipliers, grip and wear resistance interactions, and how wear distance is measured on curved routes.
+- [ ] Determine road curves, playable terrain widths, route re-entry, optional reward placement and the phase for expanding the prototype.
