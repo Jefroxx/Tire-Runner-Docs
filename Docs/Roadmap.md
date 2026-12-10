@@ -97,7 +97,7 @@ Status: Not started, In progress or Done.
 | Multiplier on smash points only | Approved |
 | 1 point per 10 studs | Experimental |
 | Combo +1 every 3 destroyed objects, cap x10, 4 s window; reset by hazard contact, not by wear or smash damage; simultaneous objects score at the pre-impact multiplier | Approved |
-| A smash that empties the tire still scores | Experimental |
+| A smash that empties the tire still awards its multiplied score | Approved |
 | Smash HP 2 / 4 / 7, boulder 30, wall 50, hazard cooldown 0.6 s | Experimental |
 | Repair +10 HP; first after 800 studs, 1,500 apart, not guaranteed, between two boulders | Experimental |
 | Impact resistance as a straight percentage | Experimental |
