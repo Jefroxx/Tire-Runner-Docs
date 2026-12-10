@@ -18,10 +18,30 @@ source: "Claude Doc: Infinite Tire Runner Dev Tracker"
 
 Approved core direction: rolling wear and destruction limit each run even when hazards are avoided. This creates a reason to progress toward longer runs.
 
-Proposed Phase 5 design: tires and durability upgrades can increase maximum HP or reduce rolling wear. Keep a positive wear rate and meaningful destruction costs so progression extends runs without removing the risk/reward loop. Exact upgrade effects, prices and caps remain undecided; the existing cash and cost formulas are unchanged.
+Proposed Phase 5 design: tires and durability upgrades can increase maximum HP or reduce rolling wear. Keep a positive wear rate and meaningful destruction costs so progression extends runs without removing the risk/reward loop. Other upgrade effects, prices and caps remain undecided; the existing cash and cost formulas are unchanged.
 
 Approved starter target: typical runs of 30–60 seconds, not a hard time cap. Proposed later typical durations: early game 60–90 seconds, mid game 90–150 seconds, late game 2–4 minutes, endgame 4+ minutes. Later targets are not approved and should be reviewed against replay pacing, track capacity and playtest data.
 
 ## Wear resistance — approved stat direction
 
-Retain wear resistance as a meaningful tire stat; increase the underlying rolling wear rather than removing this stat. Proposed distinction: durability increases maximum HP (protects against all HP loss), whereas wear resistance reduces passive rolling wear only (not smash or hazard damage). Candidate calculation: effective rolling wear = base rolling wear × (1 − wear resistance percentage). Example resistance values of 0%, 20%, 40% reduce the approved base 5 HP per 100 studs to 5, 4, 3 HP respectively. At 100 HP and no impacts or repairs, these correspond to 2,000, 2,500 and about 3,333 studs. Retain 100 starter HP; the owner rejected increasing HP merely to offset wear. Higher maximum HP can remain a progression benefit, with specific values pending. Preserve fractional HP internally as a design requirement for fair percentage effects; display rounding is a UX choice. Base wear of 5 HP per 100 studs is approved; resistance formula, values, caps, other tire stats and upgrade costs remain pending. Recheck repair availability against the lowest attainable effective wear so recovery cannot sustain an indefinite run.
+Retain wear resistance as a meaningful tire stat; increase the underlying rolling wear rather than removing this stat. Proposed distinction: durability increases maximum HP (protects against all HP loss), whereas wear resistance reduces passive rolling wear only (not smash or hazard damage). Candidate calculation: effective rolling wear = base rolling wear × (1 − wear resistance percentage). Example resistance values of 0%, 20%, 40% reduce the approved base 5 HP per 100 studs to 5, 4, 3 HP respectively. At 100 HP and no impacts or repairs, these correspond to 2,000, 2,500 and about 3,333 studs. Retain 100 starter HP; the owner rejected increasing HP merely to offset wear. Higher maximum HP can remain a progression benefit, with specific values pending. Preserve fractional HP internally as a design requirement for fair percentage effects; display rounding is a UX choice. Base wear of 5 HP per 100 studs is approved; the starter upgrade curve and its percentage-based calculation are approved; innate resistance stacking, global caps, other tire stats and upgrade costs remain pending. Recheck repair availability against the lowest attainable effective wear so recovery cannot sustain an indefinite run.
+
+## Approved wear resistance upgrade curve
+
+Levels 0–10 grant cumulative percentage resistance as follows. Apply the resistance to passive rolling wear only, using the approved base of 5 HP per 100 studs. These are approved design values, not tested implementation.
+
+| Level | Cumulative resistance | Effective wear per 100 studs |
+| --- | --- | --- |
+| 0 | 0% | 5.00 HP |
+| 1 | 10% | 4.50 HP |
+| 2 | 18% | 4.10 HP |
+| 3 | 25% | 3.75 HP |
+| 4 | 31% | 3.45 HP |
+| 5 | 36% | 3.20 HP |
+| 6 | 40% | 3.00 HP |
+| 7 | 44% | 2.80 HP |
+| 8 | 47% | 2.65 HP |
+| 9 | 49% | 2.55 HP |
+| 10 | 50% | 2.50 HP |
+
+At 100 HP, zero innate resistance, no impacts and no repairs, the starter tire reaches 2,000 studs at level 0 and 4,000 studs at level 10. Diminishing percentage-point gains make the earliest purchases especially meaningful. Higher-tier tires may have innate wear resistance (approved direction); exact values, how innate and upgraded resistance combine, and overall resistance caps remain open. The 50% figure is the starter upgrade curve endpoint, not a confirmed global cap. Maintain positive wear and validate repair balance, affordability and run duration. No new upgrade cost formula is approved here.
