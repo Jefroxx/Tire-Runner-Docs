@@ -37,7 +37,8 @@ These questions do not change the current phase or authorize implementation.
 - [ ] Validate the 30–60 second target against the approved wear rate; estimated collision-free duration at 75 studs/s and zero resistance is only about 27 seconds. Review actual playtest pacing before changing other values.
 - [ ] Approve smash HP costs (candidate: cone 2, crate 4, fence 7).
 - [x] Combo resets on solid hazard contact or four-second expiry, not ordinary wear or successful smashes.
-- [ ] Confirm each smash charges HP independently of hazard hit cooldown, and whether a final smash at zero HP still scores.
+- [ ] Confirm each smash charges HP independently of hazard hit cooldown.
+- [x] A successful fatal smash awards its normal multiplied score before the run ends at zero HP.
 - [ ] Determine how later durability upgrades affect maximum HP and wear rate.
 
 - [x] Include rare repair pickups that require effort to collect.
