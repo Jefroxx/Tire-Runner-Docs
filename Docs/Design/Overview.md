@@ -47,7 +47,7 @@ The intended experience is a short, repeatable downhill run in which the player 
 | Area | Current design baseline |
 | --- | --- |
 | Movement | Free steering, automatic rolling, jump and brake |
-| Track | Endless downhill corridor with a reachable route |
+| Track | Endless downhill corridor with evolving terrain, biome variety and a reachable route |
 | Challenge | Rolling consumes durability; breakables trade durability for points; solid hazards deal heavier damage |
 | Run results | Distance, smash score, combo and durability determine the run experience |
 | Progression | Cash, tire unlocks and upgrades (Phase 5) |
@@ -57,7 +57,7 @@ The MVP is the playable movement-to-results loop (Phases 1–4), not the complet
 
 ## Approved gameplay direction
 
-Physics-based movement with weight and momentum, combined with exaggerated arcade destruction and satisfying impact feedback. The track is endless, but each run has a finite durability budget: rolling naturally wears the tire, smashing objects costs HP, and solid hazards punish mistakes. Better tires and future upgrades should extend attainable distance. Exact balance values remain open.
+Physics-based movement with weight and momentum, combined with exaggerated arcade destruction and satisfying impact feedback. The track is endless, but each run has a finite durability budget: rolling naturally wears the tire, smashing objects costs HP, and solid hazards punish mistakes. Better tires and future upgrades should extend attainable distance. Exact balance values remain open. As distance increases, the hill evolves through modular biome themes, terrain behaviors and encounter overlays; the terrain itself becomes a gameplay challenge.
 
 ## Proposed experience direction — awaiting approval
 
