@@ -13,6 +13,7 @@ Newest first. Say whether each change was tested.
 
 | Date | Area | Change | Tested |
 | --- | --- | --- | --- |
+| 2026-12-10 | Core design | Approved impact resistance damage-source distinction; documented candidate diminishing-return upgrade curve and unresolved balance questions | n/a |
 | 2026-12-10 | Core design | Approved wear resistance upgrade curve and innate resistance direction; updated effective wear and unresolved stacking/economy questions | n/a |
 | 2026-12-10 | Core design | Approved 5 HP rolling wear per 100 studs at 100 starter HP; revised resistance and repair examples and flagged duration target conflict | n/a |
 | 2026-12-10 | Core design | Withdrew 200 HP candidate; retained 100 starter HP and proposed 3 HP rolling wear per 100 studs with revised smash costs | n/a |
