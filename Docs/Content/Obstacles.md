@@ -13,11 +13,11 @@ MVP set. GDD suggested defaults, not tested balance.
 
 ## Breakables
 
-| Object | Points |
-| --- | --- |
-| Cone | 5 |
-| Crate | 25 |
-| Fence | 50 |
+| Object | Points | Proposed HP cost per successful smash |
+| --- | --- | --- |
+| Cone | 5 | 1 |
+| Crate | 25 | 3 |
+| Fence | 50 | 5 |
 
 Minimum impact speed to smash: 25 studs/s.
 
@@ -31,7 +31,7 @@ Minimum impact speed to smash: 25 studs/s.
 
 ## Gameplay roles
 
-Breakables are intentional targets that reward successful impacts at the existing minimum smash speed. Hazards are obstacles to avoid: they deal damage and slow the tire. A breakable scores only once. Exact slow-down and low-speed impact behavior are not specified here.
+Breakables are intentional targets that reward successful impacts at the existing minimum smash speed. Hazards are obstacles to avoid: they deal damage and slow the tire. A breakable scores only once. Successful destruction also costs tire HP (approved); the individual HP costs above are proposals, not tested or approved tuning. Exact slow-down and low-speed impact behavior are not specified here.
 
 Obstacle placement must respect the [endless track fairness rules](../Systems/Endless%20track.md), including a reachable route and sufficient warning. Do not assume the player can instantly change lanes: steering is free and has weight.
 
