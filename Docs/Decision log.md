@@ -13,6 +13,7 @@ Newest first.
 
 | Date | Decision | Why |
 | --- | --- | --- |
+| 2026-12-10 | Traversable off-road landscape with increased tire wear; handling and grip remain distinct | Owner wants a non-straight downhill experience and meaningful surface choices; geometry and numerical tuning remain open |
 | 2026-12-10 | Speed is a high-risk, high-reward tire stat complemented by other upgrades | Owner approved stat synergy; exact speed curve, cap and impact mechanics remain open |
 | 2026-12-10 | Impact resistance reduces successful smash and solid hazard damage, but not passive wear or fall failure | Owner approved distinct endurance and destruction playstyles; numerical tuning remains open |
 | 2026-12-10 | Diminishing-return wear resistance upgrades, levels 0–10 from 0% to 50%; higher-tier tires may have innate resistance | Owner approved rewarding early upgrades; innate values, stacking, overall cap and economy remain open |
