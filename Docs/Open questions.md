@@ -42,3 +42,10 @@ These questions do not change the current phase or authorize implementation.
 - [x] Include rare repair pickups that require effort to collect.
 - [ ] Approve repair restoration, minimum spacing and collection rules (candidate: 10 HP, at most one opportunity per 1,500 studs, direct contact and immediate use).
 - [ ] Determine repair pickup introduction phase and balance against higher-tier wear resistance.
+
+## Biome progression
+
+- [x] Hybrid progression: fixed Grassy Foothills opening, followed by variable biome selection from distance-gated pools.
+- [ ] Approve candidate biome distance gates and pool membership; ensure starters see meaningful terrain variety within the 30–60 second target.
+- [ ] Determine biome stretch length, transition pieces, repeat avoidance, and whether easier biomes recur later.
+- [ ] Choose the first production biome batch and validate its terrain behavior before expanding content.
