@@ -13,6 +13,8 @@ Newest first. Say whether each change was tested.
 
 | Date | Area | Change | Tested |
 | --- | --- | --- | --- |
+| 2026-12-10 | Phase 4.5.4 fix | Likely cause, not yet confirmed: tire catching on floor joins. Flat ground is one piece again, shorter pieces only where it bends, tire collision shape changed from cylinder to ball, ground shadows off, road paint made to lie flat on bumpy bends | Not yet |
+| 2026-12-10 | Phase 4.5.4 | Owner tested in Studio: visible lines on the ground and the tire bouncing even on flat ground. Not accepted | Failed |
 | 2026-12-10 | Phase 4.5.4 | Rolling bumps (1–2 and 3–4 studs), shallow dips (2–3) and steeper stretches (12–16°) across the whole width, first 300 studs smooth. Floor now built from 5-stud pieces following the height profile; road, surfaces, obstacles and repairs follow it. No hazards just past a crest or inside a dip. Taller bumps are made longer. Start height raised to 3,000 for rebasing. Terrain tests, including a simulated tire, pass | Not yet |
 | 2026-12-10 | Environment design | Recorded owner acceptance of multiple terrain surfaces and retained current baseline | Owner reports good playtest; individual checks per development roadmap |
 | 2026-12-10 | Phase 4.5.3 | Owner tested in Studio: surfaces, wear and readout work as they should | Yes |
