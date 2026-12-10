@@ -103,3 +103,8 @@ These questions do not change the current phase or authorize implementation.
 - [x] Main road is the preferred default; off-road is a situational evasion or shortcut option, not a permanent safe bypass.
 - [x] Retain 1.25× grass wear and introduce sparse existing boulders on off-road ground for initial testing; approximately 30–50% of road obstacle density per comparable area, with most destructibles on the road.
 - [ ] Validate off-road hazard density, avoidance and re-entry; adjust only after playtesting. Future natural obstacle roster and exact values remain open.
+
+## Gentle road geometry
+
+- [x] Initial curves: straight 140-stud landscape, 70-stud road, center offset up to ±20 studs, shoulders 15–55 studs; manual steering.
+- [ ] Validate actual curvature, narrow-shoulder clearance, obstacle reachability, surface transitions and chunk joins in Studio. Fully curved landscape geometry remains later work.
