@@ -33,7 +33,7 @@ These questions do not change the current phase or authorize implementation.
 ## Durability tuning
 
 - [x] Starter-tire typical run duration: 30–60 seconds of active gameplay; not a hard limit.
-- [ ] Choose distance-based or time-based rolling wear and approve a starting rate (revised distance-based candidate: 2 HP per 100 studs; validate against the approved duration target).
+- [ ] Choose distance-based or time-based rolling wear and approve a starting rate (latest candidate: 200 starter HP, 5 HP per 100 studs before resistance; validate against the approved duration target).
 - [ ] Approve smash HP costs (candidate: cone 1, crate 3, fence 5).
 - [ ] Confirm combo resets only on hazard damage and expiry, not ordinary wear or successful smashes.
 - [ ] Confirm each smash charges HP independently of hazard hit cooldown, and whether a final smash at zero HP still scores.
@@ -49,3 +49,9 @@ These questions do not change the current phase or authorize implementation.
 - [ ] Approve candidate biome distance gates and pool membership; ensure starters see meaningful terrain variety within the 30–60 second target.
 - [ ] Determine biome stretch length, transition pieces, repeat avoidance, and whether easier biomes recur later.
 - [ ] Choose the first production biome batch and validate its terrain behavior before expanding content.
+
+## Tire stat direction
+
+- [x] Retain wear resistance and increase base rolling wear so it has meaningful progression value.
+- [ ] Approve exact HP and wear scale, resistance formula and maximum resistance; test alongside impact costs and repair values.
+- [ ] Finalize other tire statistics and upgrade effects.
