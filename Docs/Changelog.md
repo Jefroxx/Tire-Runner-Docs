@@ -13,6 +13,7 @@ Newest first. Say whether each change was tested.
 
 | Date | Area | Change | Tested |
 | --- | --- | --- | --- |
+| 2026-12-10 | Phase 1 | Old lean-and-turn animation restored (preferred for character), lean reduced from 14° to 6° so the edge lifts less | Not yet |
 | 2026-12-10 | Phase 1 | Steering still too fast and the tire looked like it floated: removed the lean (it lifted one edge), sideways movement now comes from turning while rolling, no air steering | Not yet |
 | 2026-12-10 | Phase 1 | Tire reached the edge too fast: sideways speed 40 → 22 studs/s | Not yet |
 | 2026-12-10 | Phase 1 | After a play test: gentler brake (85%, slower to take hold), speed builds up gradually from rest, heavier steering, bounce on landing. Camera accepted as is; track edges left alone | Not yet |

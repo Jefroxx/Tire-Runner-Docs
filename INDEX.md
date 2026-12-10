@@ -27,6 +27,12 @@ verified: false
 | System | Note | Source |
 |---|---|---|
 
+## Who edits what
+This folder syncs both ways with the `Tire-Runner-Docs` GitHub repo (public) about every 5 minutes.
+- **ChatGPT:** game design and documentation (`Docs/Design`, `Docs/Systems`, `Docs/Content`, `Docs/Open questions.md`). Commit to `main`; only `.md` and image files; never force push.
+- **Claude:** development, implementation notes, and test results in `Docs/Changelog.md` and `Docs/Roadmap.md`.
+- Claude: run `node "07 - Agent Instructions/Scripts/sync-tire-runner.mjs"` from the vault before starting work.
+
 ## Project rules
 - One GDD phase at a time; the user tests in Studio before the next.
 - Client drives its own tire; server owns distance, score, collisions and currency.
