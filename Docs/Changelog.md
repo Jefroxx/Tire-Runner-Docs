@@ -13,6 +13,7 @@ Newest first. Say whether each change was tested.
 
 | Date | Area | Change | Tested |
 | --- | --- | --- | --- |
+| 2026-12-10 | Phase 4.5.1 | Off-road boulders now come in open and hazardous stretches (3–6 rows, 35% open, per side), with a 12-stud clear line through each shoulder. Overall density still 40% of road; grass wear 1.25x; no new obstacle types. All values in `GameConfig`. Automated placement tests pass | Not yet |
 | 2026-12-10 | Environment design | Approved road-first route balance and situational off-road evasion; retained grass wear and added sparse boulder placement test direction | n/a |
 | 2026-12-10 | Phase 4.5.1 | Off-road boulders added to stop grass being a safe bypass (owner request). Density 40% of the road's obstacles per area (test value, `ShoulderDensity`), at most one per shoulder per row, none on the road. Grass wear unchanged at 1.25x. Placement rules pass automated tests | Not yet |
 | 2026-12-10 | Phase 4.5.1 | Playable ground widened to 140 studs: 70-stud road plus 35-stud grass shoulders, red lines at the fall edge. Wear multiplied by surface (road 1.0, grass 1.25; dirt, gravel, rocky configured only). HUD shows surface and multiplier. Obstacles and repairs stay on the road. Road still straight. Wear rules pass automated tests | Not yet |
