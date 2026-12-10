@@ -91,3 +91,5 @@ TR-PUP-001: tire repair kit, one readable base model with a distinct repair symb
 ### HP scale review — pending
 
 The 200 starter HP candidate is withdrawn; retain the 100 HP starter baseline. Approved base wear is 5 HP per 100 studs. Candidate smash costs: cone 2 HP, crate 4 HP, fence 7 HP. Existing hazard defaults remain boulder 30 HP and wall 50 HP. Candidate repair stays 10 HP, restoring 200 studs at zero resistance. At the candidate 1,500-stud minimum spacing, base wear consumes 75 HP; review spacing and restoration at maximum resistance. Earlier balance examples are historical, not current candidates. Impact and repair numerical tuning remains unapproved.
+
+Impact resistance is approved to reduce both successful smash HP costs and solid hazard damage. It does not alter passive wear or prevent falling off the track. The exact reduction formula, values and minimum effective damage remain open; obstacle base damage values are unchanged by this decision.
