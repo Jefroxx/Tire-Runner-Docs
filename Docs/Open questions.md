@@ -79,3 +79,8 @@ These questions do not change the current phase or authorize implementation.
 - [x] Keep handling and grip distinct: steering response versus terrain traction.
 - [ ] Approve surface wear multipliers, grip and wear resistance interactions, and how wear distance is measured on curved routes.
 - [ ] Determine road curves, playable terrain widths, route re-entry, optional reward placement and the phase for expanding the prototype.
+
+## Phase 3 collision tuning candidates
+
+- [ ] Confirm low-speed breakable contact: push aside, no score/HP cost/combo gain, retain 90% speed once per contact; qualifying smash retains 100% speed.
+- [ ] Confirm boulder retains 60% speed and wall 35%, with existing 30/50 HP damage and normal acceleration recovery; validate continuous-contact behavior in Studio.
