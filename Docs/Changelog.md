@@ -13,6 +13,7 @@ Newest first. Say whether each change was tested.
 
 | Date | Area | Change | Tested |
 | --- | --- | --- | --- |
+| 2026-12-10 | Core design | Retained wear resistance; documented higher wear and HP scale candidates, percentage resistance and impact/repair rebalance questions | n/a |
 | 2026-12-10 | Core design | Approved hybrid biome progression; added candidate distance bands, eligible biome pools, transition rules and open balancing questions | n/a |
 | 2026-12-10 | Core design | Approved evolving terrain direction; added modular terrain catalog, candidate biomes, encounter overlays and model requirements | n/a |
 | 2026-12-10 | Core design | Approved rare effort-based repair pickups; documented proposed restoration, spacing, encounter placement and model brief | n/a |
