@@ -73,3 +73,7 @@ Physics-based movement with weight and momentum, combined with exaggerated arcad
 - [Run loop and scoring](../Systems/Run%20loop%20and%20scoring.md)
 - [Progression](../Systems/Progression.md)
 - [Open design questions](../Open%20questions.md)
+
+## Environmental prototype before progression
+
+Owner approved Phase 4.5 as an intermediate gameplay milestone before permanent progression. Use placeholder assets, a wider traversable landscape, manual road following, gentle curves and surface-dependent rolling wear. Begin with a 70-stud road plus two 35-stud shoulders, retaining 250-stud chunks. These dimensions are for testing. Full biome content, advanced traction, final art and permanent upgrades remain deferred. Development owns the roadmap and Studio acceptance status.
