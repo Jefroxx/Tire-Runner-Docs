@@ -13,6 +13,7 @@ Newest first.
 
 | Date | Decision | Why |
 | --- | --- | --- |
+| 2026-12-10 | Manual road following (Option B); no automatic centerline steering | Owner approved player-controlled navigation and off-road freedom; curvature and geometry remain open |
 | 2026-12-10 | Successful fatal smash still awards destruction score before run ends | Preserve the reward for a successful final impact; matches reported Phase 4 implementation |
 | 2026-12-10 | Combo counts every distinct destroyed object, including simultaneous hits; score at pre-impact batch multiplier | Owner approved per-object progression and combo feedback; retain three objects per multiplier step, x10 cap and four-second expiry |
 | 2026-12-10 | Traversable off-road landscape with increased tire wear; handling and grip remain distinct | Owner wants a non-straight downhill experience and meaningful surface choices; geometry and numerical tuning remain open |
