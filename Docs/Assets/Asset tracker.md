@@ -18,7 +18,7 @@ Assets follow an iterative loop (initial model, visual critique, revision, appro
 | 4 | TR-BRK-003 Wooden fence | Breakable | Visually approved | V001 fence and V001 debris collection approved 2026-12-17. Not integrated, not tested |
 | 5 | TR-HAZ-001 Boulder | Hazard | Visually approved | V002 standard, jagged and rounded variants approved 2026-12-17 (cosmetic variants of one hazard; V001 superseded, kept). Not integrated, not tested |
 | 6 | TR-HAZ-002 Concrete wall | Hazard | Visually approved | V001 approved 2026-12-17. Non-destructible: no debris. Not integrated, not tested |
-| 7 | TR-PUP-001 Repair kit | Pickup | Not started | |
+| 7 | TR-PUP-001 Tire repair kit | Pickup | Awaiting visual approval | V001 made 2026-12-17: 3x3x2.26, 788 triangles, emerald repair toolbox with a tire-and-wrench emblem on both faces. The last MVP asset. Not integrated, not tested |
 
 Art rule for constructed assets: bevel exposed edges, but keep structural joints flush and visually connected.
 
