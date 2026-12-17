@@ -149,6 +149,24 @@ Approved 2026-12-17: sideways shift (no rotating track), 3° landscape plus 2° 
 - [x] Road, surfaces, obstacles and repairs follow the ground; fall edge and surface readout correct on bends
 - [x] Vertical terrain, wear, scoring, combo, camera, recycling and rebasing unchanged
 
+### 4.5.5B Variable terrain widths
+
+Approved 2026-12-17: Standard 70/140, Wide 70/180, Narrow 60/100; 60/20/20; stretches of 500–1,000 studs excluding changes; first 500 studs standard; Wide and Narrow only through Standard; minimum 10-stud shoulders; road wander ±20 (Standard, Wide) and ±10 (Narrow). No branches or new biomes.
+
+- [ ] Widths change gradually and readably, narrowing most gently
+- [ ] No shoulder disappears; road wander keeps both shoulders
+- [ ] Obstacles, safe routes, repairs, surfaces and the fall edge follow the local width; narrow shoulders are never traps
+- [ ] No seams, invisible bumps or bouncing at width changes
+- [ ] Curves, bumps, wear, steering, camera, scoring, combo, recycling and rebasing unchanged
+
+### Raised by Phase 4.5.5B
+
+- **Narrowing takes 400 studs, not 250 (test value):** the road's wander range also shrinks, which adds heading; at 250 the worst case went past what steering can follow. Widening stays 250.
+- **Reachability (calculated, 30 seeds, 3.6 million studs):** road and ground together peak at 6.8° against the 7.3° the tire can follow at top speed, and exceed the approved 5° about 0.2% of the time (during narrowing). A tire on the very outer edge while the ground narrows and bends the same way can need slightly more than it has at top speed.
+- **Collision:** a piece of floor is as wide as the wider end, so the tire can roll up to about 0.75 studs past the painted edge while the width changes. The fall rule uses the same width, so they agree.
+- **Narrow hillside:** shoulders are 10–30 studs wide, so off-road hazards appear only where there is room.
+- **More parts where widths change:** painted pieces are 5 studs and floor pieces 10 there.
+
 ### Raised by Phase 4.5.5A
 
 - **Reachability (calculated):** sideways speed is capped at 16 studs/s, so at 125 studs/s the tire can follow about 7.3° of heading. Landscape and road together stay within 5°, which needs 10.9 studs/s there (68%).
