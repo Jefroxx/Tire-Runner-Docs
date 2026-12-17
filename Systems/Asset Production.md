@@ -98,7 +98,7 @@ Runs only after all seven assets are visually approved and the owner authorizes 
 |---|---|---|---|
 | 1 | TR-TIR-001 Starter tire | **Visually approved** (V002, 2026-12-17) | Not integrated, not tested. V001 kept, superseded (its FBX is 6.25x too large). 1,992 triangles, 3 x 7.199 x 7.199 |
 | 2 | TR-BRK-002 Wooden crate (intact + debris collection) | **Visually approved** (v002 crate and v002 debris, 2026-12-17; v001 superseded) | V002 made 2026-12-17 from the owner's feedback. Not integrated, not tested. See crate V002 notes below |
-| 3 | TR-BRK-001 Traffic cone | Not started | |
+| 3 | TR-BRK-001 Traffic cone | **Awaiting visual approval** (v001, intact cone plus an experimental bent variant) | Initial model made 2026-12-17. Not integrated, not tested. See cone notes below |
 | 4 | TR-BRK-003 Wooden fence | Not started | |
 | 5 | TR-HAZ-001 Boulder | Not started | |
 | 6 | TR-HAZ-002 Concrete wall | Not started | |
@@ -145,3 +145,20 @@ Revision from the owner's visual feedback. Status: **crate and debris collection
 - Debris lives about 0.7 to 1.2 seconds, then fades or shrinks before cleanup.
 - Debris has no gameplay collisions and causes no extra damage (the crate's Damage 4 and Score 25 are unchanged).
 - Done with procedural Roblox effects; no Blockbench destruction animation is required.
+
+### Traffic cone V001 (TR-BRK-001), built 2026-12-17
+Initial model by Claude from the owner's brief, using Starter Tire V002 and Wooden Crate V002 as visual benchmarks. Status: **awaiting visual approval** (intact cone), with an **experimental bent variant** also awaiting review. Not integrated, not tested. The crate was approved the same day.
+- **Fit:** exactly 2.4 x 3 x 2.4 studs, origin at the centre of the existing Cone hitbox (x,z -1.2..1.2, y -1.5..1.5). Gameplay values read from the repo and untouched: Damage 2, Score 5, SpeedKept 1. Placeholder (a base plate with stacked orange/white cylinders) and hitbox unchanged.
+- **Triangles:** **460** (Base 60, Cone 400), inside the 200 to 500 budget. The bent variant has the same topology, also 460.
+- **Design:** charcoal base plate with cut corners and a bevelled top edge; one 16-sided orange cone, radius 0.98 at the foot narrowing to 0.26 at the top, so the silhouette is a wide, slightly exaggerated taper; two raised off-white stripes (wide lower, narrow upper, relief 0.035 with a bevel) built into the cone surface; a shallow dark opening and a lighter top bevel. Intentional flat shading, palette texture only. The cone sits flush on the plate (art rule: no chamfer across a joint).
+- **Palette:** cone_palette_v001.png, 32 x 32, 6 swatches: traffic orange #ff6a13, light orange #ff8b3c, off-white #fffaf0, stripe bevel #ebe5d4, charcoal #30323a, dark opening #1c1d22. The stripe colour was brightened during production because flat shading made it read grey.
+- **Bent variant (experimental):** the same mesh bent 46 degrees and pinched around the middle, base plate identical and the foot still attached, fits inside the same 2.4 x 3 x 2.4 envelope (top at y 1.403). Meant to compare how a flexible cone reads; subject to visual approval. It is not an animation.
+- **No debris:** a cone does not shatter, so no debris pieces were made.
+- **Files:** Destructibles/cone_traffic_v001.bbmodel and cone_traffic_bent_v001.bbmodel; exports (FBX, GLB, OBJ) in Exports/Destructibles; previews in Previews: hero, multi-angle sheet, intact-versus-bent comparison, readability at four apparent sizes, scale family with the crate and the tire.
+- **Verification:** verify-cone.mjs, 36 of 36: dimensions, origin, triangle budget, winding and outward faces, no loose vertices, no z-fighting, UVs and texture, mirror symmetry, palette roles, stripe relief, plate bevel, hierarchy, bent fit and topology, OBJ, GLB and FBX. The new loose-vertex check also found none in any earlier asset.
+- **Limitations:** (1) At 460 triangles it is near the top of the range; 12 sides would cut about a quarter of them if wanted. (2) The base plate and cone are two meshes (one MeshPart when imported from OBJ or GLB). (3) Roblox lighting and import are untested. (4) The opening is tiny and only visible from above. (5) The bent variant leans toward +x only.
+
+### Proposed cone impact effect (PROPOSED, for the later Roblox integration; not implemented, not approved)
+- The cone is knocked forward and outward on a valid smash, tumbles briefly around its centre pivot (the model origin is the hitbox centre), then fades or disappears.
+- Optionally show the bent variant for the tumble (experimental).
+- Purely cosmetic: no collision, no extra damage, no change to score (5), damage (2) or speed rules. No wooden-style debris, and no Blockbench destruction animation is required; procedural Roblox effects only.
