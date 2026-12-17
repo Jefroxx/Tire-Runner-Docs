@@ -19,7 +19,7 @@ One phase at a time, tested in Studio before the next starts. Phases 1–4 are t
 | 2 Endless track | Done | Accepted 2026-12-10; rebasing tried at a shortened 1,500 studs, not yet at 10,000 |
 | 3 Obstacles | Done | Owner play test 2026-12-10: feels good. Not separately confirmed: low-speed bump (T key), two hazards within 0.6 s |
 | 4 Run loop | In progress | Loop played by the owner; combo refinement waiting for a test. Restart and death cases not individually confirmed |
-| 4.5 Environmental gameplay | In progress | 4.5.1–4.5.4 accepted (4.5.4 on 2026-12-17) |
+| 4.5 Environmental gameplay | In progress | 4.5.1–4.5.4 accepted; 4.5.5A written, waiting for a Studio test |
 | 5 Progression | Not started | |
 | 6 Content | Not started | |
 | 7 Polish | Not started | |
@@ -137,6 +137,25 @@ Approved 2026-12-10. One milestone at a time, each tested in Studio.
 | Impact resistance as a straight percentage | Experimental |
 
 **Impact grouping (development choice):** objects touched in the same server physics step are one impact. Two objects a few studs apart along the track count as two impacts, so the second can earn a higher multiplier.
+
+### 4.5.5A Fully curved landscape
+
+Approved 2026-12-17: sideways shift (no rotating track), 3° landscape plus 2° road wander (5° combined), ±100 studs, first 500 studs straight. Variable widths (4.5.5B), branches and sharp turns are not part of it.
+
+- [ ] Whole ground bends gently; manual steering unchanged; no automatic turning
+- [ ] Curves are reachable with the current steering, including at top speed
+- [ ] Nearing the ±100 limit gives gradual direction changes, never abrupt reversals
+- [ ] No gaps, lines or steps at piece or chunk joins, on the road, surfaces or the red edge
+- [ ] Road, surfaces, obstacles and repairs follow the ground; fall edge and surface readout correct on bends
+- [ ] Vertical terrain, wear, scoring, combo, camera, recycling and rebasing unchanged
+
+### Raised by Phase 4.5.5A
+
+- **Reachability (calculated):** sideways speed is capped at 16 studs/s, so at 125 studs/s the tire can follow about 7.3° of heading. Landscape and road together stay within 5°, which needs 10.9 studs/s there (68%).
+- **Road wander is gentler:** its curves were cut from 5° to 2° (same ±20-stud limit), so the road reaches the edges of its range less often than in 4.5.2.
+- **Near the ±100 limit** a curve keeps its length and its angle shrinks to fit, and curves back toward the middle become more likely. Test values.
+- **Looks to check in Studio:** ground pieces step sideways by up to 0.26 studs where the ground bends (not turned, so no wedges); the red edge line follows the true curve. Parts per chunk rise where the ground bends.
+- **Safe lane:** the lane through obstacles now follows road and ground together, and stays within its 5-stud-per-row limit.
 
 ### Raised by Phase 4.5.4
 

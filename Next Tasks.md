@@ -10,6 +10,7 @@ verified: false
 # Next Tasks
 
 ## Now
+- [ ] Test Phase 4.5.5A curved landscape — done when: user accepts it
 - [x] Test Phase 4.5.4 terrain — accepted 2026-12-17
 - [ ] Confirm the combo refinement (progress readout, floating points)
 - [ ] Decide whether curves should force steering (see Roadmap)
