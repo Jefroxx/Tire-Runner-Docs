@@ -17,7 +17,7 @@ Assets follow an iterative loop (initial model, visual critique, revision, appro
 | 3 | TR-BRK-001 Traffic cone | Breakable | Visually approved | V001 intact cone and V001 bent variant approved 2026-12-17. Not integrated, not tested |
 | 4 | TR-BRK-003 Wooden fence | Breakable | Visually approved | V001 fence and V001 debris collection approved 2026-12-17. Not integrated, not tested |
 | 5 | TR-HAZ-001 Boulder | Hazard | Visually approved | V002 standard, jagged and rounded variants approved 2026-12-17 (cosmetic variants of one hazard; V001 superseded, kept). Not integrated, not tested |
-| 6 | TR-HAZ-002 Concrete wall | Hazard | Awaiting visual approval | V001 made 2026-12-17: 12x6x2, 384 triangles, industrial concrete barrier with one yellow and charcoal hazard band, fills the whole hitbox. Non-destructible: no debris. Not integrated, not tested |
+| 6 | TR-HAZ-002 Concrete wall | Hazard | Visually approved | V001 approved 2026-12-17. Non-destructible: no debris. Not integrated, not tested |
 | 7 | TR-PUP-001 Repair kit | Pickup | Not started | |
 
 Art rule for constructed assets: bevel exposed edges, but keep structural joints flush and visually connected.

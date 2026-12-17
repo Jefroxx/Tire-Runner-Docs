@@ -90,7 +90,7 @@ No change to `default.project.json` is needed. These files land under the three 
 | Mesh and texture asset id placeholders | `roblox.mesh_asset_id`, `roblox.texture_asset_id` (all `PLACEHOLDER_NOT_UPLOADED`) |
 | Import, integration, testing status | `import_status`, `integration_status`, `testing_status` (all "Not ..." today) |
 
-Current manifest state: 5 of 7 MVP assets approved (tire V002, crate V002 with debris, cone V001 with bent variant, fence V001 with debris, boulder V002 with its three variants). The wall V001 is made and awaiting approval (its entry is filled in); the repair kit is not started and has an empty entry. The small rocks are an approved non-MVP environmental asset.
+Current manifest state: 6 of 7 MVP assets approved (tire V002, crate V002 with debris, cone V001 with bent variant, fence V001 with debris, boulder V002 with its three variants, concrete wall V001). The repair kit is the last asset and is being modelled. The small rocks are an approved non-MVP environmental asset.
 
 **Pivot warning:** Roblox is believed to centre a MeshPart on the middle of its mesh **bounds**, not on the model origin. For the tire, crate, cone, fence and the standard boulder the two coincide. For the **rounded boulder** (top at +2.6, offset -0.2 in y) and the **bent cone** they do not, so the visual must be offset by `bounds_centre_offset_studs` to stay lined up with the hitbox. To be confirmed in the pilot.
 

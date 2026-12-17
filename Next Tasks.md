@@ -23,7 +23,7 @@ verified: false
 - [x] Traffic cone V001 and bent variant visually approved 2026-12-17 (integration and testing pending the batch phase)
 - [x] Wooden fence V001 and debris visually approved 2026-12-17 (integration and testing pending the batch phase)
 - [x] Boulder V002 (standard, jagged, rounded) and the small environmental rocks visually approved 2026-12-17 (integration and testing pending the batch phase)
-- [ ] Concrete wall V001 made: owner and ChatGPT review the previews (Tire Runner Assets/Previews), then revise or approve
+- [x] Concrete wall V001 visually approved 2026-12-17 (integration and testing pending the batch phase)
 - [ ] Then the repair kit, when the owner asks for it (not started until the wall is reviewed)
 - [x] Batch integration plan and import manifest documented 2026-12-17 (proposed only; see Systems/Asset Integration Plan)
 - [ ] Batch Roblox integration: only after all 7 are visually approved and the owner authorizes it; it starts with the pilot import
