@@ -11,7 +11,7 @@ verified: false
 
 > **PROPOSED PROCEDURE. NOTHING IN THIS NOTE HAS BEEN DONE.** No asset has been imported, uploaded, published or wired in, no placeholder was replaced, and no gameplay code, hitbox, collider or Rojo file was changed. Integration starts only when the owner explicitly authorizes it. All seven MVP categories are visually approved (2026-12-17).
 
-Related: [[Asset Integration Plan]] (architecture, effects, pilot checks, owner decisions), [[Asset Production]] (how the models were made), [[Import Manifest]]. The package is `Tire Runner Assets/ImportPackage/` (142 files; `manifest.json`, `INDEX.md`, `IMPORT-CHECKLIST.md`). The technical audit is `Tire Runner Assets/audit/final-audit.md` (0 issues, 2 notes).
+Phase I1, the pilot with the Starter Tire, is prepared in [[Pilot Import I1 - Starter Tire]] (the owner chose the tire for the pilot instead of the crate). Related: [[Asset Integration Plan]] (architecture, effects, pilot checks, owner decisions), [[Asset Production]] (how the models were made), [[Import Manifest]]. The package is `Tire Runner Assets/ImportPackage/` (142 files; `manifest.json`, `INDEX.md`, `IMPORT-CHECKLIST.md`). The technical audit is `Tire Runner Assets/audit/final-audit.md` (0 issues, 2 notes).
 
 **Legend.** **[M]** needs the owner in Roblox Studio (their account, import dialogs, publishing). **[A]** the agent can do it by editing files, running scripts or, when the Studio MCP is connected, `execute_luau`. **[M+A]** the agent prepares, the owner confirms or performs the account step. Things marked *(verify)* are believed from Roblox documentation or the plan and have not been tested here.
 
@@ -42,7 +42,7 @@ Related: [[Asset Integration Plan]] (architecture, effects, pilot checks, owner 
 ## 3. Pilot asset import (**[M]**, observed)
 
 Pilot set: crate + one debris piece, tire, crate debris FBX, bent cone, rounded boulder.
-1. In Studio, File > Import (Ctrl+M). Settings to start from: **Scale Unit = Studs**, Anchored on, Upload to Roblox on, Merge Meshes **off**. Import `ImportPackage/breakables/crate_wooden_v002.fbx`.
+1. In Studio, File > Import (Ctrl+M). Settings to start from: **Scale Unit = Studs**, Anchored on. **Merge Meshes ON for consolidated visuals** (an FBX has one geometry per Blockbench element: the tire has 5, so it imports as several MeshParts unless merged; or use the single-mesh OBJ or GLB), **OFF for debris** (each piece must stay separate). Upload to Roblox off for the first local look, on only after the owner chooses the owning account. (Corrected 2026-12-17: an earlier version of this note said Merge Meshes off for everything.) Import `ImportPackage/breakables/crate_wooden_v002.fbx`.
 2. Look at the result's hierarchy. An FBX is expected to arrive as a `MeshPart` directly inside the top-level `Model`; a GLB as a nested `Model` with one `MeshPart` per primitive. Do not assume; record what you see.
 3. Import the palette `ImportPackage/textures/crate_palette_v002.png` as an image.
 4. Repeat for the tire, the bent cone, the rounded boulder, and the crate debris FBX (does it split into independent MeshParts with per-piece pivots?). Compare with one per-piece OBJ import.

@@ -25,3 +25,18 @@ Art rule for constructed assets: bevel exposed edges, but keep structural joints
 Not part of the MVP set: TR-ENV-001 Small rocks (2 pieces preserved from Boulder V001), Environment, **Visually approved** 2026-12-17 as reusable environmental assets. Not integrated.
 
 Status: Not started, In production, Awaiting visual approval, Revision required, Visually approved, Integrated, Tested or Completed. Completed means integrated in Roblox and tested; visual approval alone is not completion.
+
+## Roblox integration tracker (actual progress, updated 2026-12-17)
+
+Phase I1 is the pilot import of the Starter Tire V002 (see Systems/Pilot Import I1 - Starter Tire). **Prepared, not performed**: no asset has been imported or published. The other assets are in Phase I2, which starts only after the owner confirms the pilot.
+
+| Asset | Export validated | Imported | Published | Texture verified | Integration | Gameplay tested |
+| --- | --- | --- | --- | --- | --- | --- |
+| TR-TIR-001 Starter tire V002 (pilot, Phase I1) | Done | Pending (owner) | Pending (owner) | Pending | Pending | Not done |
+| TR-BRK-001 Traffic cone V001 (+ bent) | Done | Not started | Not started | Not started | Not started | Not done |
+| TR-BRK-002 Wooden crate V002 (+ debris) | Done | Not started | Not started | Not started | Not started | Not done |
+| TR-BRK-003 Wooden fence V001 (+ debris) | Done | Not started | Not started | Not started | Not started | Not done |
+| TR-HAZ-001 Boulder V002 (3 variants) | Done | Not started | Not started | Not started | Not started | Not done |
+| TR-HAZ-002 Concrete wall V001 | Done | Not started | Not started | Not started | Not started | Not done |
+| TR-PUP-001 Tire repair kit V002 | Done | Not started | Not started | Not started | Not started | Not done |
+| TR-ENV-001 Small rocks V001 (non-MVP) | Done | Not started | Not started | Not started | Not started | Not done |

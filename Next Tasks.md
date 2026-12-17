@@ -26,7 +26,7 @@ verified: false
 - [x] Concrete wall V001 visually approved 2026-12-17 (integration and testing pending the batch phase)
 - [x] Repair kit V002 visually approved 2026-12-17 (V001 archived). All 7 MVP categories approved; final audit 0 issues; import package built (Tire Runner Assets/ImportPackage)
 - [x] Owner authorized Roblox batch integration 2026-12-17; the owner runs the pilot import and uploads in Studio, guided step by step. Procedure: [[Roblox Batch Import Procedure]]
-- [ ] Pilot import (crate first), then asset-owning account/group, then the rest
+- [ ] Phase I1 pilot (Starter Tire V002): owner follows Systems/Pilot Import I1 - Starter Tire (Stage A local import, then Stage B upload once the owning account or group is chosen) and reports the results; the assistant records ids. Phase I2 (remaining assets) waits for the owner's confirmation
 - [x] Baseline committed in the game repo (75ccafa on master, contents unreviewed by the assistant); work happens on branch asset-integration
 - [x] Batch integration plan and import manifest documented 2026-12-17 (proposed only; see Systems/Asset Integration Plan)
 - [ ] Batch Roblox integration: only after all 7 are visually approved and the owner authorizes it; it starts with the pilot import

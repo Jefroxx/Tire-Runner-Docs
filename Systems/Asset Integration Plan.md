@@ -134,7 +134,7 @@ Current manifest state: **7 of 7 MVP assets approved** (all categories, 2026-12-
 
 Nothing here is assumed to work. In particular, Blockbench animation export and automated importing are **not** assumed; the first import is done by hand with Studio's Asset Manager (Bulk Import) and observed. Automation through the Studio MCP or Open Cloud is only considered afterwards, and only if it is shown to work.
 
-**Pilot set:** (1) the **crate** with one debris piece and the crate palette (scale, orientation, texture, flat shading); (2) the **tire** (pivot and the `SpinMotor`); (3) the crate debris **FBX** (does it split into independent MeshParts with correct per-piece pivots, and does the per-piece OBJ import match?); (4) the **bent cone** and the **rounded boulder** (the bounds-centre offset).
+**Owner decision 2026-12-17: Phase I1 pilots the Starter Tire V002 first** (see [[Pilot Import I1 - Starter Tire]]); the rest of this pilot set follows in Phase I2. **Pilot set:** (1) the **crate** with one debris piece and the crate palette (scale, orientation, texture, flat shading); (2) the **tire** (pivot and the `SpinMotor`); (3) the crate debris **FBX** (does it split into independent MeshParts with correct per-piece pivots, and does the per-piece OBJ import match?); (4) the **bent cone** and the **rounded boulder** (the bounds-centre offset).
 
 | Check | Pass when |
 |---|---|
