@@ -19,7 +19,7 @@ One phase at a time, tested in Studio before the next starts. Phases 1–4 are t
 | 2 Endless track | Done | Accepted 2026-12-10; rebasing tried at a shortened 1,500 studs, not yet at 10,000 |
 | 3 Obstacles | Done | Owner play test 2026-12-10: feels good. Not separately confirmed: low-speed bump (T key), two hazards within 0.6 s |
 | 4 Run loop | In progress | Loop played by the owner; combo refinement waiting for a test. Restart and death cases not individually confirmed |
-| 4.5 Environmental gameplay | In progress | 4.5.1–4.5.4 accepted; 4.5.5A accepted; 4.5.5B in progress |
+| 4.5 Environmental gameplay | In progress | 4.5.1–4.5.4 accepted; 4.5.1–4.5.5B accepted; 4.5.6 in design |
 | 5 Progression | Not started | |
 | 6 Content | Not started | |
 | 7 Polish | Not started | |
@@ -153,11 +153,11 @@ Approved 2026-12-17: sideways shift (no rotating track), 3° landscape plus 2° 
 
 Approved 2026-12-17: Standard 70/140, Wide 70/180, Narrow 60/100; 60/20/20; stretches of 500–1,000 studs excluding changes; first 500 studs standard; Wide and Narrow only through Standard; minimum 10-stud shoulders; road wander ±20 (Standard, Wide) and ±10 (Narrow). No branches or new biomes.
 
-- [ ] Widths change gradually and readably, narrowing most gently
-- [ ] No shoulder disappears; road wander keeps both shoulders
-- [ ] Obstacles, safe routes, repairs, surfaces and the fall edge follow the local width; narrow shoulders are never traps
-- [ ] No seams, invisible bumps or bouncing at width changes
-- [ ] Curves, bumps, wear, steering, camera, scoring, combo, recycling and rebasing unchanged
+- [x] Widths change gradually and readably, narrowing most gently
+- [x] No shoulder disappears; road wander keeps both shoulders
+- [x] Obstacles, safe routes, repairs, surfaces and the fall edge follow the local width; narrow shoulders are never traps
+- [x] No seams, invisible bumps or bouncing at width changes
+- [x] Curves, bumps, wear, steering, camera, scoring, combo, recycling and rebasing unchanged
 
 ### Raised by Phase 4.5.5B
 
