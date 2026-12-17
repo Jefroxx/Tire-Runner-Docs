@@ -18,6 +18,9 @@ A Roblox endless downhill runner: steer a rolling tire, dodge hazards, smash bre
 - [Core systems](Systems/index.md)
 - [Content](Content/index.md)
 
+## Team
+- [Development Rules and Team Onboarding](Development/Development%20Rules%20and%20Team%20Onboarding.md)
+
 ## Tracking
 - [Development roadmap](Roadmap.md)
 - [Asset tracker](Assets/Asset%20tracker.md)

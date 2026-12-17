@@ -33,7 +33,7 @@ Why: lets all teams work in parallel without breaking tested gameplay.
 
 ## D-004 · 2026-12-17 · Task management and repositories
 Status: accepted
-Decision: private GitHub repositories Tire-Runner-Game (source, Issues, technical discussion) and Tire-Runner-Assets (shared asset workspace); one private GitHub Project "Tire Runner — Development HQ" open to all seven members is authoritative for task assignment and progress; Obsidian/Quartz stays authoritative for design and technical specs; the Tire-Runner-Docs repo and Quartz site are retained. Protection of main with required review was requested but GitHub refused it on this plan for private repos, so review is a team rule until a paid plan or another option is chosen (task TR-DEC-22).
+Decision: private GitHub repositories Tire-Runner-Game (source, Issues, technical discussion) and Tire-Runner-Assets (shared asset workspace); one private GitHub Project "Tire Runner — Development HQ" open to all seven members is authoritative for task assignment and progress; Obsidian/Quartz stays authoritative for design and technical specs; the Tire-Runner-Docs repo and Quartz site are retained. Protection of main with required review is not used: GitHub requires a paid plan for private repositories and the owner decided (2026-12-17) not to buy one for now. See D-007.
 
 ## D-005 · 2026-12-17 · Documentation ownership
 Status: accepted
@@ -42,3 +42,10 @@ Decision: Creative & Design owns game design, art direction, asset standards and
 ## D-006 · 2026-12-17 · Audio ownership
 Status: accepted
 Decision: audio production, selection and direction belong to Creative & Design; technical implementation belongs to the relevant engineering team.
+
+## D-007 · 2026-12-17 · Manually enforced development rules instead of branch protection
+Status: accepted (owner, 2026-12-17)
+Context: GitHub branch protection and required reviews are unavailable on private repositories without a paid plan.
+Decision: no GitHub Pro and no branch protection for now. The team follows mandatory development rules in CONTRIBUTING.md in the game repository, which is authoritative for technical and process rules: no direct or force pushes to main; approved-issue-only work; tasks claimed before starting; one branch per task named by Task ID; a pull request for every change to main; at least one non-author reviewer; only designated reviewers merge and nobody merges their own work; an approval matrix that keeps game design, balancing, approved mechanics, creative direction and production releases with project leadership while routine technical changes are peer-reviewed; a Definition of Done; accountability for AI-generated code; no credentials in the repository; an accurate Project. Designated reviewers are defined by role (Creative & Design: Project Lead and Creative Partner; Core Gameplay: two technical reviewers; Game Systems: both developers) with GitHub usernames pending assignment; regular team development starts when the project lead finishes task TR-D-011. PR #96 (the setup PR) was merged under a one-time project lead exception.
+Why: seven people can work in parallel without spending money, and the project lead is not a bottleneck for routine changes.
+Consequences: enforcement is by the team and by reverting violations; revisit if a paid plan is bought. Quartz carries only an onboarding page that links to CONTRIBUTING.md and must not copy its rules.

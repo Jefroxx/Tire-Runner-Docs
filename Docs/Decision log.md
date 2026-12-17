@@ -13,6 +13,7 @@ Newest first.
 
 | Date | Decision | Why |
 | --- | --- | --- |
+| 2026-12-17 | Manually enforced development rules instead of paid branch protection; CONTRIBUTING.md is authoritative for technical rules | Owner declined GitHub Pro; peer review keeps routine changes away from the project lead while design, balance, mechanics, creative direction and releases stay with leadership |
 | 2026-12-10 | Retain multiple-surface prototype as working baseline | Owner reported successful playtest; final balance and physical surface effects remain open |
 | 2026-12-10 | Initial gentle curves use a straight 140-stud landscape and 70-stud road with ±20-stud center offset | Owner accepted subtle road changes; shoulders vary 15–55 studs, full landscape curvature deferred |
 | 2026-12-10 | Main road preferred by default; off-road is a situational detour with extra wear and sparse hazards | Owner approved retaining 1.25× grass wear and adding natural hazards rather than making off-road equally optimal or permanently safe; initial density is for testing |
