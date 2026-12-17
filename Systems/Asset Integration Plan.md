@@ -12,7 +12,7 @@ verified: false
 > **PROPOSED ARCHITECTURE. NOTHING IN THIS NOTE IS IMPLEMENTED.**
 > No asset has been imported, uploaded or wired in. No gameplay code, hitbox, Rojo file or place file was changed. This note only records the plan and what the repo looks like today. Integration starts only when **all seven MVP assets are visually approved and the owner explicitly authorizes it**.
 
-Related: [[Asset Production]] (how models are made and approved), [[Import Manifest]] (the per-asset table), `Tire Runner Assets/import-manifest.json` (the machine-readable manifest, authoritative), `Tire Runner Assets/registry.json`.
+Related: [[Roblox Batch Import Procedure]] (the exact step-by-step procedure and who does what), [[Asset Production]] (how models are made and approved), [[Import Manifest]] (the per-asset table), `Tire Runner Assets/import-manifest.json` (the machine-readable manifest, authoritative), `Tire Runner Assets/registry.json`.
 
 ## 1. Where things stand (read from the repo on 2026-12-17, read-only)
 
@@ -90,7 +90,7 @@ No change to `default.project.json` is needed. These files land under the three 
 | Mesh and texture asset id placeholders | `roblox.mesh_asset_id`, `roblox.texture_asset_id` (all `PLACEHOLDER_NOT_UPLOADED`) |
 | Import, integration, testing status | `import_status`, `integration_status`, `testing_status` (all "Not ..." today) |
 
-Current manifest state: 6 of 7 MVP assets approved (tire V002, crate V002 with debris, cone V001 with bent variant, fence V001 with debris, boulder V002 with its three variants, concrete wall V001). The repair kit V002 is the last asset; it is made and awaiting approval (V001 passed initial review with revisions and is kept; the manifest entry points at V002). The small rocks are an approved non-MVP environmental asset.
+Current manifest state: **7 of 7 MVP assets approved** (all categories, 2026-12-17). Earlier in production it read 6 of 7 (tire V002, crate V002 with debris, cone V001 with bent variant, fence V001 with debris, boulder V002 with its three variants, concrete wall V001). The repair kit V002 is the last asset; it is made and awaiting approval (V001 passed initial review with revisions and is kept; the manifest entry points at V002). The small rocks are an approved non-MVP environmental asset.
 
 **Pivot warning:** Roblox is believed to centre a MeshPart on the middle of its mesh **bounds**, not on the model origin. For the tire, crate, cone, fence and the standard boulder the two coincide. For the **rounded boulder** (top at +2.6, offset -0.2 in y) and the **bent cone** they do not, so the visual must be offset by `bounds_centre_offset_studs` to stay lined up with the hitbox. To be confirmed in the pilot.
 
@@ -111,7 +111,7 @@ Current manifest state: 6 of 7 MVP assets approved (tire V002, crate V002 with d
 | Tire | Replace `Visual`, `Rim`, `SpokeA` and `SpokeB` with one MeshPart named `Visual`; keep `Collider`, `SpinMotor` and every stat. Its pivot is the wheel centre, so the existing spin about X is unchanged. The Blockbench `roll_test` animation is **not** used. |
 | Crate, Fence | One consolidated MeshPart. Debris is separate (section 6). |
 | Cone | One consolidated MeshPart (intact). The bent cone is used only by the tumble effect. |
-| Boulder | One consolidated MeshPart. The three approved variants are cosmetic, proposed 40% standard, 30% jagged, 30% rounded. Random Y rotation, if used, should be in 90-degree steps (arbitrary angles overhang the hitbox footprint by up to ${wmax}%; see the boulder note in Asset Production). Variant selection is **not implemented** and needs approval first; when built it should come from an independent hash of the obstacle position so the spawner's random sequence, and therefore obstacle placement, does not change. |
+| Boulder | One consolidated MeshPart. The three approved variants are cosmetic, proposed 40% standard, 30% jagged, 30% rounded. Random Y rotation, if used, should be in 90-degree steps (arbitrary angles overhang the hitbox footprint by up to 6.6%; see the boulder note in Asset Production). Variant selection is **not implemented** and needs approval first; when built it should come from an independent hash of the obstacle position so the spawner's random sequence, and therefore obstacle placement, does not change. |
 | Wall, Repair kit | Same recipe once approved. |
 | Effects | Replace `shatter()` in `ImpactController` with the effect modules below (this touches gameplay-adjacent client code but no rule; needs approval). |
 
@@ -179,3 +179,5 @@ Nothing here is assumed to work. In particular, Blockbench animation export and 
 | `import-manifest.json` and `Tools/make-import-manifest.mjs` | **Implemented** (a data file and a script outside the game repo; it changes no model and no game file) |
 | Any import, upload, id, visual swap or effect | **Not done** |
 | Models and exports for approved assets | **Implemented** (see [[Asset Production]]) |
+| `Tire Runner Assets/ImportPackage/` (142 files, approved versions only, shared textures stored once) and `audit/final-audit.md` | **Implemented** (2026-12-17; files outside the game repo; nothing imported) |
+| [[Roblox Batch Import Procedure]] | **Written, proposed**, nothing executed |

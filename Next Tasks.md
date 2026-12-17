@@ -24,7 +24,9 @@ verified: false
 - [x] Wooden fence V001 and debris visually approved 2026-12-17 (integration and testing pending the batch phase)
 - [x] Boulder V002 (standard, jagged, rounded) and the small environmental rocks visually approved 2026-12-17 (integration and testing pending the batch phase)
 - [x] Concrete wall V001 visually approved 2026-12-17 (integration and testing pending the batch phase)
-- [ ] Repair kit V002 made (V001 minor revisions applied) with the V002 lineup and debris overview: owner reviews the previews (Tire Runner Assets/Previews), then approves or revises. Batch integration waits for explicit owner approval
+- [x] Repair kit V002 visually approved 2026-12-17 (V001 archived). All 7 MVP categories approved; final audit 0 issues; import package built (Tire Runner Assets/ImportPackage)
+- [ ] Owner decision: authorize Roblox batch integration, name the asset-owning account or group, and say who runs the pilot import. Procedure: [[Roblox Batch Import Procedure]]. Nothing is imported until then
+- [ ] Before integration: the game repo has uncommitted gameplay work (landscape, route, repair spacing); commit a baseline first
 - [x] Batch integration plan and import manifest documented 2026-12-17 (proposed only; see Systems/Asset Integration Plan)
 - [ ] Batch Roblox integration: only after all 7 are visually approved and the owner authorizes it; it starts with the pilot import
 
