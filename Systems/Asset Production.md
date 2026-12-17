@@ -13,6 +13,9 @@ A separate workstream from gameplay. It does not edit the game repo until the ba
 
 **Asset folder (binaries live here, not in this vault):** `C:\Users\matto\Documents\Tire Runner Assets` (README.md, registry.json inside).
 
+## Iterative creative workflow (decided 2026-12-17)
+Assets are not held back for detailed specifications. Claude makes an **initial model** from the established art direction (benchmark: Starter Tire V002), the asset's gameplay purpose and the technical constraints. The owner and ChatGPT then give **visual critique** on the previews, Claude produces a **revision** as a new versioned file, and the owner gives **approval**. Repeat critique and revision as needed. An asset is only started when the owner asks for it; never start the next one on my own.
+
 ## Batch production workflow (decided 2026-12-17)
 All seven MVP assets are produced and visually approved first. Roblox integration is one dedicated batch phase afterwards, started only when every asset is visually approved **and** the owner explicitly authorizes it. This replaces the earlier plan of integrating each model right after its approval.
 
@@ -21,7 +24,7 @@ All seven MVP assets are produced and visually approved first. Roblox integratio
 **Benchmark:** Starter Tire V002 (visually approved 2026-12-17). Later assets keep its stylized low-poly arcade look, moderate detail, subtle bevels, intentional flat shading and palette-based textures.
 
 **For each asset:**
-1. Wait for the owner's creative direction and model specifications (never start or design an asset without them).
+1. Owner asks for the asset and gives its role and constraints (size, origin, budget). Claude designs the initial model from the art direction; detailed specifications are not required.
 2. Generate the native Blockbench model.
 3. Produce the required textures.
 4. Create animation or debris assets where specified.
@@ -29,7 +32,7 @@ All seven MVP assets are produced and visually approved first. Roblox integratio
 6. Generate hero and multi-angle previews.
 7. Validate dimensions, pivot, geometry, triangle count and texture mapping.
 8. Submit for visual review.
-9. Apply revisions as new versioned files (never overwrite).
+9. Owner and ChatGPT critique the previews; Claude applies revisions as new versioned files (never overwrite), repeating until approved.
 10. Record visual approval in the registry and docs.
 
 **Until integration is authorized:** do not modify the gameplay repo, replace placeholders, or change collision, hitboxes, mechanics or statistics. Keep all earlier asset versions.
@@ -37,8 +40,8 @@ All seven MVP assets are produced and visually approved first. Roblox integratio
 **Statuses** (registry `status`, and the Asset tracker):
 | Status | Meaning |
 |---|---|
-| Not started | No specification received, no work done |
-| In production | Specification received; model, textures, animation or debris being made |
+| Not started | The owner has not asked for it yet |
+| In production | Initial model, textures, animation or debris being made |
 | Awaiting visual approval | Exports, previews and validation done; submitted for review |
 | Revision required | Owner asked for changes; a new version is being made |
 | Visually approved | Owner accepted the look. Not yet in Roblox |
@@ -47,6 +50,7 @@ All seven MVP assets are produced and visually approved first. Roblox integratio
 | Completed | Integrated and tested. Only then is the asset complete |
 
 ## Technical workflow (tools)
+- Shape toolkit: `Tools/lib/shapes.mjs` (chamfered boxes, studs, splinters, multi-piece GLB) on top of `Tools/lib/mesh.mjs`. Each asset has `Tools/build-<asset>.mjs` and a verifier (`verify-tire.mjs`, `verify-crate.mjs`).
 1. A generator script (`Tools/build-<asset>.mjs`, plain Node, no dependencies) writes a native `.bbmodel` (Generic Model, format id `free`) with real mesh elements, a group hierarchy, an embedded palette texture and a test animation.
 2. The owner (or Claude through the Blockbench MCP) opens the `.bbmodel` in Blockbench to inspect, edit and animate. Editing in Blockbench afterwards is normal; the script only makes the first version.
 3. Blockbench itself exports FBX (via MCP `export_model`, codec `fbx`). The script also writes OBJ and GLB so there is a fallback if one importer misbehaves.
@@ -59,6 +63,7 @@ Why not modeling through MCP tool calls: hundreds of lugs, spokes and revolved p
 - 2026-12-17: Blockbench opened with a file argument, the MCP plugin was already active and connected on 3300 (Tools 109/147).
 - In MCP, `export_model` takes `codec_id` (not `format`); pass `max_content_length: 0` or the reply floods the context.
 - **FBX scale:** Blockbench exports FBX at 6.25x (its 16-units-per-metre convention): V001's FBX is 18.75 x 45 x 45. Pass `options: {scale: 100}` (output = size x 100 / scale) to get 1 unit = 1 stud. Verified by reading the FBX vertices back (3 x 7.199 x 7.199).
+- Blockbench opens one file from the command line (a second file argument is ignored) and the MCP can only export the active project, so each model needs its own start; no MCP tool switches tabs.
 - Blockbench is single-instance: launching it again with a file argument does nothing while it runs. To open another file, close it and start it with the file (`Start-Process Blockbench.exe "<file>"`). Re-load the MCP tools after the restart.
 - `Tools/verify-tire.mjs <version>` is the QA script (20 checks on the saved files).
 
@@ -90,7 +95,7 @@ Runs only after all seven assets are visually approved and the owner authorizes 
 | # | Asset | Status | Notes |
 |---|---|---|---|
 | 1 | TR-TIR-001 Starter tire | **Visually approved** (V002, 2026-12-17) | Not integrated, not tested. V001 kept, superseded (its FBX is 6.25x too large). 1,992 triangles, 3 x 7.199 x 7.199 |
-| 2 | TR-BRK-002 Wooden crate | Not started | Waiting for the owner's specifications |
+| 2 | TR-BRK-002 Wooden crate | **Awaiting visual approval** (v001) | Initial model by Claude from the art direction. Not integrated, not tested. See crate notes below |
 | 3 | TR-BRK-001 Traffic cone | Not started | |
 | 4 | TR-BRK-003 Wooden fence | Not started | |
 | 5 | TR-HAZ-001 Boulder | Not started | |
@@ -107,3 +112,14 @@ Integration of all assets: not authorized, not started.
 - Unchanged: 3 x 7.2 x 7.2, centred pivot, X axle, Tire_Root > Spin, roll_test, cream stripe (constant width, revolved), symmetry.
 - Deviations: bounds read 7.199 (24-sided facets), not 7.200. Lug tips reach exactly r 3.6; nothing exceeds it. Palette gained two swatches (rim lip, dark recess), so the texture is versioned (tire_palette_v002.png). Triangle count is close to the 2,000 cap, so little room for more detail.
 - The earlier V001 palette fix (magenta filler to grey) was applied before V002 and only affects unused swatches.
+
+### Wooden crate V001 (TR-BRK-002), built 2026-12-17
+Initial model by Claude; no animation (not required for v001). Status: **awaiting visual approval**.
+- **Fit:** exactly 4 x 4 x 4 studs, origin at the centre of the existing 4x4x4 Hitbox (the placeholder is a 4x4x4 part at the base CFrame). Hitbox, Damage 4, Score 25 and everything else in the repo are untouched; debris is visual only.
+- **Triangles:** intact 1,576 (Frame 528, Planks 660, Braces 176, Nails 200, Core 12); debris set 518 across 14 pieces. Budget is a ceiling of about 2,000, not a target.
+- **Design:** 4 corner posts and 8 rim battens (deep amber-brown, chamfered), 3 horizontal planks per side and on top in two alternating tones, one Z-brace per side, 20 grey nail heads, dark core showing in the plank gaps. Warm tan reads as breakable and clearly different from the grey hazards.
+- **Palette:** crate_palette_v001.png, 32 x 32, 7 swatches (frame #9a5322, plank #e6ae5e and #d89b48, brace #c0702c, core #5a3317, nail #9aa1ad, fresh-cut wood #f3cf8f). Shared with the debris so pieces match; the fresh-cut swatch marks broken ends.
+- **Debris (14 pieces):** 2 whole planks, 3 broken planks, broken tall post, short post, whole and broken batten, brace piece, corner chunk, 2 splinters, 1 nail. All centred on their own pivot, none larger than 2.8 studs.
+- **Files:** Destructibles/crate_wooden_v001.bbmodel and crate_wooden_debris_v001.bbmodel; exports in Exports/Destructibles (FBX, GLB, OBJ, plus per-piece debris OBJs); previews in Previews.
+- **Verification:** verify-crate.mjs, 25 of 25 checks (dimensions, origin, triangles, winding and outward faces on 66 convex pieces, UVs, texture, hierarchy, OBJ, GLB, FBX).
+- **Limitations:** (1) Blockbench's debris FBX bakes the layout into its vertices, so Roblox pivots should come from the per-piece OBJs or the GLB; the FBX is a layout reference. (2) The Z-brace runs the same way on each face as seen from outside (4-fold symmetry, not left-right mirror). (3) Debris pieces have no variants beyond colour; add more after critique.

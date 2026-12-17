@@ -17,8 +17,8 @@ verified: false
 
 ## Asset workstream (separate from gameplay, batch production)
 - [x] Starter tire V002 visually approved 2026-12-17
-- [ ] Wooden crate (TR-BRK-002): waiting for the owner's specifications, then production
-- [ ] Then cone, fence, boulder, wall, repair kit, each only after its specifications
+- [ ] Wooden crate V001 made: owner and ChatGPT review the previews (Tire Runner Assets/Previews), then revise or approve
+- [ ] Then cone, fence, boulder, wall, repair kit, each when the owner asks for it
 - [ ] Batch Roblox integration: only after all 7 are visually approved and the owner authorizes it
 
 ## Later
