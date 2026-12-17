@@ -24,7 +24,8 @@ verified: false
 - [x] Wooden fence V001 and debris visually approved 2026-12-17 (integration and testing pending the batch phase)
 - [ ] Boulder V001 made: owner and ChatGPT review the previews (Tire Runner Assets/Previews), then revise or approve
 - [ ] Then wall, repair kit, each when the owner asks for it (wall not started until the boulder is reviewed)
-- [ ] Batch Roblox integration: only after all 7 are visually approved and the owner authorizes it
+- [x] Batch integration plan and import manifest documented 2026-12-17 (proposed only; see Systems/Asset Integration Plan)
+- [ ] Batch Roblox integration: only after all 7 are visually approved and the owner authorizes it; it starts with the pilot import
 
 ## Later
 - Decide game name and art style

@@ -23,6 +23,8 @@ All seven MVP assets are produced and visually approved first. Roblox integratio
 
 **Session model (owner decision 2026-12-17):** asset production continues in a single Claude Code session, not parallel sessions. (No parallel workflow had been recorded in these notes, the registry or the README, so nothing was removed.)
 
+**Batch integration plan (documented 2026-12-17, PROPOSED, nothing implemented):** see [[Asset Integration Plan]] (asset library layout, Rojo-safe rules, visual-only swap, procedural effects, pilot import) and [[Import Manifest]] (table form of `Tire Runner Assets/import-manifest.json`). It starts only after all seven MVP assets are visually approved and the owner explicitly authorizes it.
+
 **Benchmark:** Starter Tire V002 (visually approved 2026-12-17). Later assets keep its stylized low-poly arcade look, moderate detail, subtle bevels, intentional flat shading and palette-based textures.
 
 **For each asset:**
