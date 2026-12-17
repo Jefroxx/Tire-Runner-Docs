@@ -102,7 +102,7 @@ Runs only after all seven assets are visually approved and the owner authorizes 
 | 2 | TR-BRK-002 Wooden crate (intact + debris collection) | **Visually approved** (v002 crate and v002 debris, 2026-12-17; v001 superseded) | V002 made 2026-12-17 from the owner's feedback. Not integrated, not tested. See crate V002 notes below |
 | 3 | TR-BRK-001 Traffic cone | **Visually approved** (v001 intact cone and v001 bent variant, 2026-12-17) | Initial model made 2026-12-17. Not integrated, not tested. See cone notes below |
 | 4 | TR-BRK-003 Wooden fence (intact + debris collection) | **Visually approved** (v001 fence and v001 debris, 2026-12-17) | Initial model made 2026-12-17. Not integrated, not tested. See fence notes below |
-| 5 | TR-HAZ-001 Boulder | Not started | |
+| 5 | TR-HAZ-001 Boulder | **Awaiting visual approval** (v001) | Initial model made 2026-12-17. Not integrated, not tested. See boulder notes below |
 | 6 | TR-HAZ-002 Concrete wall | Not started | |
 | 7 | TR-PUP-001 Repair kit | Not started | |
 
@@ -189,3 +189,14 @@ Initial model by Claude from the owner's brief; benchmarks: Starter Tire V002, W
 - About 1 to 1.5 seconds of visual lifetime, then fade or shrink before cleanup.
 - No gameplay collisions and no additional damage (the fence's Damage 7 and Score 50 are unchanged).
 - Procedural Roblox effects only; no Blockbench destruction animation is required.
+
+### Boulder V001 (TR-HAZ-001), built 2026-12-17
+Initial model by Claude from the owner's brief. Status: **awaiting visual approval**; not integrated, not tested. It is a solid hazard, so there is no debris and no shattered variant.
+- **Fit:** exactly 6 x 6 x 6 studs, origin at the centre of the existing Boulder hitbox, flat base on the ground at y = -3. Gameplay values read from the repo and untouched: Damage 30, Score 0, SpeedKept 0.6. The placeholder (a plain 6-stud ball) and hitbox are unchanged. The see-through hit feedback is done by the gameplay code on the visual parts, so it stays governed by the gameplay system; cosmetic impact effects can be considered during batch integration.
+- **Triangles:** **132** (Rock 76, Base_Stones 56), inside the 100 to 300 budget.
+- **Hitbox fidelity:** the rock is stretched to touch all six sides of the 6-stud box. Its volume is 52.5% of the hitbox (the ball placeholder is 52%), and its silhouette covers 88% of the box from the front, 83% from the side and 82% from above, so an impact never looks like it hit empty air.
+- **Design:** one convex rock cut from a block by seeded random planes: 22 large angular facets, an 8-sided flat footing, and a bias toward one side so the outline is lopsided (it sheds a flat-topped cube or a sphere: only 17% of its surface is axis-aligned apart from the base, and its radius varies by 10%). Two small flat stones sit at its foot for a rougher silhouette.
+- **Palette:** boulder_palette_v001.png, 32 x 32, 6 neutral cool greys (#aab3bd light on upward facets, down to #58616c on shadowed sides and undersides, plus a bluer #6f7f92 on selected facets). No brown, green or glow, so it cannot be mistaken for a wooden or orange breakable, an ore deposit or a pickup.
+- **Previews:** hero, multi-angle sheet, distance readability, hitbox fit (the rock inside the 6-stud hitbox outline from three sides), and a comparison beside the cone, crate and fence.
+- **Verification:** verify-boulder.mjs, 25 of 25: dimensions, origin, triangle budget, winding and outward faces, no loose vertices, no z-fighting, palette is cool grey, asymmetry, not a sphere, not a cube, mass, hitbox coverage, flat base, hierarchy, no debris files, OBJ, GLB, FBX. During production the checks caught two real faults, a rock that had no flat footing and a shape that was too round, and both were fixed.
+- **Limitations:** (1) At the corners of the box the rock is empty, as any rounded rock is. (2) The two base stones are a separate mesh (one MeshPart when imported from OBJ or GLB). (3) The distance strip shows it staying a readable grey mass at 8x the distance but with little internal detail. (4) The facet shapes come from a seeded random cut, so a variant can be made by changing the seed once the primary shape is approved. (5) Roblox lighting and import are untested.
