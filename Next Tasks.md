@@ -10,6 +10,7 @@ verified: false
 # Next Tasks
 
 ## Now
+- [ ] Test Phase 4.5.6 alternative routes — done when: user accepts it
 - [x] Test Phase 4.5.5A curved landscape — accepted 2026-12-17
 - [x] Test Phase 4.5.5B variable widths — accepted 2026-12-17
 - [x] Test Phase 4.5.4 terrain — accepted 2026-12-17

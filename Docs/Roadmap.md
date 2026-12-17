@@ -19,7 +19,7 @@ One phase at a time, tested in Studio before the next starts. Phases 1–4 are t
 | 2 Endless track | Done | Accepted 2026-12-10; rebasing tried at a shortened 1,500 studs, not yet at 10,000 |
 | 3 Obstacles | Done | Owner play test 2026-12-10: feels good. Not separately confirmed: low-speed bump (T key), two hazards within 0.6 s |
 | 4 Run loop | In progress | Loop played by the owner; combo refinement waiting for a test. Restart and death cases not individually confirmed |
-| 4.5 Environmental gameplay | In progress | 4.5.1–4.5.4 accepted; 4.5.1–4.5.5B accepted; 4.5.6 in design |
+| 4.5 Environmental gameplay | In progress | 4.5.1–4.5.4 accepted; 4.5.1–4.5.5B accepted; 4.5.6 written, waiting for a Studio test |
 | 5 Progression | Not started | |
 | 6 Content | Not started | |
 | 7 Polish | Not started | |
@@ -158,6 +158,26 @@ Approved 2026-12-17: Standard 70/140, Wide 70/180, Narrow 60/100; 60/20/20; stre
 - [x] Obstacles, safe routes, repairs, surfaces and the fall edge follow the local width; narrow shoulders are never traps
 - [x] No seams, invisible bumps or bouncing at width changes
 - [x] Curves, bumps, wear, steering, camera, scoring, combo, recycling and rebasing unchanged
+
+### 4.5.6 Branching paths and shortcuts
+
+Approved 2026-12-17: optional routes inside the connected landscape (no separated terrain); 600 studs first; 150–300 studs plus ramps; 500 studs between; at most one at a time; every route reconnects; no forced choice or unavoidable damage. Detour 40% (Dirt 1.5x), Destruction 35% (Road 1.0x), Repair 25% (Grass 1.25x); 18-stud strip, 3 studs off the road, 5-stud edge buffer (26 studs of shoulder).
+
+- [ ] Routes are readable from far up the hill and merge smoothly with the road
+- [ ] Each kind plays as intended: detour safer and slower, destruction chains combos, repair needs aim
+- [ ] No unavoidable damage; clear line through every strip; shoulders never trap
+- [ ] Wear and the HUD show the strip's ground (Dirt / Road / Grass)
+- [ ] Repairs stay rare: road and route repairs never closer than 1,500 studs
+- [ ] No seams, bumps or bouncing; curves, widths, bumps, scoring, combo, recycling and rebasing unchanged
+
+### Raised by Phase 4.5.6
+
+- **Ramps are 190 studs, not 60 (calculated):** the strip's edge moves 12 studs sideways over a ramp, 1.5 times the average at the steepest point of the easing. At 60 studs that is 0.3 per stud against 0.128 steering can follow at top speed. At 190 it uses 75% of that, leaving room for road bends.
+- **Reaching a strip (calculated):** from the road's edge, about 94 studs of track at top speed (within the ramp). From the road's middle, 220 studs at 45 studs/s, 250 at 85 and 367 at 125, so at top speed a player must start well before the ramp; the strip's length of 150–300 plus the ramp covers speeds up to about 85.
+- **Nothing separates the routes:** the player can cross at any moment; a route is only a different ground and different contents.
+- **Repair routes are rarer than their 25% weight (about 20% measured):** they are only chosen where the shared 1,500-stud spacing allows, otherwise another kind is picked.
+- **Spacing between routes:** 500 studs from the end of one to the start of the next, plus a random 0–500 (test value) so they do not repeat at a fixed beat.
+- **Destruction strip:** hazards are kept off a 10-stud clear line inside the 18-stud strip; breakables may be anywhere. Score and combo balance is untested.
 
 ### Raised by Phase 4.5.5B
 

@@ -9,8 +9,8 @@ verified: false
 ---
 # Current State
 
-**Phase:** 4.5.6 (design only)
-**Focus:** branching paths and shortcuts, proposal awaiting approval
+**Phase:** 4.5.6
+**Focus:** alternative routes (detour, destruction, repair), waiting for a Studio test
 
 ## Working (and how it was verified)
 - **[Verified]** Driving (speed, brake, steering, jump, bounce), animation and camera accepted by the user in Studio (2026-12-10).
@@ -32,6 +32,7 @@ verified: false
 - **[Verified]** Variable terrain widths accepted by the user (2026-12-17).
 
 ## Built but untested
+- **[Experimental]** Alternative routes (`RouteLayout`, `RepairSpacing`, `ChunkManager`, `ObstacleSpawner`); tests and static checks pass, untested in Studio.
 - **[Assumption]** Phase 1 passes stylua, selene, luau-lsp and rojo build.
 - **[Experimental]** Batch combo rule, progress readout and floating points (`RunRules.smashAll`, `RunHud`), untested in Studio.
 - **[Assumption]** Run loop, HUD and results: owner played them; restart and death cases not individually confirmed.
