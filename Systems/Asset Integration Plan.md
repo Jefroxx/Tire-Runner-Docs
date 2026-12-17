@@ -90,7 +90,7 @@ No change to `default.project.json` is needed. These files land under the three 
 | Mesh and texture asset id placeholders | `roblox.mesh_asset_id`, `roblox.texture_asset_id` (all `PLACEHOLDER_NOT_UPLOADED`) |
 | Import, integration, testing status | `import_status`, `integration_status`, `testing_status` (all "Not ..." today) |
 
-Current manifest state: 6 of 7 MVP assets approved (tire V002, crate V002 with debris, cone V001 with bent variant, fence V001 with debris, boulder V002 with its three variants, concrete wall V001). The repair kit V001 is the last asset; it is made and awaiting approval (its entry is filled in). The small rocks are an approved non-MVP environmental asset.
+Current manifest state: 6 of 7 MVP assets approved (tire V002, crate V002 with debris, cone V001 with bent variant, fence V001 with debris, boulder V002 with its three variants, concrete wall V001). The repair kit V002 is the last asset; it is made and awaiting approval (V001 passed initial review with revisions and is kept; the manifest entry points at V002). The small rocks are an approved non-MVP environmental asset.
 
 **Pivot warning:** Roblox is believed to centre a MeshPart on the middle of its mesh **bounds**, not on the model origin. For the tire, crate, cone, fence and the standard boulder the two coincide. For the **rounded boulder** (top at +2.6, offset -0.2 in y) and the **bent cone** they do not, so the visual must be offset by `bounds_centre_offset_studs` to stay lined up with the hitbox. To be confirmed in the pilot.
 
@@ -127,8 +127,8 @@ Current manifest state: 6 of 7 MVP assets approved (tire V002, crate V002 with d
 | **Traffic cone tumble** | 70% intact cone, 30% bent cone. Knocked forward and outward, randomized tumbling about its centre pivot, about 0.8 to 1.2 s, fade or shrink. No debris. |
 | **Wooden fence destruction** | About 12 to 16 pieces (subject to performance testing), wider outward scatter than the crate, randomized tumbling, pieces near the impact scatter more aggressively, a slightly stronger wood dust burst, about 1 to 1.5 s, fade or shrink. |
 | **Hazard impact feedback** | The see-through fade, camera shake and HUD stay as they are (governed by the gameplay system). Optional cosmetic additions to consider: a short rock dust puff and a few small stone chips (reusing the small rocks) for about 0.6 s. Needs approval; the wall would need its own chip asset. |
-| **Repair kit idle** | Owner-proposed: a gentle vertical float and a slow Y-axis rotation of the visual only, plus a subtle green glow or ground indicator. Kits near the camera are updated by one shared loop and paused when far away. The Hitbox never moves. |
-| **Repair kit collection** | Owner-proposed: a brief green and white particle burst, a quick shrink or fade (played on a clone, because the existing code hides a collected pickup instantly with `setSeeThrough`), and an optional repair sound. The existing HUD flash and Heal 10 are unchanged. |
+| **Repair kit idle** | Owner-proposed: gentle vertical bobbing, slow Y rotation (about one revolution every 4 to 6 seconds), a subtle green ground indicator, a soft green and white glow and occasional lightweight sparkles. Kits near the camera are updated by one shared loop and paused when far away; sparkles pooled and capped for mobile. The Hitbox never moves. |
+| **Repair kit collection** | Owner-proposed: a quick flash and shrink (played on a clone, because the existing code hides a collected pickup instantly with `setSeeThrough`), green HUD feedback showing the actual restored HP (needs the real health change reported to the client: new client work, to be agreed), and a short mechanical repair sound. Collection rules, Heal 10 and spawning are unchanged. |
 
 ## 7. Pilot import (PROPOSED; to run before any full import)
 

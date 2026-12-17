@@ -106,7 +106,7 @@ Runs only after all seven assets are visually approved and the owner authorizes 
 | 4 | TR-BRK-003 Wooden fence (intact + debris collection) | **Visually approved** (v001 fence and v001 debris, 2026-12-17) | Initial model made 2026-12-17. Not integrated, not tested. See fence notes below |
 | 5 | TR-HAZ-001 Boulder | **Visually approved** (v002: standard, jagged and rounded variants, 2026-12-17; v001 superseded) | Initial model made 2026-12-17. Not integrated, not tested. See boulder notes below |
 | 6 | TR-HAZ-002 Concrete wall | **Visually approved** (v001, 2026-12-17) | Initial model made 2026-12-17. Not integrated, not tested. See wall notes below |
-| 7 | TR-PUP-001 Tire repair kit | **Awaiting visual approval** (v001) | Initial model made 2026-12-17: the last MVP asset. Not integrated, not tested. See repair kit notes below |
+| 7 | TR-PUP-001 Tire repair kit | **Awaiting visual approval** (v002; v001 passed initial review with minor revisions) | Initial model made 2026-12-17: the last MVP asset. Not integrated, not tested. See repair kit notes below |
 
 Integration of all assets: not authorized, not started.
 
@@ -252,7 +252,7 @@ Initial model by Claude from the owner's brief, using the approved assets as ref
 - **Verification:** verify-repair-kit.mjs, 28 of 28: dimensions, origin, triangle budget, winding, no loose vertices, no z-fighting, palette and grass distinction, colour shares, hitbox fit, flush joints, bevel placement, corner protectors, latches, symmetry, emblem on both faces and its parts, hierarchy, no debris files, OBJ, GLB, FBX. Every earlier asset's verifier still passes. During production the verifier also caught a flaw in its own coverage measurement (open pieces inflated it to 92%), fixed before the numbers above were taken.
 - **Limitations:** (1) At 788 triangles the kit is the heaviest obstacle or pickup after the tire and crate; the emblem is 292 of them and could be flat colour faces if the budget matters. (2) The corner protectors are the heaviest-looking detail; they could shrink or go if the owner wants a subtler look. (3) The wrench is small at a distance: at 4x the distance the kit reads as a green box with dark corners, at 8x as a green dot. (4) Preview lighting differs from Roblox and is untested. (5) Nothing is imported or tested in Roblox.
 
-### Proposed repair kit cosmetic behaviour (PROPOSED, for the later Roblox integration; not implemented, not approved as final tuning)
+### Proposed repair kit cosmetic behaviour, FIRST DRAFT (superseded by the owner's list in the V002 section below)
 - **Idle:** a gentle vertical floating motion and a slow Y-axis rotation of the visual, plus a subtle green glow or a ground indicator. The pickup already hovers 1 stud above the ground where the spawner puts it; the float is a small bob of the visual around that height.
 - **Collection:** a brief green and white particle burst, a quick shrink or fade of the kit, and an optional repair sound.
 - **Independence:** all of it is cosmetic and procedural, driven by the client from the visual part only. The invisible Hitbox never moves, so the gameplay hit test, Heal 10, the spawner placement and the existing collection logic are unchanged. Because the existing code hides a collected pickup instantly (`setSeeThrough` 1), the shrink or fade would play on a clone of the visual.
@@ -265,3 +265,31 @@ Initial model by Claude from the owner's brief, using the approved assets as ref
 - **Scale:** the kit and the cone are the smallest things on the road (3 and 2.4 studs wide) next to a 12-stud wall and 6-stud boulders, so colour has to carry their readability.
 - **Detail level:** the tire (about 2,000 triangles) and the crate (about 1,000) are the most detailed; the boulders (70 to 130) are the simplest, which suits natural stone. The kit's heavy charcoal corner protectors are the least subtle detail in the set.
 - **Gaps:** nothing is wrong enough to block integration; the owner decides.
+
+### Tire repair kit V002 (TR-PUP-001), built 2026-12-17: owner review changes
+V001 passed its initial visual review with minor revisions. The toolbox design, proportions, green palette, handle, latches, corner protectors and art direction were satisfactory, and the owner said **not to redesign the model**. V002 is a new versioned file; **every V001 file is kept unchanged** (V001 verifier still 28/28). Status: **awaiting visual approval**; not integrated, not tested. **Batch integration does not start until the owner explicitly approves.**
+- **Fit:** 3 x 3 x 2.26 studs, origin at the centre of the existing hitbox. **Triangles: 732** (Case 88, Band 44, Guards 176, Handle 68, Latches 120, Emblem 236), down from 788 and inside 300 to 800.
+- **Emblem changes** (both faces; the back is the front turned 180 degrees about Y):
+  - Kept: the charcoal tire disc and the metallic inner wheel.
+  - The wrench is now **warm cream** (the latch colour) instead of green.
+  - It is **one continuous shape**: a single extruded outline with an open-ended U-jaw head, a handle that tapers from the tail toward the head, and chamfered ends. V001 built it from five separate boxes.
+  - The **hub cap was removed**: it sat above the wrench and interrupted it, and the wrench crosses the wheel centre anyway. Nothing now overlaps the wrench; it is the highest point of the emblem.
+  - The wrench sits directly on the wheel (0.12 stud proud of the case face), so it is lightweight and stays inside the tire disc.
+- **A change the owner did not list:** the inner wheel went from white to a mid **steel grey** (#8a93a1). A cream wrench on a white wheel would have had almost no contrast (both near-white), so the wheel was darkened a little to keep it metallic and make the wrench stand out. The white swatch is no longer used. Revert it if you prefer the lighter wheel and accept a lower wrench contrast.
+- **Contrast (luminance, 0 to 255):** wrench 239, steel wheel 146, charcoal rubber 48, green body 156. The wrench is 93 lighter than the wheel and 191 lighter than the rubber. The green body never touches the wrench (the rubber disc surrounds it), so the body contrast (83) is informational. My verifier first demanded 100+ against the body, which failed; I dropped that threshold after seeing the number because the body is not adjacent, and that is recorded in the verifier.
+- **Corner protectors:** 11.5% smaller (0.46 across against 0.52), still 8, still at the outer corners (outer extents unchanged, so the model is still exactly 3 wide and 3 tall). Not removed.
+- **Unchanged:** silhouette, green body and lid, charcoal handle, cream latches, bevel treatment, flush joints, palette greens (still at least 116 colour distance and 44 degrees of hue from the grass).
+- **Hitbox fit:** silhouette 82.4% from the front, 57.3% from the side, 68.4% from above; volume 48.5%.
+- **Previews:** hero, multi-angle sheet, emblem close-ups, **V001 versus V002 comparison** (iso, emblem close-up, front), hitbox coverage, distance readability, terrain matrix, the **complete MVP lineup** (`mvp_collection_lineup_v002.png`) and a **separate debris and cosmetic variants overview** (`mvp_debris_and_variants_v002.png`). The V001 lineup is kept.
+- **Verification:** verify-repair-kit-v002.mjs, 32 of 32, plus every earlier verifier still passing. FBX exported from Blockbench at scale 100.
+- **Limitations:** (1) At roughly 4x distance the wrench is a small cream mark on a dark disc; at 8x the kit is a green block, as before. (2) Preview lighting differs from Roblox. (3) Nothing is imported or tested in Studio. (4) The debris overview shows the pieces at true scale on a grid, so the tiny splinters are small next to the long planks.
+
+### Proposed repair kit cosmetic behaviour (owner list, PROPOSED for the later batch integration; not implemented, not approved as final tuning)
+- **Idle:** gentle vertical bobbing; slow Y-axis rotation, about **one revolution every 4 to 6 seconds**; a subtle green ground indicator; a soft green and white glow; occasional lightweight sparkle particles.
+- **Collection:** a quick flash and shrink; **green HUD feedback showing the actual restored HP** (the real amount healed, not a fixed number, so a heal capped by full health shows what was actually restored); a short mechanical repair sound.
+- **Rules:** every visual effect is independent of the gameplay hitbox (only the visual moves; the invisible Hitbox never does) and must not alter the pickup collection rules, Heal 10, or spawning. Procedural in Roblox, done during batch integration, pooled and mobile-limited per the Integration Plan. The model has no glow of its own, per the art direction.
+- **To check at integration:** the existing code hides a collected pickup instantly, so the flash and shrink would play on a clone of the visual; and a "restored HP" readout needs the health change to be reported to the client, which is new client work outside this asset task.
+
+### MVP lineup V002 and debris overview (generated 2026-12-17)
+- `Previews/mvp_collection_lineup_v002.png`: the complete set at true relative scale (1 unit = 1 stud), one shared ground plane, one camera and one lighting: back row wall V001 and starter tire V002; middle row fence V001 and the three boulder V002 variants; front row cone V001, bent cone, crate V002 and repair kit V002 (hovering at its in-game height), with a 10-stud ruler. The V001 lineup is kept.
+- `Previews/mvp_debris_and_variants_v002.png`: crate debris V002 (18 pieces), fence debris V001 (its 10 new pieces; the other 7 are reused crate pieces), the three boulder variants, and the intact and bent cone.

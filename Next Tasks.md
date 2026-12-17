@@ -24,7 +24,7 @@ verified: false
 - [x] Wooden fence V001 and debris visually approved 2026-12-17 (integration and testing pending the batch phase)
 - [x] Boulder V002 (standard, jagged, rounded) and the small environmental rocks visually approved 2026-12-17 (integration and testing pending the batch phase)
 - [x] Concrete wall V001 visually approved 2026-12-17 (integration and testing pending the batch phase)
-- [ ] Repair kit V001 made (the last MVP asset) with the collection lineup preview: owner and ChatGPT review the previews (Tire Runner Assets/Previews), then revise or approve
+- [ ] Repair kit V002 made (V001 minor revisions applied) with the V002 lineup and debris overview: owner reviews the previews (Tire Runner Assets/Previews), then approves or revises. Batch integration waits for explicit owner approval
 - [x] Batch integration plan and import manifest documented 2026-12-17 (proposed only; see Systems/Asset Integration Plan)
 - [ ] Batch Roblox integration: only after all 7 are visually approved and the owner authorizes it; it starts with the pilot import
 
