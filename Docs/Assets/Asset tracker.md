@@ -10,7 +10,7 @@ verified: false
 
 | Asset | Needed for | Status |
 | --- | --- | --- |
-| TR-TIR-001 Starter tire | Player tire | In progress: model made, awaiting approval |
+| TR-TIR-001 Starter tire | Player tire | In progress: V002 made, awaiting owner approval (V001 superseded for review) |
 | TR-BRK-002 Wooden crate | Breakable | To do |
 | TR-BRK-001 Traffic cone | Breakable | To do |
 | TR-BRK-003 Wooden fence | Breakable | To do |

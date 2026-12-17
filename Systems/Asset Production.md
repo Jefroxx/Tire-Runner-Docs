@@ -25,6 +25,9 @@ Why not modeling through MCP tool calls: hundreds of lugs, spokes and revolved p
 - Installed at `%LOCALAPPDATA%\Programs\Blockbench\Blockbench.exe`. MCP plugin is `%APPDATA%\Blockbench\plugins\mcp.js` (v1.10.1); the server is `http://localhost:3300/bb-mcp` (registered as `blockbench` in Claude Code). It only answers while Blockbench is open.
 - 2026-12-17: Blockbench opened with a file argument, the MCP plugin was already active and connected on 3300 (Tools 109/147).
 - In MCP, `export_model` takes `codec_id` (not `format`); pass `max_content_length: 0` or the reply floods the context.
+- **FBX scale:** Blockbench exports FBX at 6.25x (its 16-units-per-metre convention): V001's FBX is 18.75 x 45 x 45. Pass `options: {scale: 100}` (output = size x 100 / scale) to get 1 unit = 1 stud. Verified by reading the FBX vertices back (3 x 7.199 x 7.199).
+- Blockbench is single-instance: launching it again with a file argument does nothing while it runs. To open another file, close it and start it with the file (`Start-Process Blockbench.exe "<file>"`). Re-load the MCP tools after the restart.
+- `Tools/verify-tire.mjs <version>` is the QA script (20 checks on the saved files).
 
 ## Style and units
 Stylized low-poly arcade. 1 Blockbench unit = 1 stud. Y up. One 32x32 palette texture (8 px swatches), each face samples one swatch centre; no painted detail. Colours: rubber `#1d1e23`, tread `#34353d`, rim steel `#8a95a4`, spokes `#d3dae3`, hub `#ffb81c`, stripe `#f1ead2`. Mobile triangle budget for a tire: about 2,000.
@@ -53,5 +56,15 @@ Not yet done for any asset. Plan for the tire, when the owner approves the look:
 ## Progress
 | Asset | Status |
 |---|---|
-| TR-TIR-001 Starter tire | Model, FBX/OBJ/GLB and previews done 2026-12-17. Awaiting owner approval. Not imported, gameplay tire not replaced |
-| Crate, cone, fence, boulder, wall, repair kit | Not started (start after the tire is approved) |
+| TR-TIR-001 Starter tire v001 | Kept for reference; not approved. Its FBX is 6.25x too large (use v002) |
+| TR-TIR-001 Starter tire **v002** | Built 2026-12-17 from the owner's direction. **Awaiting owner approval**, not imported, gameplay tire not replaced. 1,992 triangles, 3 x 7.199 x 7.199, verifier 20/20 |
+| Crate, cone, fence, boulder, wall, repair kit | Not started (after the tire is approved) |
+
+### V002 changes from V001
+- Tread proud 0.25 to 0.15 studs (-40%); brick blocks became chevron (zigzag) lugs with bevelled tops, 24 per side; hidden undersides dropped.
+- Shoulders: one chamfer became three rounded facets. Rubber palette lightened (rubber #1d1e23 to #2b2d35, lugs #34353d to #3d3f4a).
+- Rim: brighter wider outer lip, dish floor deeper (x 1.05 to 0.8) and dark (#262a35), five spokes tapered (0.4 to 0.2 wide) standing clear of the floor.
+- Hub: radius 0.80 to 0.66 (-17.5%), top x 1.42 to 1.36, still #ffb81c.
+- Unchanged: 3 x 7.2 x 7.2, centred pivot, X axle, Tire_Root > Spin, roll_test, cream stripe (constant width, revolved), symmetry.
+- Deviations: bounds read 7.199 (24-sided facets), not 7.200. Lug tips reach exactly r 3.6; nothing exceeds it. Palette gained two swatches (rim lip, dark recess), so the texture is versioned (tire_palette_v002.png). Triangle count is close to the 2,000 cap, so little room for more detail.
+- The earlier V001 palette fix (magenta filler to grey) was applied before V002 and only affects unused swatches.
