@@ -4,7 +4,7 @@ type: changelog
 project: "Tire Runner"
 status: active
 tags: [tire-runner]
-last_updated: 2026-12-10
+last_updated: 2026-12-17
 verified: false
 source: "Claude Doc: Infinite Tire Runner Dev Tracker"
 ---
@@ -13,6 +13,7 @@ Newest first. Say whether each change was tested.
 
 | Date | Area | Change | Tested |
 | --- | --- | --- | --- |
+| 2026-12-17 | Assets | Asset workstream started, separate from gameplay: Blockbench workflow, asset folder (outside the repo and vault), registry, and the first model, the starter tire (editable .bbmodel, FBX/OBJ/GLB, previews). Gameplay tire not replaced; nothing imported into Studio. See Systems/Asset Production | Blockbench loads the .bbmodel and exports FBX; Studio import not tested |
 | 2026-12-17 | Phase 4.5.4 | Owner tested in Studio: bumps, dips and steeper ground work and the line at floor joins is gone ("it's fine"). Rebasing, restart and hazards near crests not separately itemised | Yes |
 | 2026-12-10 | Phase 4.5.4 fix | Owner recording showed a flashing line across the full width at a floor join. Visible ground pieces now overlap only downhill, so no raised edge faces the camera | Not yet |
 | 2026-12-10 | Phase 4.5.4 fix | Owner screenshot showed a dark line across the road at crests: the raised road paint. Road and ground surfaces are now tiles flush with each other over an invisible floor; collision unchanged | Not yet |

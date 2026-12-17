@@ -1,0 +1,57 @@
+---
+title: "Asset Production"
+type: system
+project: "Tire Runner"
+status: active
+tags: [project, assets, blockbench]
+last_updated: "2026-12-17"
+verified: false
+---
+# Asset production (Blockbench to Roblox)
+
+A separate workstream from gameplay. It never edits the game repo until the owner approves a model. Roles unchanged: ChatGPT designs, Claude develops.
+
+**Asset folder (binaries live here, not in this vault):** `C:\Users\matto\Documents\Tire Runner Assets` (README.md, registry.json inside).
+
+## Workflow chosen
+1. A generator script (`Tools/build-<asset>.mjs`, plain Node, no dependencies) writes a native `.bbmodel` (Generic Model, format id `free`) with real mesh elements, a group hierarchy, an embedded palette texture and a test animation.
+2. The owner (or Claude through the Blockbench MCP) opens the `.bbmodel` in Blockbench to inspect, edit and animate. Editing in Blockbench afterwards is normal; the script only makes the first version.
+3. Blockbench itself exports FBX (via MCP `export_model`, codec `fbx`). The script also writes OBJ and GLB so there is a fallback if one importer misbehaves.
+4. Previews are rendered by the script's own small renderer (flat shading), so no screenshot tool is needed. Blockbench screenshots can be taken through MCP too.
+
+Why not modeling through MCP tool calls: hundreds of lugs, spokes and revolved profiles are far more reliable and repeatable as code, and a model can be regenerated if proportions change. Rule: once the owner hand-edits a model in Blockbench, the `.bbmodel` becomes the source of truth and the script is no longer re-run over it (new version number instead).
+
+## Blockbench setup
+- Installed at `%LOCALAPPDATA%\Programs\Blockbench\Blockbench.exe`. MCP plugin is `%APPDATA%\Blockbench\plugins\mcp.js` (v1.10.1); the server is `http://localhost:3300/bb-mcp` (registered as `blockbench` in Claude Code). It only answers while Blockbench is open.
+- 2026-12-17: Blockbench opened with a file argument, the MCP plugin was already active and connected on 3300 (Tools 109/147).
+- In MCP, `export_model` takes `codec_id` (not `format`); pass `max_content_length: 0` or the reply floods the context.
+
+## Style and units
+Stylized low-poly arcade. 1 Blockbench unit = 1 stud. Y up. One 32x32 palette texture (8 px swatches), each face samples one swatch centre; no painted detail. Colours: rubber `#1d1e23`, tread `#34353d`, rim steel `#8a95a4`, spokes `#d3dae3`, hub `#ffb81c`, stripe `#f1ead2`. Mobile triangle budget for a tire: about 2,000.
+
+## Existing placeholders (inspected 2026-12-17)
+| Object | Size (studs) | Notes |
+|---|---|---|
+| Tire collider | ball, radius 3.5 | Invisible; only this touches the ground. Do not change. |
+| Tire visual | cylinder radius 3.6, width 2.85; rim width 3.1; spokes | Axle on X. `SpinMotor` (Motor6D, Part0 collider, Part1 visual) is driven by `TireVisualController`: `CFrame.Angles(0, lean*yaw, lean*roll) * CFrame.Angles(spin,0,0)`, spin = velocity.Z / radius. |
+| Cone / Crate / Fence / Boulder / Wall / Repair | 2.4x3x2.4 / 4x4x4 / 10x3.5x1 / 6x6x6 / 12x6x2 / 3x3x3 | Each obstacle is a Model with an invisible anchored `Hitbox` Part at the base CFrame (box centre, PrimaryPart). Visual pieces come from `builders` in `ObstacleSpawner`. Hits are detected in code against the hitbox. |
+
+Consequence: a finished model replaces only the visual pieces (the `builders`/`Visual` part). The Hitbox and the 3.5 collider stay untouched, so collision, damage, score, handling and reachability cannot change. A model's footprint must fit inside its Hitbox size and use the box centre as its origin.
+
+## Import procedure (Roblox Studio)
+Not yet done for any asset. Plan for the tire, when the owner approves the look:
+1. Asset Manager > Bulk Import, pick `Exports/Tires/tire_starter_v001.fbx` (fallback `.glb`, then `.obj`). Texture: `tire_palette.png` (set the MeshPart `TextureID` if it does not attach).
+2. Check size: must read 3 x 7.2 x 7.2 studs; pivot at the centre.
+3. Wire it into `TireFactory` as the `Visual` MeshPart with the same `SpinMotor`, remove the placeholder Rim/Spokes. Collider untouched.
+4. Test in Studio: rolling direction, lean, camera, performance.
+
+## Animation findings
+- Blockbench keeps animation on groups (bones). The tire has `Tire_Root > Spin` with a 1 s looping test clip `roll_test` (Spin X rotation 0 to -360). It is in the `.bbmodel`, not yet confirmed in the Blockbench timeline, and not imported to Roblox.
+- Roblox does not import Blockbench animations directly. Static FBX/GLB meshes import fine. Authored clips would need an FBX with a rig into Animation Editor, or rebuilding the keys as TweenService/Motor6D Transforms in code. Not verified here. Do a small import test before building any animation library.
+- Decision (proposed): the tire roll, lean and steer stay procedural in Luau (they depend on speed and physics, as today). Blockbench animation only for authored one-shots (crate bursting, fence snapping). For destructibles, model the pieces as separate meshes (intact object plus debris pieces) and let Roblox tween or scatter them.
+
+## Progress
+| Asset | Status |
+|---|---|
+| TR-TIR-001 Starter tire | Model, FBX/OBJ/GLB and previews done 2026-12-17. Awaiting owner approval. Not imported, gameplay tire not replaced |
+| Crate, cone, fence, boulder, wall, repair kit | Not started (start after the tire is approved) |

@@ -14,5 +14,10 @@ verified: false
 - [ ] Confirm the combo refinement (progress readout, floating points)
 - [ ] Decide whether curves should force steering (see Roadmap)
 
+## Asset workstream (separate from gameplay)
+- [ ] Owner reviews the starter tire (Tire Runner Assets/Previews, open the .bbmodel in Blockbench)
+- [ ] Import test in Studio, then replace the placeholder tire visual only after approval
+- [ ] Next batch: crate, cone, fence, boulder, wall, repair kit
+
 ## Later
 - Decide game name and art style
