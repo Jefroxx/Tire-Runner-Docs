@@ -13,6 +13,7 @@ Newest first. Say whether each change was tested.
 
 | Date | Area | Change | Tested |
 | --- | --- | --- | --- |
+| 2026-12-17 | Phase 4.5.5A | Owner tested in Studio and accepted the curved landscape with the 25-stud collision floor (no invisible bumps or bouncing reported). Individual checklist items not itemised | Yes |
 | 2026-12-17 | Assets | Asset workflow made iterative (initial model, critique, revision, approval). Wooden crate TR-BRK-002 V001 made: intact crate (4x4x4, 1,576 triangles) and 14 visual-only debris pieces (518 triangles); awaiting visual approval. Not integrated; placeholder crate, hitbox, damage and score untouched | Checked by script (25 checks) and opened and exported in Blockbench; Studio import not tested |
 | 2026-12-17 | Assets | Asset workflow changed to batch production: all 7 MVP assets are made and visually approved first, then integrated together once the owner authorizes it. Starter Tire V002 visually approved (style benchmark). Eight statuses defined (Not started to Completed). No gameplay or placeholder changes | n/a (documentation only) |
 | 2026-12-17 | Assets | Starter tire TR-TIR-001 revised to V002 (gentler chevron tread, rounded shoulders, lighter rubber, deeper rim, smaller hub). V001 kept. Awaiting owner approval; not imported, gameplay tire not replaced. Finding: Blockbench FBX needs scale 100 to be in studs | Checked by script on the saved files and Blockbench loaded and exported it; Studio import not tested |

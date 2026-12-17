@@ -19,7 +19,7 @@ One phase at a time, tested in Studio before the next starts. Phases 1–4 are t
 | 2 Endless track | Done | Accepted 2026-12-10; rebasing tried at a shortened 1,500 studs, not yet at 10,000 |
 | 3 Obstacles | Done | Owner play test 2026-12-10: feels good. Not separately confirmed: low-speed bump (T key), two hazards within 0.6 s |
 | 4 Run loop | In progress | Loop played by the owner; combo refinement waiting for a test. Restart and death cases not individually confirmed |
-| 4.5 Environmental gameplay | In progress | 4.5.1–4.5.4 accepted; 4.5.5A written, waiting for a Studio test |
+| 4.5 Environmental gameplay | In progress | 4.5.1–4.5.4 accepted; 4.5.5A accepted; 4.5.5B in progress |
 | 5 Progression | Not started | |
 | 6 Content | Not started | |
 | 7 Polish | Not started | |
@@ -142,12 +142,12 @@ Approved 2026-12-10. One milestone at a time, each tested in Studio.
 
 Approved 2026-12-17: sideways shift (no rotating track), 3° landscape plus 2° road wander (5° combined), ±100 studs, first 500 studs straight. Variable widths (4.5.5B), branches and sharp turns are not part of it.
 
-- [ ] Whole ground bends gently; manual steering unchanged; no automatic turning
-- [ ] Curves are reachable with the current steering, including at top speed
-- [ ] Nearing the ±100 limit gives gradual direction changes, never abrupt reversals
-- [ ] No gaps, lines or steps at piece or chunk joins, on the road, surfaces or the red edge
-- [ ] Road, surfaces, obstacles and repairs follow the ground; fall edge and surface readout correct on bends
-- [ ] Vertical terrain, wear, scoring, combo, camera, recycling and rebasing unchanged
+- [x] Whole ground bends gently; manual steering unchanged; no automatic turning
+- [x] Curves are reachable with the current steering, including at top speed
+- [x] Nearing the ±100 limit gives gradual direction changes, never abrupt reversals
+- [x] No gaps, lines or steps at piece or chunk joins, on the road, surfaces or the red edge
+- [x] Road, surfaces, obstacles and repairs follow the ground; fall edge and surface readout correct on bends
+- [x] Vertical terrain, wear, scoring, combo, camera, recycling and rebasing unchanged
 
 ### Raised by Phase 4.5.5A
 
