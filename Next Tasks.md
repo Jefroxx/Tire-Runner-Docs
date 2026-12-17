@@ -15,10 +15,11 @@ verified: false
 - [ ] Confirm the combo refinement (progress readout, floating points)
 - [ ] Decide whether curves should force steering (see Roadmap)
 
-## Asset workstream (separate from gameplay)
-- [ ] Owner reviews starter tire V002 (Tire Runner Assets/Previews, open tire_starter_v002.bbmodel in Blockbench)
-- [ ] Import test in Studio, then replace the placeholder tire visual only after approval
-- [ ] Next batch: crate, cone, fence, boulder, wall, repair kit
+## Asset workstream (separate from gameplay, batch production)
+- [x] Starter tire V002 visually approved 2026-12-17
+- [ ] Wooden crate (TR-BRK-002): waiting for the owner's specifications, then production
+- [ ] Then cone, fence, boulder, wall, repair kit, each only after its specifications
+- [ ] Batch Roblox integration: only after all 7 are visually approved and the owner authorizes it
 
 ## Later
 - Decide game name and art style
