@@ -21,6 +21,8 @@ All seven MVP assets are produced and visually approved first. Roblox integratio
 
 **Production order:** 1 TR-TIR-001 Starter tire, 2 TR-BRK-002 Wooden crate, 3 TR-BRK-001 Traffic cone, 4 TR-BRK-003 Wooden fence, 5 TR-HAZ-001 Boulder, 6 TR-HAZ-002 Concrete wall, 7 TR-PUP-001 Repair kit.
 
+**Session model (owner decision 2026-12-17):** asset production continues in a single Claude Code session, not parallel sessions. (No parallel workflow had been recorded in these notes, the registry or the README, so nothing was removed.)
+
 **Benchmark:** Starter Tire V002 (visually approved 2026-12-17). Later assets keep its stylized low-poly arcade look, moderate detail, subtle bevels, intentional flat shading and palette-based textures.
 
 **For each asset:**
@@ -99,7 +101,7 @@ Runs only after all seven assets are visually approved and the owner authorizes 
 | 1 | TR-TIR-001 Starter tire | **Visually approved** (V002, 2026-12-17) | Not integrated, not tested. V001 kept, superseded (its FBX is 6.25x too large). 1,992 triangles, 3 x 7.199 x 7.199 |
 | 2 | TR-BRK-002 Wooden crate (intact + debris collection) | **Visually approved** (v002 crate and v002 debris, 2026-12-17; v001 superseded) | V002 made 2026-12-17 from the owner's feedback. Not integrated, not tested. See crate V002 notes below |
 | 3 | TR-BRK-001 Traffic cone | **Visually approved** (v001 intact cone and v001 bent variant, 2026-12-17) | Initial model made 2026-12-17. Not integrated, not tested. See cone notes below |
-| 4 | TR-BRK-003 Wooden fence (intact + debris collection) | **Awaiting visual approval** (v001, fence and debris) | Initial model made 2026-12-17. Not integrated, not tested. See fence notes below |
+| 4 | TR-BRK-003 Wooden fence (intact + debris collection) | **Visually approved** (v001 fence and v001 debris, 2026-12-17) | Initial model made 2026-12-17. Not integrated, not tested. See fence notes below |
 | 5 | TR-HAZ-001 Boulder | Not started | |
 | 6 | TR-HAZ-002 Concrete wall | Not started | |
 | 7 | TR-PUP-001 Repair kit | Not started | |
@@ -166,7 +168,7 @@ Initial model by Claude from the owner's brief, using Starter Tire V002 and Wood
 - Purely cosmetic: no collision, no extra damage, no change to score (5), damage (2) or speed rules. No wooden-style debris, and no Blockbench destruction animation is required; procedural Roblox effects only.
 
 ### Wooden fence V001 (TR-BRK-003), built 2026-12-17
-Initial model by Claude from the owner's brief; benchmarks: Starter Tire V002, Wooden Crate V002, Traffic Cone V001. Status: **fence and debris collection both awaiting visual approval**; not integrated, not tested.
+Initial model by Claude from the owner's brief; benchmarks: Starter Tire V002, Wooden Crate V002, Traffic Cone V001. Status: **fence and debris collection both visually approved by the owner on 2026-12-17**, no further visual revisions. Roblox integration and testing remain pending (batch phase). All source files, the reused palette and exports are kept as they are.
 - **Fit:** exactly 10 x 3.5 x 1 studs, origin at the centre of the existing Fence hitbox (x +-5, y +-1.75, z +-0.5). Gameplay values read from the repo and untouched: Damage 7, Score 50, SpeedKept 1. The placeholder (3 posts, 2 rails) and hitbox are unchanged.
 - **Triangles:** **608** for the intact fence (Posts 140, Rails 168, Nails 300), inside the 300 to 800 budget.
 - **Design:** a light nailed-rail fence, not a wall. 5 posts (0.6 wide, 3.5 tall, 0.52 deep, 2.35 apart) and 3 rails on the front plus 3 on the back (10 long, 0.5 high, 0.18 thick) passing over the posts, with 0.5 open gaps between rails so you see through it. One nail head per crossing (30). Posts stand 0.4 above the top rail. Post tops 0.08 and bottoms 0.04 bevelled; rail long edges 0.04.
@@ -177,4 +179,13 @@ Initial model by Claude from the owner's brief; benchmarks: Starter Tire V002, W
 - **Previews:** hero, multi-angle sheet, structural joint close-ups (end post and top rail, rail end flush with the post, middle crossing, post top bevel), distance readability, debris sheet (new plus reused pieces), debris fracture close-up, debris readability.
 - **Verification:** verify-fence.mjs, 51 of 51: dimensions, origin, triangle budget, winding and outward faces (41 pieces), no loose vertices, no z-fighting, UVs and palette reuse, mirror symmetry, piece counts, flush joints and sharp post edges, rail gaps, nail depth, OBJ, GLB, FBX, per-piece debris files and pivots, fresh-cut colour, debris mix, reuse files present, no duplicates of crate pieces.
 - **Readability finding:** the fence still shows its post-and-rail rhythm at about 4x the distance and becomes a thin brown line at 8x. The thin rails are the main risk at speed.
-- **Limitations:** (1) The nails are 300 of the 608 triangles (49%); dropping the back-face nails would save 150 if you prefer a lighter model. (2) Each rail is one 10-long board, not segments between posts. (3) Front and back are identical. (4) Roblox lighting and import are untested. (5) No destruction effect is proposed yet; that waits for the fence review.
+- **Limitations:** (1) The nails are 300 of the 608 triangles (49%); dropping the back-face nails would save 150 if you prefer a lighter model. (2) Each rail is one 10-long board, not segments between posts. (3) Front and back are identical. (4) Roblox lighting and import are untested. (5) The destruction effect is documented below as a proposal only.
+
+### Proposed fence destruction effect (PROPOSED, for the later Roblox integration; not implemented, not approved as final tuning)
+- Approximately 12 to 16 visible debris pieces, subject to performance testing (picked from the 10 new fence pieces plus the reused crate splinters, chunk and nail).
+- Wider outward scattering than the wooden crate, with randomized tumbling.
+- Debris near the impact location scatters more aggressively.
+- A slightly stronger wood-coloured dust burst than the crate's.
+- About 1 to 1.5 seconds of visual lifetime, then fade or shrink before cleanup.
+- No gameplay collisions and no additional damage (the fence's Damage 7 and Score 50 are unchanged).
+- Procedural Roblox effects only; no Blockbench destruction animation is required.

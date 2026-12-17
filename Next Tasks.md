@@ -21,7 +21,7 @@ verified: false
 - [x] Starter tire V002 visually approved 2026-12-17
 - [x] Wooden crate V002 and debris V002 visually approved 2026-12-17 (integration and testing pending the batch phase)
 - [x] Traffic cone V001 and bent variant visually approved 2026-12-17 (integration and testing pending the batch phase)
-- [ ] Wooden fence V001 made (fence and debris): owner and ChatGPT review the previews (Tire Runner Assets/Previews), then revise or approve
+- [x] Wooden fence V001 and debris visually approved 2026-12-17 (integration and testing pending the batch phase)
 - [ ] Then boulder, wall, repair kit, each when the owner asks for it (boulder not started until the fence is reviewed)
 - [ ] Batch Roblox integration: only after all 7 are visually approved and the owner authorizes it
 
