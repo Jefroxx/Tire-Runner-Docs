@@ -9,8 +9,8 @@ verified: false
 ---
 # Current State
 
-**Phase:** 4.5.4
-**Focus:** bumps, dips and steeper ground, PC first
+**Phase:** 4.5 complete; awaiting approval for the next milestone
+**Focus:** none
 
 ## Working (and how it was verified)
 - **[Verified]** Driving (speed, brake, steering, jump, bounce), animation and camera accepted by the user in Studio (2026-12-10).
@@ -25,8 +25,9 @@ verified: false
 
 - **[Verified]** Dirt, gravel and rocky surfaces accepted by the user (2026-12-10).
 
+- **[Verified]** Bumps, dips and uneven terrain, including the seam fix, accepted by the user (2026-12-17).
+
 ## Built but untested
-- **[Experimental]** Uneven terrain (`TerrainProfile`, `ChunkManager`), untested in Studio; terrain tests pass.
 - **[Assumption]** Phase 1 passes stylua, selene, luau-lsp and rojo build.
 - **[Experimental]** Batch combo rule, progress readout and floating points (`RunRules.smashAll`, `RunHud`), untested in Studio.
 - **[Assumption]** Run loop, HUD and results: owner played them; restart and death cases not individually confirmed.
