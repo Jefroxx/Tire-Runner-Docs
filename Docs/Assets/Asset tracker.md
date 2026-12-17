@@ -13,7 +13,7 @@ Assets follow an iterative loop (initial model, visual critique, revision, appro
 | Order | Asset | Needed for | Status | Notes |
 | --- | --- | --- | --- | --- |
 | 1 | TR-TIR-001 Starter tire | Player tire | Visually approved | V002 approved 2026-12-17 as the style benchmark. Not integrated, not tested. V001 kept, superseded |
-| 2 | TR-BRK-002 Wooden crate | Breakable | Awaiting visual approval | V002 made 2026-12-17 after visual feedback (V001: Revision required). Intact crate 4x4x4 (1,048 triangles) and a separate 18-piece debris collection (502 triangles), both awaiting approval. Not integrated, not tested |
+| 2 | TR-BRK-002 Wooden crate | Breakable | Visually approved | V002 crate and V002 debris collection approved 2026-12-17 (V001 superseded, kept). Not integrated, not tested |
 | 3 | TR-BRK-001 Traffic cone | Breakable | Not started | |
 | 4 | TR-BRK-003 Wooden fence | Breakable | Not started | |
 | 5 | TR-HAZ-001 Boulder | Hazard | Not started | |
