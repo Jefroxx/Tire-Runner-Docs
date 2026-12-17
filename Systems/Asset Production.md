@@ -68,6 +68,8 @@ Why not modeling through MCP tool calls: hundreds of lugs, spokes and revolved p
 - `Tools/verify-tire.mjs <version>` is the QA script (20 checks on the saved files).
 
 ## Style and units
+**Art direction rule for constructed assets (decided 2026-12-17): "Bevel exposed edges, but maintain flush and visually connected structural joints."** Where two parts of one structure meet (beam into post, board into frame), their ends are square and flush with no chamfer cut across the joint; bevels go on the exposed outer edges only. Subtle seams between separate pieces are fine.
+
 Stylized low-poly arcade, benchmarked on Starter Tire V002 (see batch workflow). 1 Blockbench unit = 1 stud. Y up. One 32x32 palette texture (8 px swatches), each face samples one swatch centre; no painted detail. Colours: rubber `#1d1e23`, tread `#34353d`, rim steel `#8a95a4`, spokes `#d3dae3`, hub `#ffb81c`, stripe `#f1ead2`. Mobile triangle budget for a tire: about 2,000.
 
 ## Existing placeholders (inspected 2026-12-17)
@@ -95,7 +97,7 @@ Runs only after all seven assets are visually approved and the owner authorizes 
 | # | Asset | Status | Notes |
 |---|---|---|---|
 | 1 | TR-TIR-001 Starter tire | **Visually approved** (V002, 2026-12-17) | Not integrated, not tested. V001 kept, superseded (its FBX is 6.25x too large). 1,992 triangles, 3 x 7.199 x 7.199 |
-| 2 | TR-BRK-002 Wooden crate | **Awaiting visual approval** (v001) | Initial model by Claude from the art direction. Not integrated, not tested. See crate notes below |
+| 2 | TR-BRK-002 Wooden crate (intact + debris collection) | **Awaiting visual approval** (v002; v001 was Revision required) | V002 made 2026-12-17 from the owner's feedback. Not integrated, not tested. See crate V002 notes below |
 | 3 | TR-BRK-001 Traffic cone | Not started | |
 | 4 | TR-BRK-003 Wooden fence | Not started | |
 | 5 | TR-HAZ-001 Boulder | Not started | |
@@ -114,7 +116,7 @@ Integration of all assets: not authorized, not started.
 - The earlier V001 palette fix (magenta filler to grey) was applied before V002 and only affects unused swatches.
 
 ### Wooden crate V001 (TR-BRK-002), built 2026-12-17
-Initial model by Claude; no animation (not required for v001). Status: **awaiting visual approval**.
+Initial model by Claude; no animation (not required for v001). Status: **Revision required** (owner feedback 2026-12-17), superseded by V002 below. Kept unchanged for reference.
 - **Fit:** exactly 4 x 4 x 4 studs, origin at the centre of the existing 4x4x4 Hitbox (the placeholder is a 4x4x4 part at the base CFrame). Hitbox, Damage 4, Score 25 and everything else in the repo are untouched; debris is visual only.
 - **Triangles:** intact 1,576 (Frame 528, Planks 660, Braces 176, Nails 200, Core 12); debris set 518 across 14 pieces. Budget is a ceiling of about 2,000, not a target.
 - **Design:** 4 corner posts and 8 rim battens (deep amber-brown, chamfered), 3 horizontal planks per side and on top in two alternating tones, one Z-brace per side, 20 grey nail heads, dark core showing in the plank gaps. Warm tan reads as breakable and clearly different from the grey hazards.
@@ -123,3 +125,23 @@ Initial model by Claude; no animation (not required for v001). Status: **awaitin
 - **Files:** Destructibles/crate_wooden_v001.bbmodel and crate_wooden_debris_v001.bbmodel; exports in Exports/Destructibles (FBX, GLB, OBJ, plus per-piece debris OBJs); previews in Previews.
 - **Verification:** verify-crate.mjs, 25 of 25 checks (dimensions, origin, triangles, winding and outward faces on 66 convex pieces, UVs, texture, hierarchy, OBJ, GLB, FBX).
 - **Limitations:** (1) Blockbench's debris FBX bakes the layout into its vertices, so Roblox pivots should come from the per-piece OBJs or the GLB; the FBX is a layout reference. (2) The Z-brace runs the same way on each face as seen from outside (4-fold symmetry, not left-right mirror). (3) Debris pieces have no variants beyond colour; add more after critique.
+
+### Wooden crate V002 (TR-BRK-002), built 2026-12-17
+Revision from the owner's visual feedback. Status: **crate and debris collection both awaiting visual approval**; not integrated, not tested, V001 files kept. Note: the annotated screenshot mentioned in the feedback did not reach me (text only), so the joint problem was found by rendering close-ups of V001, which confirmed it: every beam and post was chamfered on all edges, leaving a V-notch at each of the 24 post/batten junctions, and the brace ends showed past the chamfered post edge.
+- **Frame fix:** only the 12 silhouette edges are bevelled. Rim battens have square ends that meet the corner posts flush; no chamfer crosses a joint. Posts keep one bevelled outer vertical edge and the outer end edges, so the bevel line runs unbroken from beam into post. Planks are bevelled along their long edges only and butt flush against the frame. The core sits 0.01 inside the plank backs so no faces are coplanar. All eight corners come from the same code and verify identical (mirror-symmetric in x, y, z). Parts stay separate meshes (Frame, Planks, Braces, Nails, Core); the frame is still 4 posts and 8 battens.
+- **Numbers:** intact crate 4 x 4 x 4, **1,048 triangles** (V001 1,576): Frame 240, Planks 420, Braces 176, Nails 200, Core 12. Origin at the hitbox centre. Gameplay values untouched.
+- **Debris (18 pieces, 502 triangles, V001 had 14 / 518):** 2 whole planks and 2 whole/near-whole frame parts (long battens) kept; broken planks a, b, split, tall post, broken batten and brace piece have jagged fracture ends (wedge "teeth" with uneven width, length, thickness and tip angle, on slanted break lines); plank_broken_c and post_short keep clean diagonal breaks on purpose so not every fragment is jagged; dark frame fragments kept; corner chunk; 5 splinter shapes (long, short, and new shard, fork, chip); 1 nail as optional cosmetic debris. Fresh-cut wood is lighter (#f3cf8f, with shade #e0ad66) on fractures; manufactured edges keep their bevel, fractured edges are sharp.
+- **Independent pivots:** every piece is centred on its own origin. Each has its own OBJ and GLB (Exports/Destructibles/crate_wooden_debris_v002/), plus one multi-node GLB. In the Blockbench debris model each piece is a group with a pivot and a mesh with local vertices; Blockbench's FBX therefore holds 18 independent geometries centred on their origins.
+- **Palette:** crate_palette_v002.png, 32 x 32, 8 swatches (all V001 swatches unchanged plus the fresh-cut shade).
+- **Verification:** verify-crate.mjs v002, 49 of 49: dimensions, origin, triangles, winding and outward faces, UVs, texture, hierarchy, OBJ/GLB/FBX, frame bevels only on silhouette edges, all-eight-corner symmetry, no coplanar overlap (z-fighting), per-piece pivots, per-piece files, debris mix.
+- **Previews:** hero, multi-angle sheet, joint close-ups, all eight corners, V001-vs-V002 crate and joint comparisons, debris sheet, debris fracture close-up, V001-vs-V002 debris comparison (all in Tire Runner Assets/Previews).
+- **Limitations:** (1) The Z-brace runs the same direction on each face seen from outside (4-fold, not mirror symmetry). (2) Only the 12 silhouette edges are bevelled, so the frame is cleaner but blockier than V001; frame opening edges are sharp. (3) Fracture teeth are simple wedges, not true broken geometry. (4) The underside of the crate is an open frame over a dark core (never visible in play). (5) Roblox import of the FBX, GLB and OBJ is untested. (6) Debris preview pictures lay pieces flat for display only; the files keep each piece's own axes.
+
+### Proposed destruction effect (PROPOSED, for the later Roblox integration; not implemented, not approved)
+- Destroy the crate immediately on a valid smash.
+- About 8 to 12 visible debris pieces, picked from the 18 (mix of boards, frame fragments and splinters).
+- Scatter forward and outward from the impact, with randomized rotation and tumbling.
+- A small wood-coloured dust burst.
+- Debris lives about 0.7 to 1.2 seconds, then fades or shrinks before cleanup.
+- Debris has no gameplay collisions and causes no extra damage (the crate's Damage 4 and Score 25 are unchanged).
+- Done with procedural Roblox effects; no Blockbench destruction animation is required.
