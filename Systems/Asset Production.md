@@ -29,7 +29,7 @@ All seven MVP assets are produced and visually approved first. Roblox integratio
 3. Produce the required textures.
 4. Create animation or debris assets where specified.
 5. Export FBX (Blockbench, scale 100), GLB and OBJ.
-6. Generate hero and multi-angle previews.
+6. Generate hero and multi-angle previews, plus a **distance readability preview** (standard for every obstacle and pickup, decided 2026-12-17): the model at 1x, 2x, 4x and 8x farther away, to judge silhouette and colour blocks at speed. Constructed assets also get structural joint close-ups, and assets with debris get a debris sheet.
 7. Validate dimensions, pivot, geometry, triangle count and texture mapping.
 8. Submit for visual review.
 9. Owner and ChatGPT critique the previews; Claude applies revisions as new versioned files (never overwrite), repeating until approved.
@@ -99,7 +99,7 @@ Runs only after all seven assets are visually approved and the owner authorizes 
 | 1 | TR-TIR-001 Starter tire | **Visually approved** (V002, 2026-12-17) | Not integrated, not tested. V001 kept, superseded (its FBX is 6.25x too large). 1,992 triangles, 3 x 7.199 x 7.199 |
 | 2 | TR-BRK-002 Wooden crate (intact + debris collection) | **Visually approved** (v002 crate and v002 debris, 2026-12-17; v001 superseded) | V002 made 2026-12-17 from the owner's feedback. Not integrated, not tested. See crate V002 notes below |
 | 3 | TR-BRK-001 Traffic cone | **Visually approved** (v001 intact cone and v001 bent variant, 2026-12-17) | Initial model made 2026-12-17. Not integrated, not tested. See cone notes below |
-| 4 | TR-BRK-003 Wooden fence | Not started | |
+| 4 | TR-BRK-003 Wooden fence (intact + debris collection) | **Awaiting visual approval** (v001, fence and debris) | Initial model made 2026-12-17. Not integrated, not tested. See fence notes below |
 | 5 | TR-HAZ-001 Boulder | Not started | |
 | 6 | TR-HAZ-002 Concrete wall | Not started | |
 | 7 | TR-PUP-001 Repair kit | Not started | |
@@ -164,3 +164,17 @@ Initial model by Claude from the owner's brief, using Starter Tire V002 and Wood
 - Scatter forward and outward with randomized tumbling.
 - About 0.8 to 1.2 seconds of visual lifetime, then fade or shrink before cleanup.
 - Purely cosmetic: no collision, no extra damage, no change to score (5), damage (2) or speed rules. No wooden-style debris, and no Blockbench destruction animation is required; procedural Roblox effects only.
+
+### Wooden fence V001 (TR-BRK-003), built 2026-12-17
+Initial model by Claude from the owner's brief; benchmarks: Starter Tire V002, Wooden Crate V002, Traffic Cone V001. Status: **fence and debris collection both awaiting visual approval**; not integrated, not tested.
+- **Fit:** exactly 10 x 3.5 x 1 studs, origin at the centre of the existing Fence hitbox (x +-5, y +-1.75, z +-0.5). Gameplay values read from the repo and untouched: Damage 7, Score 50, SpeedKept 1. The placeholder (3 posts, 2 rails) and hitbox are unchanged.
+- **Triangles:** **608** for the intact fence (Posts 140, Rails 168, Nails 300), inside the 300 to 800 budget.
+- **Design:** a light nailed-rail fence, not a wall. 5 posts (0.6 wide, 3.5 tall, 0.52 deep, 2.35 apart) and 3 rails on the front plus 3 on the back (10 long, 0.5 high, 0.18 thick) passing over the posts, with 0.5 open gaps between rails so you see through it. One nail head per crossing (30). Posts stand 0.4 above the top rail. Post tops 0.08 and bottoms 0.04 bevelled; rail long edges 0.04.
+- **Art rule applied (bevel exposed edges, keep joints flush):** rail ends are square and flush with the outer post faces (x = +-5); post vertical edges stay sharp so there is no notch where a rail crosses; rails sit directly on the posts with no gap. Verified by explicit checks, not just by eye.
+- **Palette:** the Wooden Crate V002 palette is reused as is (Textures/crate_palette_v002.png, referenced, not duplicated): posts in the frame amber-brown, rails in the two plank tones (light, dark, light), grey nail heads, fresh-cut wood on fractures. No new texture file.
+- **Debris (10 new pieces, 358 triangles):** 2 whole rails (long 3.4 and short 1.9), 3 broken rails (jagged one end, jagged both ends, clean diagonal), 2 smaller rail fragments (a slanted fragment and a chunk with a jagged end), 3 broken posts (tall jagged, mid with a clean diagonal break, short jagged stub). Fracture ends use the crate's wedge-tooth method with lighter fresh-cut wood; manufactured edges stay bevelled, fractured edges are sharp. Each piece is centred on its own pivot and has its own OBJ and GLB, plus one multi-node GLB; Blockbench's debris FBX holds 10 independent geometries.
+- **Reused from the crate V002 debris (referenced, not duplicated, 82 triangles):** corner_chunk, splinter_long, splinter_short, splinter_shard, splinter_fork, splinter_chip and nail, from Exports/Destructibles/crate_wooden_debris_v002/. Their size, proportions and colours suit the fence.
+- **Previews:** hero, multi-angle sheet, structural joint close-ups (end post and top rail, rail end flush with the post, middle crossing, post top bevel), distance readability, debris sheet (new plus reused pieces), debris fracture close-up, debris readability.
+- **Verification:** verify-fence.mjs, 51 of 51: dimensions, origin, triangle budget, winding and outward faces (41 pieces), no loose vertices, no z-fighting, UVs and palette reuse, mirror symmetry, piece counts, flush joints and sharp post edges, rail gaps, nail depth, OBJ, GLB, FBX, per-piece debris files and pivots, fresh-cut colour, debris mix, reuse files present, no duplicates of crate pieces.
+- **Readability finding:** the fence still shows its post-and-rail rhythm at about 4x the distance and becomes a thin brown line at 8x. The thin rails are the main risk at speed.
+- **Limitations:** (1) The nails are 300 of the 608 triangles (49%); dropping the back-face nails would save 150 if you prefer a lighter model. (2) Each rail is one 10-long board, not segments between posts. (3) Front and back are identical. (4) Roblox lighting and import are untested. (5) No destruction effect is proposed yet; that waits for the fence review.
