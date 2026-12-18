@@ -97,12 +97,21 @@ Decorative only. Rounded 3 x 1.8 x 2.5 (36 triangles), angular 3.5 x 2.5 x 3 (40
 - Generator Tools/build-rock-medium-v001.mjs, verifier Tools/verify-rock-medium.mjs (45 of 45). Images in Previews/Final/Environment/Medium-Rocks/ (10, extras in Additional/).
 - Not tested in Studio.
 
-### Wildflowers V001, TR-ENV-007 (2026-12-18, awaiting visual approval)
+### Wildflowers V001, TR-ENV-007 (2026-12-18, visually approved)
+- **Finalized by the owner 2026-12-18.** Gemini 8.5/10 APPROVE with no required revisions; ChatGPT agrees. No V002.
+- **Environment Starter Pack visually complete** (19 decorative models). Not integrated or tested.
+- To test in engine: stem aliasing, and thin petals flickering, vanishing at distance or reading flat from the side.
 Decorative only; the last two assets of the Environment Starter Pack. White 1.5 x 0.8 x 1.5 (48 triangles, 3 flowers), purple 1.8 x 1.2 x 1.5 (64, 4 flowers).
 - Five angular petals with a front and back face, a flat yellow centre, 3-sided stems and broad two-sided leaves. Both sit at the top of their triangle budgets.
 - New Textures/flower_palette_v001.png: no approved palette had white or purple. Greens copied from the grass ramp.
-- Generator Tools/build-wildflower-v001.mjs, verifier Tools/verify-wildflower.mjs (24 of 24). 10 images in Previews/Awaiting-Approval/Environment/Wildflowers/.
-- Not tested in Studio. No further collection until QA approval.
+- Generator Tools/build-wildflower-v001.mjs, verifier Tools/verify-wildflower.mjs (24 of 24). 10 images in Previews/Final/Environment/Wildflowers/.
+- Not tested in Studio.
+
+### Downhill Forest mockup V001 (2026-12-18, awaiting ChatGPT and Gemini review)
+- Composition exercise with all 19 decorative models plus approved obstacles, breakables, repair kit and Starter Tire, on the game's road, slope and camera values. Sparse, moderate and dense versions; moderate suggested.
+- Files in Tire Runner Assets: Mockups/downhill_forest_v001/ (placements and notes), 10 images in Previews/Awaiting-Approval/Mockups/Downhill-Forest/.
+- Proposals: scenery ground past the track edge; rules for where tall decoration may go on the drivable shoulder; keep grey rocks away from boulders; performance test.
+- Roadside Prop Collection waits for this review.
 
 - **Proposed vegetation art direction:** "Chunky, angular foliage with moderate color contrast, irregular natural silhouettes and lightweight geometry."
 

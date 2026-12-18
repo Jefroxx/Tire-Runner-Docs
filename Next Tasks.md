@@ -23,7 +23,8 @@ verified: false
 - [x] TR-ENV-004 bushes V002 visually approved 2026-12-18 (integration and testing pending)
 - [x] TR-ENV-005 grass V002 visually approved 2026-12-18 (integration and testing pending)
 - [x] TR-ENV-006 medium rocks V001 visually approved 2026-12-18 (integration and testing pending)
-- [ ] QA review of TR-ENV-007 wildflowers V001 (no further collection until approved)
+- [x] TR-ENV-007 wildflowers V001 visually approved 2026-12-18; Environment Starter Pack visually complete
+- [ ] ChatGPT and Gemini review of Downhill Forest mockup V001 (Roadside Prop Collection waits for this)
 - Roblox integration temporarily postponed (owner, 2026-12-18)
 - [x] Starter tire V002 visually approved 2026-12-17
 - [x] Wooden crate V002 and debris V002 visually approved 2026-12-17 (integration and testing pending the batch phase)
