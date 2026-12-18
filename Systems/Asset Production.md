@@ -44,7 +44,15 @@ Decorative only. Standard oak 11.6 x 14 x 9.1 (406 triangles), tall birch 7.3 x 
 - Palette Textures/vegetation_palette_v001.png: bark and olive swatches identical to the pine palette; warmer medium green for the oak, light green and off-white bark for the birch.
 - Generator Tools/build-tree-broadleaf-v001.mjs, verifier Tools/verify-tree-broadleaf.mjs (49 of 49). Previews tree_broadleaf_v001_*, tree_*_v001_* and vegetation_mixed_forest_v001.png.
 - **Blockbench limitation:** faces with more than 4 corners are drawn wrongly in its viewport. New models use triangles and quads. Older approved models keep such faces; their FBX exports were checked polygon by polygon and are correct.
-- No GitHub issue exists for the Environment Starter Pack.
+- No GitHub issue or board item exists for the Environment Starter Pack.
+
+### Broadleaf trees V002 (2026-12-18, awaiting visual approval)
+Owner review of V001: silhouettes, proportions, colours and branching accepted; minor refinements asked for.
+- Canopy clusters pulled toward the centre, enlarged and given bumps and dents, plus one extra cluster on each oak; every cluster interpenetrates the rest (checked).
+- Shaded greens lightened. Birch: 16 short charcoal marks on single facets, all six sides, replace the brown bands.
+- Branch bases buried in their parent and ends hidden in foliage or another limb (checked); the wide oak's exposed trunk stub is gone.
+- Sizes and triangles: standard 11.5 x 14 x 8.6, 442; birch 6.8 x 17 x 5.8, 490; wide 14.6 x 12 x 9.2, 468.
+- Palette Textures/vegetation_palette_v002.png. Generator Tools/build-tree-broadleaf-v002.mjs, verifier Tools/verify-tree-broadleaf.mjs v002 (62 of 62). V001 files unchanged.
 
 - **Proposed vegetation art direction:** "Chunky, angular foliage with moderate color contrast, irregular natural silhouettes and lightweight geometry."
 

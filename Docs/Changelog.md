@@ -13,6 +13,8 @@ Newest first. Say whether each change was tested.
 
 | Date | Area | Change | Tested |
 | --- | --- | --- | --- |
+| 2026-12-18 | Assets | Broadleaf Tree V001 passed initial visual review with minor refinements; V002 made: cohesive overlapping canopies with irregular clusters, lighter shaded greens, short charcoal birch bark marks instead of bands, branch joints tidied (standard oak 442, birch 490, wide oak 468 triangles). V001 kept. Decorative only. Awaiting visual approval | Checked by script (62 checks) and exported in Blockbench; Studio import not tested |
+
 | 2026-12-18 | Assets | Pine Tree V002 visually approved (all three variants); it is now the vegetation style benchmark. Broadleaf Tree Collection V001 made: standard oak (14 studs, 406 triangles), tall birch (17, 478), wide oak (12, 432), decorative only. Found that Blockbench draws faces with more than 4 corners wrongly in its viewport; all FBX exports checked and correct. Awaiting visual approval | Checked by script (49 checks) and exported in Blockbench; Studio import not tested |
 
 | 2026-12-18 | Assets | Pine trees V001 passed initial visual review with minor refinements; V002 made: long branch tips pulled in, fuller layers, blunt ends on the widest branches, softer green contrast; heights, trunks and pivots unchanged (282, 308, 344 triangles). Vegetation art direction recorded as proposed. V001 kept. Awaiting visual approval | Checked by script (49 checks) and exported in Blockbench; Studio import not tested |
