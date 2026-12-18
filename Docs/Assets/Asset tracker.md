@@ -61,7 +61,10 @@ Next phase after this review: terrain and mountain assets.
 | --- | --- | --- |
 | TR-TER-001 Modular cliffs V001 | Visually approved | Standard, tall, sloped and left/right transition (84 to 172 triangles). Approved 2026-12-18. Background only. To check at integration: underside concealment, slope grounding, seam tolerances. Not integrated |
 | TR-TER-002 Natural rock formations V001 | Visually approved | Rocky outcrop, exposed bedrock, layered ridge (120 to 208 triangles). Approved 2026-12-18. Decoration only: no collision, surfaces or obstacle behaviour. Not integrated |
-| TR-TER-003 Terrain embankments V001 | Awaiting visual approval | Grass, forest bank and rocky (96 to 160 triangles). Art prototypes: no collision, surfaces or generation changes. Needs a collision or fall design before use beside the road. Not integrated |
+| TR-TER-003 Terrain embankments V001 | Visually approved | Grass, forest bank and rocky (96 to 160 triangles). Art prototypes: no collision, surfaces or generation changes. Approved 2026-12-18. Needs a collision or fall design before use beside the road. Not integrated |
+| TR-TER-004 Rolling hills V001 | Awaiting visual approval | Gentle hill, steep hill, rolling ridge (126 to 252 triangles). Midground scenery prototypes: no collision, spawn rules or terrain changes. Not integrated |
+
+Shared landscape integration requirements (cliffs, formations, embankments): slope skirt depth, underside concealment, modular snapping.
 
 Shared landscape placement requirements (cliffs and formations): slope burial (no floating bases on a 16 degree hill) and underside concealment (no terrain exists past the ground edge).
 

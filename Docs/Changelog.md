@@ -13,6 +13,7 @@ Newest first. Say whether each change was tested.
 
 | Date | Area | Change | Tested |
 | --- | --- | --- | --- |
+| 2026-12-18 | Assets | Terrain embankments V001 approved by the owner. Rolling hills V001 modelled, awaiting visual approval. Game terrain, road and code unchanged | File checks pass. Not imported or tested in Roblox |
 | 2026-12-18 | Assets | Rock formations V001 approved by the owner. Terrain embankments V001 modelled, awaiting visual approval. Game terrain, road and code unchanged | File checks pass. Not imported or tested in Roblox |
 | 2026-12-18 | Assets | Modular cliffs V001 approved by the owner. Natural rock formations V001 modelled, awaiting visual approval. Game terrain, road and code unchanged | File checks pass. Not imported or tested in Roblox |
 | 2026-12-18 | Assets | Roadside scenery V001 approved by the owner. Modular cliffs V001 modelled, awaiting visual approval. Game terrain, road and code unchanged | File checks pass. Not imported or tested in Roblox |

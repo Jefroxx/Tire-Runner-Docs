@@ -213,7 +213,9 @@ Decorative only; the last two assets of the Environment Starter Pack. White 1.5 
 - Generator Tools/build-rock-formations-v001.mjs, verifier Tools/verify-rock-formations.mjs (21 of 21). 8 QA images plus single heroes.
 - Not imported into Roblox. Stop for visual QA.
 
-### Terrain Embankment Collection V001, TR-TER-003 (2026-12-18, awaiting visual approval)
+### Terrain Embankment Collection V001, TR-TER-003 (2026-12-18, visually approved)
+- **All three approved by the owner 2026-12-18** (Gemini 8.6/10; ChatGPT recommended approval). No V002.
+- **Shared landscape integration requirements** (TR-TER-001 to 003): slope skirt depth, underside concealment, modular snapping.
 - Grass 32 x 8 x 20 (96 triangles), forest bank 32 x 14 x 24 (126), rocky 32 x 10 x 20 (160). Sizes as suggested; 8 buried.
 - Connection rules:
   - pivot: ground level, middle of the width, on the toe line (z 0); front +Z faces the road, the bank rises towards -Z
@@ -227,6 +229,18 @@ Decorative only; the last two assets of the Environment Starter Pack. White 1.5 
   - a run ends in an 8 high cross-section: hide it in a cliff or rock formation, or make end pieces
 - Palette Textures/embankment_palette_v001.png (the game's grass greens, cliff earth and stone). Generator Tools/build-embankments-v001.mjs, verifier Tools/verify-embankments.mjs (25 of 25). 8 QA images plus single heroes.
 - Gameplay terrain, collision, wear and placement systems unchanged. Not imported into Roblox. Stop for visual QA.
+
+### Rolling Hills Collection V001, TR-TER-004 (2026-12-18, awaiting visual approval)
+- Gentle 80 x 18 x 65 (126 triangles), steep 100 x 45 x 80 (180), ridge 160 x 35 x 90 (252). Sizes are above ground, as suggested; skirts 14, 16 and 24 flare outward, so the full footprint is larger.
+- Approved embankment palette; exposed earth on the steep hill and ridge only.
+- Placement:
+  - midground only, outside the drivable corridor: nearest foot at least 100 studs from the ground's middle (widest ground is 90 each side)
+  - tip with the slope; the flared skirt covers what remains and reads as hillside past the ground edge
+  - no terrain exists past the ground edge: without a backdrop a hill's base is seen against sky
+  - parent to the chunk that holds its pivot so cleanup and origin rebasing carry it; a ridge reaches about 97 studs either side, so keep it until fully behind
+  - new chunks appear about 1250 studs ahead, so large hills may pop in without fog or a longer scenery distance
+- Generator Tools/build-hills-v001.mjs, verifier Tools/verify-hills.mjs (24 of 24). 8 QA images plus single heroes.
+- Gameplay terrain and systems unchanged. Not imported into Roblox. Stop for visual QA.
 
 - **Proposed vegetation art direction:** "Chunky, angular foliage with moderate color contrast, irregular natural silhouettes and lightweight geometry."
 
