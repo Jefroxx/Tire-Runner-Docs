@@ -47,6 +47,14 @@ Not part of the MVP set: TR-ENV-001 Small rocks (2 pieces preserved from Boulder
 
 **Roadside infrastructure is visually complete** (2026-12-18, TR-INF-001 to 005). None of it is integrated.
 
+| Asset | Status | Notes |
+| --- | --- | --- |
+| TR-SCN-001 Roadside scenery V001 (7 models) | Visually approved | Bench, trash bin, wooden signpost with blank boards, shelter, log pile, small and large stumps. Approved 2026-12-18. Decorative only: no collision, destruction, damage or scoring. Not integrated |
+
+**Roadside scenery is visually complete** (2026-12-18).
+
+Next phase after this review: terrain and mountain assets.
+
 2026-12-18: the owner reports the initial playable asset integration milestone as tested; model production has resumed. Per-asset rows below are not updated from that report.
 
 Proposed vegetation art direction: "Chunky, angular foliage with moderate color contrast, irregular natural silhouettes and lightweight geometry."

@@ -173,6 +173,14 @@ Decorative only; the last two assets of the Environment Starter Pack. White 1.5 
 - Generator Tools/build-distance-marker-v001.mjs, verifier Tools/verify-distance-marker.mjs (11 of 11). 7 QA images.
 - Not imported into Roblox. Wait for QA.
 
+### Roadside Scenery Collection V001, TR-SCN-001 (2026-12-18, visually approved)
+- **All seven approved by the owner 2026-12-18** (Gemini QA 8.8/10; ChatGPT recommended approval). Roadside Scenery is visually complete.
+- Future integration observations (optional): bin and stumps vanish at 120 studs; signpost reads like a notice board; large stump root flares are angular.
+- Bench 5 x 2.8 x 2 (212 triangles), trash bin 1.6 x 2.5 x 1.6 (120), signpost 3.5 x 4.5 x 0.8 (144), shelter 10 x 7 x 6 (316), log pile 4.5 x 2 x 3 (224), small stump 1.8 x 0.9 x 1.8 (81), large stump 3 x 1.5 x 3 (139). Sizes are above ground.
+- Palette Textures/scenery_palette_v001.png, colours taken from approved palettes (only the roof is new). Signpost boards are symmetrical, with two blank 2.7 x 0.58 display meshes and their own texture.
+- Decorative only. Generator Tools/build-scenery-v001.mjs, verifier Tools/verify-scenery.mjs (57 of 57). 9 primary QA images plus 7 single heroes.
+- Not imported into Roblox. Stop for QA; next phase is terrain and mountains.
+
 - **Proposed vegetation art direction:** "Chunky, angular foliage with moderate color contrast, irregular natural silhouettes and lightweight geometry."
 
 ## Iterative creative workflow (decided 2026-12-17)
