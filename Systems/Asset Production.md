@@ -113,7 +113,9 @@ Decorative only; the last two assets of the Environment Starter Pack. White 1.5 
 - Proposals: scenery ground past the track edge; rules for where tall decoration may go on the drivable shoulder; keep grey rocks away from boulders; performance test.
 - Roadside Prop Collection waits for this review.
 
-### Metal Guardrail Collection V001, TR-INF-001 (2026-12-18, awaiting visual approval)
+### Metal Guardrail Collection V001, TR-INF-001 (2026-12-18, visually approved)
+- **V001 approved by the owner 2026-12-18** (Gemini QA 8.8/10, no revisions; ChatGPT recommended approval). No V002.
+- **Future integration checks:** modular seam alignment, backface rendering, slope grounding.
 - Owner asked for roadside infrastructure, starting with the guardrail only. Wait for visual QA before any more.
 - Modules: straight (12 studs), end right and end left (4 studs, turned down to the ground), support post. 52 / 136 / 136 / 80 triangles.
 - Run along X, road side +Z, every pivot at ground level on a connector. All four connectors share one 14-point cross-section, at the middle of the beam depth.
@@ -121,6 +123,13 @@ Decorative only; the last two assets of the Environment Starter Pack. White 1.5 
 - The end piece is a left/right pair because the corrugated beam has a front and a back.
 - New Textures/guardrail_palette_v001.png (cool greys). Generator Tools/build-guardrail-v001.mjs, verifier Tools/verify-guardrail.mjs (40 of 40). 10 QA images in Previews/Awaiting-Approval/Infrastructure/Guardrail/.
 - No collision or gameplay behaviour. Not imported into Roblox. Preview lighting is not Roblox lighting.
+
+### Roadside Delineator Collection V001, TR-INF-002 (2026-12-18, awaiting visual approval)
+- Standard 0.5 x 1.8 x 0.4, 22 triangles: one angled cut on top (a second would break the 24-triangle budget). Reflective 0.6 x 2.2 x 0.45, 36 triangles: two chamfers and a raised amber block on the front only.
+- Front +Z faces approaching traffic; pivot at the ground centre; bottom open.
+- Readability at 720p with the game camera: about 28/34 pixels tall at 30 studs, 15/18 at 60, 8/9 at 120, 4/5 at 240 (standard/reflective). The amber is readable to about 60 studs.
+- Palette Textures/delineator_palette_v001.png. Generator Tools/build-delineator-v001.mjs, verifier Tools/verify-delineator.mjs (24 of 24). 10 QA images.
+- No collision or gameplay behaviour. Not imported into Roblox. Wait for QA before utility poles.
 
 - **Proposed vegetation art direction:** "Chunky, angular foliage with moderate color contrast, irregular natural silhouettes and lightweight geometry."
 

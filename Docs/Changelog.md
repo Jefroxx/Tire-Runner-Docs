@@ -13,6 +13,7 @@ Newest first. Say whether each change was tested.
 
 | Date | Area | Change | Tested |
 | --- | --- | --- | --- |
+| 2026-12-18 | Assets | Guardrail V001 approved by the owner. Roadside delineators V001 modelled (standard and reflective), awaiting visual approval. No gameplay or integration code changed | File checks pass. Not imported or tested in Roblox |
 | 2026-12-18 | Assets | Metal guardrail V001 modelled (straight, left and right end pieces, support post), awaiting visual approval. No gameplay or integration code changed | File checks 40 of 40. Not imported or tested in Roblox |
 | 2026-12-18 | Docs | In-memory model loading documented as a temporary development and testing solution (dependency on Allow Mesh / Image APIs, fallbacks, regeneration). Branch diff reviewed; asset-integration not merged, pushed or published | stylua, selene, luau-lsp, rojo build and all 9 specs pass; the fallback for the setting being off has not been exercised in Studio. Owner manual playtest next |
 | 2026-12-18 | Assets | Owner confirmed the automatic model loading works; committed on branch asset-integration (not pushed) | Accepted by the owner in Studio; phone and published game untested |
