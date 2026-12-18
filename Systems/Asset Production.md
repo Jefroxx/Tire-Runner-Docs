@@ -29,6 +29,15 @@ Owner decision: Roblox asset integration is **temporarily postponed**, including
 - Limitations: previews use the script renderer, not Roblox lighting; skirt tips are thin and may shimmer far away; the wide pine's footprint is nearly as broad as it is tall; not imported or tested in Studio.
 - Broadleaf trees are not started.
 
+### Pine trees V002 (2026-12-18, awaiting visual approval)
+Owner review of V001: silhouettes, colours, trunks, proportions and scale accepted; minor refinements asked for. V002 uses the same seeds, so the irregular shapes carry over.
+- Long branch tips (the longest 45%) pulled in 13%; slightly fuller layers; flat blunt ends on the two lowest skirts of A and B and the three main skirts of C.
+- Green contrast reduced within each variant; each variant now has its own underside tone. Bark unchanged. Palette Textures/tree_palette_v002.png.
+- Unchanged: heights, trunks, stubs, pivots, one mesh per tree.
+- Sizes (x by y by z) and triangles: A 7.7 x 14 x 7.9, 282; B 5.5 x 18 x 5.5, 308; C 9.7 x 11 x 9.5, 344. Spread is up to 8% narrower on A and B and up to 14% on C (depth).
+- Files: tree_pine_*_v002 in Environment, Exports/Environment and Previews; V001-vs-V002 sheet tree_pine_v001_vs_v002.png. Generator Tools/build-tree-pine-v002.mjs, verifier Tools/verify-tree-pine.mjs v002 (49 of 49). V001 unchanged.
+- **Proposed vegetation art direction:** "Chunky, angular foliage with moderate color contrast, irregular natural silhouettes and lightweight geometry."
+
 ## Iterative creative workflow (decided 2026-12-17)
 Assets are not held back for detailed specifications. Claude makes an **initial model** from the established art direction (benchmark: Starter Tire V002), the asset's gameplay purpose and the technical constraints. The owner and ChatGPT then give **visual critique** on the previews, Claude produces a **revision** as a new versioned file, and the owner gives **approval**. Repeat critique and revision as needed. An asset is only started when the owner asks for it; never start the next one on my own.
 
