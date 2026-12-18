@@ -200,7 +200,9 @@ Decorative only; the last two assets of the Environment Starter Pack. White 1.5 
 - Palette Textures/cliff_palette_v001.png (approved stone greys plus earth and moss tones). Generator Tools/build-cliffs-v001.mjs, verifier Tools/verify-cliffs.mjs (36 of 36). 10 QA images plus single heroes.
 - Not imported into Roblox. Stop for ChatGPT and Gemini QA.
 
-### Natural Rock Formation Collection V001, TR-TER-002 (2026-12-18, awaiting visual approval)
+### Natural Rock Formation Collection V001, TR-TER-002 (2026-12-18, visually approved)
+- **All three approved by the owner 2026-12-18** (Gemini 8.6/10; ChatGPT recommended approval). No V002. Names checked against the registry.
+- **Shared landscape placement requirements** (TR-TER-001 and 002): slope burial and underside concealment.
 - Outcrop 18 x 10 x 14 (144 triangles, 5 buried), bedrock 24 x 4 x 18 (120, 3 buried), ridge 28 x 12 x 14 (208, 5 buried). Sizes are above ground and as suggested.
 - Closed, watertight solids, one mesh each, using the approved cliff palette.
 - Placement:
@@ -210,6 +212,21 @@ Decorative only; the last two assets of the Environment Starter Pack. White 1.5 
   - past the ground edge the game has no terrain, so a backdrop is needed under them
 - Generator Tools/build-rock-formations-v001.mjs, verifier Tools/verify-rock-formations.mjs (21 of 21). 8 QA images plus single heroes.
 - Not imported into Roblox. Stop for visual QA.
+
+### Terrain Embankment Collection V001, TR-TER-003 (2026-12-18, awaiting visual approval)
+- Grass 32 x 8 x 20 (96 triangles), forest bank 32 x 14 x 24 (126), rocky 32 x 10 x 20 (160). Sizes as suggested; 8 buried.
+- Connection rules:
+  - pivot: ground level, middle of the width, on the toe line (z 0); front +Z faces the road, the bank rises towards -Z
+  - connectors (-16, 0, 0) and (+16, 0, 0); every end has the same outline (8 high, 20 deep), so modules join in any order
+  - straight runs: pitch 32. bends: 1 stud overlap per joint, up to about 3 degrees
+  - tip a whole run with the hill; its joints stay exact on a constant slope
+- Placement:
+  - only beyond the ground edge; nothing reaches in front of the toe line, so it never covers the drivable shoulder
+  - NOT yet safe for gameplay: a tire that leaves the edge would visibly pass through the bank. Needs a collision or fall design first
+  - slope burial and underside concealment (shared landscape requirements); skirt 8 below the pivot
+  - a run ends in an 8 high cross-section: hide it in a cliff or rock formation, or make end pieces
+- Palette Textures/embankment_palette_v001.png (the game's grass greens, cliff earth and stone). Generator Tools/build-embankments-v001.mjs, verifier Tools/verify-embankments.mjs (25 of 25). 8 QA images plus single heroes.
+- Gameplay terrain, collision, wear and placement systems unchanged. Not imported into Roblox. Stop for visual QA.
 
 - **Proposed vegetation art direction:** "Chunky, angular foliage with moderate color contrast, irregular natural silhouettes and lightweight geometry."
 
