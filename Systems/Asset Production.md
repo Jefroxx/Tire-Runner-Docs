@@ -60,6 +60,13 @@ Decorative only. Standard 3 x 2 x 3 (168 triangles), wide 5 x 1.5 x 3 (156), tal
 - Leafy tufts built like the pine layers with the points turned up, leaning out from the centre; the tall one has three short stems. Plain lumpy clusters were tried first and dropped because they read as green boulders.
 - One mesh each, pivot at the ground centre. Palette: vegetation_palette_v002.png unchanged.
 - Generator Tools/build-bush-v001.mjs, verifier Tools/verify-bush.mjs (49 of 49). Previews bush_*_v001_*, bush_v001_* and vegetation_mixed_forest_v003.png.
+- V001 reviewed by the owner: scale, colour and placement good; foliage too angular.
+
+### Bushes V002 (2026-12-18, awaiting visual approval)
+- Heavily overlapping rounded masses (one 36-triangle core plus 24-triangle satellites on standard and wide) replace the pointed tufts. Share of vertices sharper than 180 degrees went from 3 to 16% to 0 (checked).
+- Tall: full base, two offset upper masses, two short stems mostly hidden.
+- Sizes, pivots and palette unchanged; 180 triangles each, the top of the budget.
+- Generator Tools/build-bush-v002.mjs, verifier Tools/verify-bush.mjs v002 (52 of 52). Previews bush_*_v002_*, bush_v001_vs_v002.png and vegetation_mixed_forest_v004.png. V001 unchanged.
 - Grass clusters are not started.
 
 - **Proposed vegetation art direction:** "Chunky, angular foliage with moderate color contrast, irregular natural silhouettes and lightweight geometry."
