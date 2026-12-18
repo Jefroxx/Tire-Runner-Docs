@@ -67,7 +67,15 @@ Decorative only. Standard 3 x 2 x 3 (168 triangles), wide 5 x 1.5 x 3 (156), tal
 - Tall: full base, two offset upper masses, two short stems mostly hidden.
 - Sizes, pivots and palette unchanged; 180 triangles each, the top of the budget.
 - Generator Tools/build-bush-v002.mjs, verifier Tools/verify-bush.mjs v002 (52 of 52). Previews bush_*_v002_*, bush_v001_vs_v002.png and vegetation_mixed_forest_v004.png. V001 unchanged.
-- Grass clusters are not started.
+- **V002 visually approved by the owner 2026-12-18.** No V003.
+
+### Grass V001, TR-ENV-005 (2026-12-18, awaiting visual approval)
+Decorative only. Short 1.2 x 0.6 x 1.2 (15 triangles), standard 1.8 x 1.2 x 1.8 (24), tall 2 x 2 x 1.8 (30).
+- Broad three-sided blades with no base face, a few bent; visible from any side without double-sided rendering. One mesh each, pivot at the ground centre.
+- Palette Textures/grass_palette_v001.png: a four-step ramp, dark at the base and light at the tip, through per-corner UVs. The vegetation darks looked near black on thin blades, so the ramp has its own greens.
+- Generator Tools/build-grass-v001.mjs, verifier Tools/verify-grass.mjs (40 of 40). Previews grass_*_v001_*, grass_v001_* and vegetation_mixed_forest_v005.png.
+- Not tested in Studio: the ramp relies on UVs within one mesh, and repeated placement performance is unmeasured.
+- Medium rocks are not started.
 
 - **Proposed vegetation art direction:** "Chunky, angular foliage with moderate color contrast, irregular natural silhouettes and lightweight geometry."
 

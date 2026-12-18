@@ -13,6 +13,8 @@ Newest first. Say whether each change was tested.
 
 | Date | Area | Change | Tested |
 | --- | --- | --- | --- |
+| 2026-12-18 | Assets | Bush V002 visually approved (all three). Grass Collection V001 made: short (1.2x0.6x1.2, 15 triangles), standard (1.8x1.2x1.8, 24), tall (2x2x1.8, 30), decorative only, with a dark-base to light-tip colour ramp. Awaiting visual approval | Checked by script (40 checks) and exported in Blockbench; Studio import not tested |
+
 | 2026-12-18 | Assets | Bush V001 reviewed: too angular (read as rocks or crystals). V002 made: overlapping rounded foliage masses, no needle-like points, tall bush restructured with shorter hidden stems; same sizes, 180 triangles each. V001 kept. Awaiting visual approval | Checked by script (52 checks) and exported in Blockbench; Studio import not tested |
 
 | 2026-12-18 | Assets | Broadleaf Tree V002 visually approved (all three variants). Bush Collection V001 made: standard (3x2x3, 168 triangles), wide shrub (5x1.5x3, 156), tall shrub (2.5x3.5x2.5, 162), decorative only, on the approved vegetation palette. Environment Starter Pack task TR-F-112 (issue 126) created. Awaiting visual approval | Checked by script (49 checks) and exported in Blockbench; Studio import not tested |
