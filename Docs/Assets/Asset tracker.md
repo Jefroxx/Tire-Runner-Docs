@@ -43,7 +43,9 @@ Not part of the MVP set: TR-ENV-001 Small rocks (2 pieces preserved from Boulder
 | TR-INF-002 Roadside delineators V001 | Visually approved | Standard (0.5x1.8x0.4, 22 triangles), reflective (0.6x2.2x0.45, 36 triangles). Approved 2026-12-18. Visual only: no collision or gameplay behaviour. To check at placement: reflector orientation. Not integrated |
 | TR-INF-003 Wooden utility pole V001 | Visually approved | 19 studs above ground, 154 triangles, crossarm with 4 insulators (cable points). Approved 2026-12-18. No cables, collision or gameplay behaviour; cables are a later procedural task. Not integrated |
 | TR-INF-004 Road signs V001 | Visually approved | Curve warning (left, right), downhill warning, chevron (left, right); 56 triangles each, one shared texture. Approved 2026-12-18. To check at integration: directional accuracy, placement clearance. Not integrated |
-| TR-INF-005 Roadside distance marker V001 | Awaiting visual approval | 1.2 x 2.5 x 0.8, 36 triangles, separate number display surface. No numbering or distance tracking. Not integrated |
+| TR-INF-005 Roadside distance marker V001 | Visually approved | 1.2 x 2.5 x 0.8, 36 triangles, separate number display surface. Approved 2026-12-18. To check at integration: number readability, face orientation. No numbering or distance tracking. Not integrated |
+
+**Roadside infrastructure is visually complete** (2026-12-18, TR-INF-001 to 005). None of it is integrated.
 
 2026-12-18: the owner reports the initial playable asset integration milestone as tested; model production has resumed. Per-asset rows below are not updated from that report.
 

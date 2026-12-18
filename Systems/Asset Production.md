@@ -162,7 +162,10 @@ Decorative only; the last two assets of the Environment Starter Pack. White 1.5 
 - Generator Tools/build-road-signs-v001.mjs, verifier Tools/verify-road-signs.mjs (46 of 46, includes which way each arrow points). 10 QA images.
 - Not imported into Roblox. Wait for QA before kilometer markers.
 
-### Roadside Distance Marker V001, TR-INF-005 (2026-12-18, awaiting visual approval)
+### Roadside Distance Marker V001, TR-INF-005 (2026-12-18, visually approved)
+- **V001 approved by the owner 2026-12-18** (Gemini QA 8.8/10; ChatGPT recommended approval). No V002.
+- **Future integration checks:** number readability; face orientation.
+- **Roadside Infrastructure (TR-INF-001 to 005) is visually complete.**
 - 1.2 wide, 2.5 above ground, 0.8 deep, 0.4 buried; 36 triangles in two meshes (Body, Display).
 - Display surface: 0.9 x 0.6, centre (0, 1.8, 0.4), faces +Z, UVs 0..1. Number textures are 192 x 128; up to 4 digits. Blank plus samples 1, 25, 140, 1000.
 - To change a number, swap the Display texture (or put a SurfaceGui on it). No number is modelled, and no numbering or distance tracking exists.
