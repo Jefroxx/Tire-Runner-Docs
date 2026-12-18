@@ -231,3 +231,7 @@ Approved 2026-12-17: optional routes inside the connected landscape (no separate
 - **Check the balance:** because only a quarter of road obstacles are hazards, 40% of *all* road obstacles gives the shoulders more hazards than the road (about 16 against 10 per 1,000 studs over the same area, calculated). Road breakables still cost HP when smashed but earn score.
 - **Resistance on extra wear** is still undecided. For now it reduces the whole multiplied wear (the starter tire has none, so nothing changes yet).
 - **Wear is measured on forward distance,** and a tire in the air is charged for the ground below it. Revisit with curves.
+
+## Art production status
+
+2026-12-18: the forest environment library is produced (58 models). 52 are visually approved; distant mountains and ground details await review. None of the landscape work is scheduled for integration here, and it changes no roadmap phase.

@@ -63,6 +63,12 @@ Next phase after this review: terrain and mountain assets.
 | TR-TER-002 Natural rock formations V001 | Visually approved | Rocky outcrop, exposed bedrock, layered ridge (120 to 208 triangles). Approved 2026-12-18. Decoration only: no collision, surfaces or obstacle behaviour. Not integrated |
 | TR-TER-003 Terrain embankments V001 | Visually approved | Grass, forest bank and rocky (96 to 160 triangles). Art prototypes: no collision, surfaces or generation changes. Approved 2026-12-18. Needs a collision or fall design before use beside the road. Not integrated |
 | TR-TER-004 Rolling hills V001 | Visually approved | Gentle hill, steep hill, rolling ridge (126 to 252 triangles). Approved 2026-12-18. Midground scenery: no collision, spawn rules or terrain changes. To handle at integration: slope grounding, underside concealment. Not integrated |
+| TR-MTN-001 Distant mountains V001 | Awaiting visual approval | Peak, ridge, range (144 to 302 triangles), near and far palettes. Background scenery. Technically validated, not integrated |
+| TR-GND-001 Ground details V001 | Awaiting visual approval | Dirt, exposed stone and gravel patches (18 to 56 triangles). Decoration only, no gameplay surface. Technically validated, not integrated |
+
+Environment library: 58 models, 52 visually approved, 6 awaiting review (2026-12-18). A preliminary forest biome composition study uses all 58.
+
+Note: the IDs TR-TER-001 to 004 above also name terrain behaviours in the Content catalog. To be resolved by the owner.
 
 Shared landscape integration requirements (cliffs, formations, embankments): slope skirt depth, underside concealment, modular snapping.
 

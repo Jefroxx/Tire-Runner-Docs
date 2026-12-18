@@ -244,6 +244,37 @@ Decorative only; the last two assets of the Environment Starter Pack. White 1.5 
 - Generator Tools/build-hills-v001.mjs, verifier Tools/verify-hills.mjs (24 of 24). 8 QA images plus single heroes.
 - Gameplay terrain and systems unchanged. Not imported into Roblox. Stop for visual QA.
 
+### Distant Mountain Collection V001, TR-MTN-001 (2026-12-18, awaiting visual approval)
+- Peak 220 x 160 x 180 (144 triangles), ridge 400 x 190 x 220 (216), range 650 x 240 x 320 (302), above ground; flared skirts 40, 50 and 60.
+- Near palette embedded, far (blue-grey) palette with the same layout as a texture swap. No fog baked.
+- Integration notes:
+  - background scenery only, never reachable; no collision, no shadows
+  - treat as a backdrop that follows the player: on a 10 degree hill the ground drops about 176 studs per 1,000, so a mountain fixed in the world sinks or rises in view
+  - move with origin rebasing; keep out of chunk cleanup
+  - check StreamingEnabled and render distance so they are not culled
+  - swap to the far palette for distant layers; haze comes from Roblox atmosphere, none is baked
+  - bases need a horizon or floor: there is no terrain past the ground edge
+
+### Ground Detail Collection V001, TR-GND-001 (2026-12-18, awaiting visual approval)
+- Dirt 8 x 0.05 x 6 (19 triangles), stone 6 x 0.2 x 5 (18), gravel 5 x 0.3 x 4 (56). No face coplanar with the ground.
+- Integration notes:
+  - non-interactive decoration: does not change surfaces, wear, traction, speed, score or collision
+  - centre pivot at ground level; rotate to the ground's local slope; keep on smooth stretches, away from changes of slope
+  - CanCollide, CanQuery, CanTouch and CastShadow off; not on asphalt
+  - test shimmer in Studio at 100 to 300 studs; if it flickers, lift by 0.03
+  - open decision: a dirt or gravel patch looks like the Dirt or Gravel surface, which wear the tire 1.5x, but has no effect
+- Mesh overlay against texture approaches (from general Roblox knowledge, none tested in Studio):
+  - Mesh overlay (recommended): matches the flat-shaded style, no transparency; needs slope alignment and a shimmer test.
+  - Decal on a thin transparent part (sample image exported for the dirt patch): soft shapes, but transparency sorting and mobile overdraw, and it needs the same lift.
+  - Texture or MaterialVariant on ground parts: covers whole faces of long ground tiles, so unsuited to patches.
+- Slope findings (preview): a level patch on a 16 degree hill is half buried; across a change of slope part of it is clipped.
+- Verifier for both: Tools/verify-mountains-ground.mjs (42 of 42). 10 QA images per collection.
+
+### Forest biome composition study (2026-12-18, preliminary)
+- Open valley, mountainside road and dense descent, each as an overview and a chase view, using all 58 environment models plus the tire and obstacles. Previews/Awaiting-Approval/Mockups/Forest-Biome/.
+- A study, not spawn rules. The floor past the ground edge and the level valley far ahead are preview-only.
+- ID conflict to resolve: TR-TER-001 to 004 are both landscape collections here and terrain behaviours in the Content catalog.
+
 - **Proposed vegetation art direction:** "Chunky, angular foliage with moderate color contrast, irregular natural silhouettes and lightweight geometry."
 
 ## Iterative creative workflow (decided 2026-12-17)
