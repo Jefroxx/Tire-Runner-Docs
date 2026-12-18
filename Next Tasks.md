@@ -18,7 +18,8 @@ verified: false
 - [ ] Decide whether curves should force steering (see Roadmap)
 
 ## Asset workstream (separate from gameplay, batch production)
-- [ ] Owner visual review of TR-ENV-002 pine trees V002 (Environment Starter Pack); V001 reviewed, refinements done
+- [x] TR-ENV-002 pine trees V002 visually approved 2026-12-18 (integration and testing pending)
+- [ ] Owner visual review of TR-ENV-003 broadleaf trees V001
 - Roblox integration temporarily postponed (owner, 2026-12-18)
 - [x] Starter tire V002 visually approved 2026-12-17
 - [x] Wooden crate V002 and debris V002 visually approved 2026-12-17 (integration and testing pending the batch phase)

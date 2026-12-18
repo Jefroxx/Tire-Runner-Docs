@@ -36,6 +36,16 @@ Owner review of V001: silhouettes, colours, trunks, proportions and scale accept
 - Unchanged: heights, trunks, stubs, pivots, one mesh per tree.
 - Sizes (x by y by z) and triangles: A 7.7 x 14 x 7.9, 282; B 5.5 x 18 x 5.5, 308; C 9.7 x 11 x 9.5, 344. Spread is up to 8% narrower on A and B and up to 14% on C (depth).
 - Files: tree_pine_*_v002 in Environment, Exports/Environment and Previews; V001-vs-V002 sheet tree_pine_v001_vs_v002.png. Generator Tools/build-tree-pine-v002.mjs, verifier Tools/verify-tree-pine.mjs v002 (49 of 49). V001 unchanged.
+- **V002 visually approved by the owner 2026-12-18** (all three variants). Pine V002 is the vegetation style benchmark. Integration and testing pending.
+
+### Broadleaf trees V001, TR-ENV-003 (2026-12-18, awaiting visual approval)
+Decorative only. Standard oak 11.6 x 14 x 9.1 (406 triangles), tall birch 7.3 x 17 x 5.5 (478), wide oak 15.6 x 12 x 9.7 (432).
+- One mesh per tree: tapered trunk and branches plus six lumpy foliage clusters each; every cluster has wood reaching into it (checked). Pivot at the ground centre.
+- Palette Textures/vegetation_palette_v001.png: bark and olive swatches identical to the pine palette; warmer medium green for the oak, light green and off-white bark for the birch.
+- Generator Tools/build-tree-broadleaf-v001.mjs, verifier Tools/verify-tree-broadleaf.mjs (49 of 49). Previews tree_broadleaf_v001_*, tree_*_v001_* and vegetation_mixed_forest_v001.png.
+- **Blockbench limitation:** faces with more than 4 corners are drawn wrongly in its viewport. New models use triangles and quads. Older approved models keep such faces; their FBX exports were checked polygon by polygon and are correct.
+- No GitHub issue exists for the Environment Starter Pack.
+
 - **Proposed vegetation art direction:** "Chunky, angular foliage with moderate color contrast, irregular natural silhouettes and lightweight geometry."
 
 ## Iterative creative workflow (decided 2026-12-17)

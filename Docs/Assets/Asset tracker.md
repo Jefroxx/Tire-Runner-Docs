@@ -28,7 +28,8 @@ Not part of the MVP set: TR-ENV-001 Small rocks (2 pieces preserved from Boulder
 
 | Asset | Status | Notes |
 | --- | --- | --- |
-| TR-ENV-002 Stylized pine trees V002 | Awaiting visual approval | Standard (14 studs, 282 triangles), tall (18, 308), wide (11, 344). Softer refinement of V001 (kept). Scenery only: no damage, score, collision or spawn rules. Not integrated |
+| TR-ENV-002 Stylized pine trees V002 | Visually approved | Standard (14 studs, 282 triangles), tall (18, 308), wide (11, 344). Approved 2026-12-18; vegetation style benchmark. V001 kept. Scenery only: no damage, score, collision or spawn rules. Not integrated |
+| TR-ENV-003 Broadleaf trees V001 | Awaiting visual approval | Standard oak (14 studs, 406 triangles), tall birch (17, 478), wide oak (12, 432). Scenery only: no damage, score, collision or spawn rules. Not integrated |
 
 Proposed vegetation art direction: "Chunky, angular foliage with moderate color contrast, irregular natural silhouettes and lightweight geometry."
 
