@@ -90,11 +90,12 @@ Decorative only. Short 1.2 x 0.6 x 1.2 (15 triangles), standard 1.8 x 1.2 x 1.8 
 - Grounding: bases are at y = 0; the comparison and scale images now use a ground slab with the camera facing the row.
 - verify-grass.mjs v002 (43 of 43). Images in Previews/Final/Environment/Grass/ (8). V001 unchanged. Nothing tested in Studio.
 
-### Medium rocks V001, TR-ENV-006 (2026-12-18, awaiting visual approval)
+### Medium rocks V001, TR-ENV-006 (2026-12-18, visually approved)
+- **Finalized by the owner 2026-12-18.** Gemini 8.6/10 APPROVE with no required revisions; ChatGPT agrees. No V002.
 Decorative only. Rounded 3 x 1.8 x 2.5 (36 triangles), angular 3.5 x 2.5 x 3 (40), cluster 5 x 1.8 x 3.5 (80, three stones).
 - Convex stones cut by seeded planes (the boulder method), with cuts under the sides so they do not read as blocks. Light tones of stone_palette_v002.png only, and low profiles, to stay distinct from the hazard boulders. No moss.
-- Generator Tools/build-rock-medium-v001.mjs, verifier Tools/verify-rock-medium.mjs (45 of 45). Images in Previews/Awaiting-Approval/Environment/Medium-Rocks/ (10, extras in Additional/).
-- Not tested in Studio. Wildflowers not started: waiting for QA review.
+- Generator Tools/build-rock-medium-v001.mjs, verifier Tools/verify-rock-medium.mjs (45 of 45). Images in Previews/Final/Environment/Medium-Rocks/ (10, extras in Additional/).
+- Not tested in Studio.
 
 - **Proposed vegetation art direction:** "Chunky, angular foliage with moderate color contrast, irregular natural silhouettes and lightweight geometry."
 
