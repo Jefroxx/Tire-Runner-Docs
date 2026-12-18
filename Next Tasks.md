@@ -10,6 +10,7 @@ verified: false
 # Next Tasks
 
 ## Now
+- [ ] Asset integration: owner opens the Tire Runner place, enables Studio as MCP server, decides who owns uploads (D-002 says the lead's group); then pilot import with tools/studio/TidyImport.luau and Tire Runner Assets/StudioImport
 - [ ] Test Phase 4.5.6 alternative routes — done when: user accepts it
 - [x] Test Phase 4.5.5A curved landscape — accepted 2026-12-17
 - [x] Test Phase 4.5.5B variable widths — accepted 2026-12-17
@@ -25,7 +26,7 @@ verified: false
 - [x] TR-ENV-006 medium rocks V001 visually approved 2026-12-18 (integration and testing pending)
 - [x] TR-ENV-007 wildflowers V001 visually approved 2026-12-18; Environment Starter Pack visually complete
 - [ ] ChatGPT and Gemini review of Downhill Forest mockup V001 (Roadside Prop Collection waits for this)
-- Roblox integration temporarily postponed (owner, 2026-12-18)
+- Roblox integration authorized again 2026-12-18 (was postponed earlier that day)
 - [x] Starter tire V002 visually approved 2026-12-17
 - [x] Wooden crate V002 and debris V002 visually approved 2026-12-17 (integration and testing pending the batch phase)
 - [x] Traffic cone V001 and bent variant visually approved 2026-12-17 (integration and testing pending the batch phase)

@@ -94,6 +94,16 @@ Approved 2026-12-10. One milestone at a time, each tested in Studio.
 - [x] No hazards just past crests; steering, jumping, bouncing and camera unchanged
 - [x] Recycling, rebasing and restart still work
 
+## Asset integration (authorized 2026-12-18)
+
+- [ ] Pilot import: starter tire, crate and debris, standard pine, standard bush, standard grass
+- [ ] Imported models replace the obstacle and tire placeholders (code written, switch off)
+- [ ] Breakable debris from imported pieces (code written, untested)
+- [ ] Remaining approved assets imported
+- [ ] Roadside forest with the Environment Starter Pack (code written, switch off)
+- [ ] Performance and gameplay validation, including a mobile device
+- [ ] Review screenshots and footage
+
 ## Phase 5: Progression
 
 - [ ] Cash payout, coins, DataStore profile with retries

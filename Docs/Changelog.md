@@ -13,6 +13,7 @@ Newest first. Say whether each change was tested.
 
 | Date | Area | Change | Tested |
 | --- | --- | --- | --- |
+| 2026-12-18 | Assets | Integration authorized by the owner; code support written on branch asset-integration (not committed), both switches off by default: imported-model swap for tire and obstacles with placeholder fallback, pooled crate, fence and cone debris, roadside forest on the existing chunks (own random stream, so road and obstacle layouts are unchanged), asset manifest measured from the exports, Studio filing script, staging folder of 55 files. Boulder shape variants, dust and repair kit effects not built. No asset imported or uploaded | stylua, selene, luau-lsp, rojo build and all 8 specs pass. Not run in Studio |
 | 2026-12-18 | Assets | Bush V002 visually approved (all three). Grass Collection V001 made: short (1.2x0.6x1.2, 15 triangles), standard (1.8x1.2x1.8, 24), tall (2x2x1.8, 30), decorative only, with a dark-base to light-tip colour ramp. Awaiting visual approval | Checked by script (40 checks) and exported in Blockbench; Studio import not tested |
 
 | 2026-12-18 | Assets | Bush V001 reviewed: too angular (read as rocks or crystals). V002 made: overlapping rounded foliage masses, no needle-like points, tall bush restructured with shorter hidden stems; same sizes, 180 triangles each. V001 kept. Awaiting visual approval | Checked by script (52 checks) and exported in Blockbench; Studio import not tested |

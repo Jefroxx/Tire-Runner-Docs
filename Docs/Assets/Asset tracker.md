@@ -41,6 +41,8 @@ Roblox integration is **temporarily postponed** (owner, 2026-12-18); the approve
 
 Status: Not started, In production, Awaiting visual approval, Revision required, Visually approved, Integrated, Tested or Completed. Completed means integrated in Roblox and tested; visual approval alone is not completion.
 
+**2026-12-18:** integration is authorized again. Game code for the model swap, debris and roadside forest is written and untested in Studio. No asset is imported, uploaded, integrated or validated yet.
+
 ## Roblox integration tracker (actual progress, updated 2026-12-17)
 
 Phase I1 is the pilot import of the Starter Tire V002 (see Systems/Pilot Import I1 - Starter Tire). **Prepared, not performed**: no asset has been imported or published. The other assets are in Phase I2, which starts only after the owner confirms the pilot.
