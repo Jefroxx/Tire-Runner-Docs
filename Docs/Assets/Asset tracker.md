@@ -33,6 +33,7 @@ Not part of the MVP set: TR-ENV-001 Small rocks (2 pieces preserved from Boulder
 | TR-ENV-004 Bushes V002 | Visually approved | Standard (3x2x3), wide (5x1.5x3), tall (2.5x3.5x2.5), 180 triangles each. Approved 2026-12-18. V001 kept. Scenery only: no damage, score, collision or spawn rules. Not integrated |
 | TR-ENV-005 Grass V002 | Visually approved | Short (1.2x0.6x1.2, 15 triangles), standard (1.8x1.2x1.8, 24), tall (2x2x1.8, 30). Scenery only: no collision, damage, score or movement effects. Not integrated |
 | TR-ENV-006 Medium rocks V001 | Visually approved | Rounded (3x1.8x2.5, 36 triangles), angular (3.5x2.5x3, 40), cluster (5x1.8x3.5, 80). Scenery only: no damage, score or collision. Not integrated |
+| TR-ENV-007 Wildflowers V001 | Awaiting visual approval | White (1.5x0.8x1.5, 48 triangles), purple (1.8x1.2x1.5, 64). Scenery only: no collision, score or collection. Not integrated |
 
 Proposed vegetation art direction: "Chunky, angular foliage with moderate color contrast, irregular natural silhouettes and lightweight geometry."
 
