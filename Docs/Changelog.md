@@ -13,6 +13,7 @@ Newest first. Say whether each change was tested.
 
 | Date | Area | Change | Tested |
 | --- | --- | --- | --- |
+| 2026-12-18 | Assets | Road signs V001 approved by the owner. Roadside distance marker V001 modelled, awaiting visual approval. No gameplay or integration code changed | File checks pass. Not imported or tested in Roblox |
 | 2026-12-18 | Assets | Utility pole V001 approved by the owner. Road signs V001 modelled, awaiting visual approval. No gameplay or integration code changed | File checks pass. Not imported or tested in Roblox |
 | 2026-12-18 | Assets | Delineators V001 approved by the owner. Wooden utility pole V001 modelled, awaiting visual approval. No gameplay or integration code changed | File checks pass. Not imported or tested in Roblox |
 | 2026-12-18 | Assets | Guardrail V001 approved by the owner. Roadside delineators V001 modelled (standard and reflective), awaiting visual approval. No gameplay or integration code changed | File checks pass. Not imported or tested in Roblox |

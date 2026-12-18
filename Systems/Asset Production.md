@@ -144,7 +144,9 @@ Decorative only; the last two assets of the Environment Starter Pack. White 1.5 
 - Palette Textures/utility_palette_v001.png. Generator Tools/build-utility-pole-v001.mjs, verifier Tools/verify-utility-pole.mjs (20 of 20).
 - Not imported into Roblox. Wait for QA before road signs.
 
-### Road Sign Collection V001, TR-INF-004 (2026-12-18, awaiting visual approval)
+### Road Sign Collection V001, TR-INF-004 (2026-12-18, visually approved)
+- **All five V001 variants approved by the owner 2026-12-18** (Gemini QA 8.8/10, no revisions; ChatGPT recommended approval). No V002.
+- **Future integration checks:** directional accuracy against the generated road; placement clearance from the road, routes and safe lane.
 - Five models, three designs: curve warning right and left, downhill warning, chevron right and left. 56 triangles, 4 meshes each.
 - Warning signs 2.4 wide, 5.5 above ground; chevrons 3.6 wide, 4.2 above ground; 0.5 of post buried.
 - One 512 x 512 atlas, Textures/sign_atlas_v001.png. Left variants mirror the UVs, not the mesh.
@@ -159,6 +161,14 @@ Decorative only; the last two assets of the Environment Starter Pack. White 1.5 
   - beyond the road edge, clear of routes and the drivable safe lane; no collision assigned
 - Generator Tools/build-road-signs-v001.mjs, verifier Tools/verify-road-signs.mjs (46 of 46, includes which way each arrow points). 10 QA images.
 - Not imported into Roblox. Wait for QA before kilometer markers.
+
+### Roadside Distance Marker V001, TR-INF-005 (2026-12-18, awaiting visual approval)
+- 1.2 wide, 2.5 above ground, 0.8 deep, 0.4 buried; 36 triangles in two meshes (Body, Display).
+- Display surface: 0.9 x 0.6, centre (0, 1.8, 0.4), faces +Z, UVs 0..1. Number textures are 192 x 128; up to 4 digits. Blank plus samples 1, 25, 140, 1000.
+- To change a number, swap the Display texture (or put a SurfaceGui on it). No number is modelled, and no numbering or distance tracking exists.
+- Digits are about 13/7/4/2 pixels tall at 15/30/60/120 studs on a 720p screen with the game camera: readable only close up.
+- Generator Tools/build-distance-marker-v001.mjs, verifier Tools/verify-distance-marker.mjs (11 of 11). 7 QA images.
+- Not imported into Roblox. Wait for QA.
 
 - **Proposed vegetation art direction:** "Chunky, angular foliage with moderate color contrast, irregular natural silhouettes and lightweight geometry."
 
