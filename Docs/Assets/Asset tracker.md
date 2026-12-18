@@ -55,6 +55,12 @@ Not part of the MVP set: TR-ENV-001 Small rocks (2 pieces preserved from Boulder
 
 Next phase after this review: terrain and mountain assets.
 
+## Terrain and mountains (background landscape)
+
+| Asset | Status | Notes |
+| --- | --- | --- |
+| TR-TER-001 Modular cliffs V001 | Awaiting visual approval | Standard, tall, sloped and left/right transition (84 to 172 triangles). Background only: no collision, hazard or generation rules; the game's terrain is unchanged. Not integrated |
+
 2026-12-18: the owner reports the initial playable asset integration milestone as tested; model production has resumed. Per-asset rows below are not updated from that report.
 
 Proposed vegetation art direction: "Chunky, angular foliage with moderate color contrast, irregular natural silhouettes and lightweight geometry."

@@ -181,6 +181,23 @@ Decorative only; the last two assets of the Environment Starter Pack. White 1.5 
 - Decorative only. Generator Tools/build-scenery-v001.mjs, verifier Tools/verify-scenery.mjs (57 of 57). 9 primary QA images plus 7 single heroes.
 - Not imported into Roblox. Stop for QA; next phase is terrain and mountains.
 
+### Modular Cliff Collection V001, TR-TER-001 (2026-12-18, awaiting visual approval)
+- Standard 24 x 18 x 12 (136 triangles), tall 24 x 32 x 16 (172), sloped 24 x 18 x 20 (126), transition right and left 12 x 18 x 12 (84). Depth is the rock behind the face line; an 8 stud skirt is buried.
+- Sized against the game: road 70 wide, ground 100 to 180, chunks 250, hill 8 to 16 degrees, camera 13 up and 28 behind.
+- Connection rules:
+  - pivot: ground level, middle of the width, on the face line (z 0); front +Z faces the road; run along X
+  - connectors (-width/2, 0, 0) and (+width/2, 0, 0); every joining end has one identical seam profile up to 18 studs, strata at 6 and 12
+  - straight runs: pitch = module width. bends: 1 stud overlap per joint
+  - transition_right ends a run towards local +X, transition_left towards -X
+- Placement constraints:
+  - face line at least 8 studs past the ground edge (groundHalf), following width changes and the landscape shift: the shoulders are drivable and no collision is assigned
+  - there is no ground past the edge in the game: a backdrop is needed under the cliffs, or their bases hang over the drop
+  - keep modules upright; pivot height = ground height at the module's middle. Neighbours step 4.2 studs on a 10 degree hill and 6.9 on 16; the 8 stud skirt covers it
+  - mix variants to hide repetition; the backs are plain and meant to be seen from the road side only
+- Visibility: the shoulder forest hides part of an 18 stud cliff. Uniform scale 1.5 reads more strongly (see preview 10); not decided.
+- Palette Textures/cliff_palette_v001.png (approved stone greys plus earth and moss tones). Generator Tools/build-cliffs-v001.mjs, verifier Tools/verify-cliffs.mjs (36 of 36). 10 QA images plus single heroes.
+- Not imported into Roblox. Stop for ChatGPT and Gemini QA.
+
 - **Proposed vegetation art direction:** "Chunky, angular foliage with moderate color contrast, irregular natural silhouettes and lightweight geometry."
 
 ## Iterative creative workflow (decided 2026-12-17)
