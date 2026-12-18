@@ -87,7 +87,7 @@ Decorative only. Short 1.2 x 0.6 x 1.2 (15 triangles), standard 1.8 x 1.2 x 1.8 
 - Sawtooth: caused by the V001 preview method, not the model or its UVs. The V002 previews cut faces along the texel borders.
 - Short: blade bases pulled towards the middle; coverage of the central area seen from above went from about 73% to 84%. Standard and Tall geometry unchanged; Tall's centre was inspected and left as is.
 - Grounding: bases are at y = 0; the comparison and scale images now use a ground slab with the camera facing the row.
-- verify-grass.mjs v002 (43 of 43). Images in Previews/grass_v002_qa/ (8). V001 unchanged. Nothing tested in Studio.
+- verify-grass.mjs v002 (43 of 43). Images in Previews/Awaiting-Approval/Environment/Grass/ (8). V001 unchanged. Nothing tested in Studio.
 
 - **Proposed vegetation art direction:** "Chunky, angular foliage with moderate color contrast, irregular natural silhouettes and lightweight geometry."
 
@@ -337,7 +337,7 @@ Initial model by Claude from the owner's brief, using the approved assets as ref
 - The glow and the glow-like indicator belong to the effect layer; the model itself has no glow, per the art direction.
 
 ### MVP collection lineup (generated 2026-12-17, for assessing overall consistency before batch integration)
-`Previews/mvp_collection_lineup_v001.png` shows all seven MVP categories at true relative scale (1 unit = 1 stud) with the approved variants: back row the wall (12 wide) and the starter tire; middle row the fence and the standard, jagged and rounded boulders; front row the traffic cone, the bent cone, the crate and the repair kit (at its hover height), plus a 10-stud ruler. Observations:
+`Previews/Earlier-Versions/Collections/mvp_collection_lineup_v001.png` shows all seven MVP categories at true relative scale (1 unit = 1 stud) with the approved variants: back row the wall (12 wide) and the starter tire; middle row the fence and the standard, jagged and rounded boulders; front row the traffic cone, the bent cone, the crate and the repair kit (at its hover height), plus a 10-stud ruler. Observations:
 - **One visual language:** flat shading, subtle bevels on manufactured edges, palette-based colour and no photographic texture carry across all seven.
 - **Colour roles:** warm wood and orange are the breakables, cool or neutral grey (the boulders, the concrete wall) are the hazards, the tire is dark with a yellow hub, and the emerald kit is the only green, so it pops as a pickup.
 - **Scale:** the kit and the cone are the smallest things on the road (3 and 2.4 studs wide) next to a 12-stud wall and 6-stud boulders, so colour has to carry their readability.
@@ -369,8 +369,8 @@ V001 passed its initial visual review with minor revisions. The toolbox design, 
 - **To check at integration:** the existing code hides a collected pickup instantly, so the flash and shrink would play on a clone of the visual; and a "restored HP" readout needs the health change to be reported to the client, which is new client work outside this asset task.
 
 ### MVP lineup V002 and debris overview (generated 2026-12-17)
-- `Previews/mvp_collection_lineup_v002.png`: the complete set at true relative scale (1 unit = 1 stud), one shared ground plane, one camera and one lighting: back row wall V001 and starter tire V002; middle row fence V001 and the three boulder V002 variants; front row cone V001, bent cone, crate V002 and repair kit V002 (hovering at its in-game height), with a 10-stud ruler. The V001 lineup is kept.
-- `Previews/mvp_debris_and_variants_v002.png`: crate debris V002 (18 pieces), fence debris V001 (its 10 new pieces; the other 7 are reused crate pieces), the three boulder variants, and the intact and bent cone.
+- `Previews/Earlier-Versions/Collections/mvp_collection_lineup_v002.png`: the complete set at true relative scale (1 unit = 1 stud), one shared ground plane, one camera and one lighting: back row wall V001 and starter tire V002; middle row fence V001 and the three boulder V002 variants; front row cone V001, bent cone, crate V002 and repair kit V002 (hovering at its in-game height), with a 10-stud ruler. The V001 lineup is kept.
+- `Previews/Earlier-Versions/Collections/mvp_debris_and_variants_v002.png`: crate debris V002 (18 pieces), fence debris V001 (its 10 new pieces; the other 7 are reused crate pieces), the three boulder variants, and the intact and bent cone.
 
 ### Final production report (2026-12-17)
 **Project status:** MVP model production **complete**. Visual approval **complete** (7 of 7 categories). Technical validation **complete: 0 issues, 2 notes**. Roblox integration **not started**. Gameplay validation **pending**.
