@@ -44,7 +44,7 @@ Decorative only. Standard oak 11.6 x 14 x 9.1 (406 triangles), tall birch 7.3 x 
 - Palette Textures/vegetation_palette_v001.png: bark and olive swatches identical to the pine palette; warmer medium green for the oak, light green and off-white bark for the birch.
 - Generator Tools/build-tree-broadleaf-v001.mjs, verifier Tools/verify-tree-broadleaf.mjs (49 of 49). Previews tree_broadleaf_v001_*, tree_*_v001_* and vegetation_mixed_forest_v001.png.
 - **Blockbench limitation:** faces with more than 4 corners are drawn wrongly in its viewport. New models use triangles and quads. Older approved models keep such faces; their FBX exports were checked polygon by polygon and are correct.
-- No GitHub issue or board item exists for the Environment Starter Pack.
+- GitHub task: TR-F-112, issue 126 in Tire-Runner-Game (created 2026-12-18).
 
 ### Broadleaf trees V002 (2026-12-18, awaiting visual approval)
 Owner review of V001: silhouettes, proportions, colours and branching accepted; minor refinements asked for.
@@ -53,6 +53,14 @@ Owner review of V001: silhouettes, proportions, colours and branching accepted; 
 - Branch bases buried in their parent and ends hidden in foliage or another limb (checked); the wide oak's exposed trunk stub is gone.
 - Sizes and triangles: standard 11.5 x 14 x 8.6, 442; birch 6.8 x 17 x 5.8, 490; wide 14.6 x 12 x 9.2, 468.
 - Palette Textures/vegetation_palette_v002.png. Generator Tools/build-tree-broadleaf-v002.mjs, verifier Tools/verify-tree-broadleaf.mjs v002 (62 of 62). V001 files unchanged.
+- **V002 visually approved by the owner 2026-12-18.** Pine V002 and Broadleaf V002 are the vegetation benchmarks.
+
+### Bushes V001, TR-ENV-004 (2026-12-18, awaiting visual approval)
+Decorative only. Standard 3 x 2 x 3 (168 triangles), wide 5 x 1.5 x 3 (156), tall 2.5 x 3.5 x 2.5 (162).
+- Leafy tufts built like the pine layers with the points turned up, leaning out from the centre; the tall one has three short stems. Plain lumpy clusters were tried first and dropped because they read as green boulders.
+- One mesh each, pivot at the ground centre. Palette: vegetation_palette_v002.png unchanged.
+- Generator Tools/build-bush-v001.mjs, verifier Tools/verify-bush.mjs (49 of 49). Previews bush_*_v001_*, bush_v001_* and vegetation_mixed_forest_v003.png.
+- Grass clusters are not started.
 
 - **Proposed vegetation art direction:** "Chunky, angular foliage with moderate color contrast, irregular natural silhouettes and lightweight geometry."
 
