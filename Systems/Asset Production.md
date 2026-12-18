@@ -181,7 +181,9 @@ Decorative only; the last two assets of the Environment Starter Pack. White 1.5 
 - Decorative only. Generator Tools/build-scenery-v001.mjs, verifier Tools/verify-scenery.mjs (57 of 57). 9 primary QA images plus 7 single heroes.
 - Not imported into Roblox. Stop for QA; next phase is terrain and mountains.
 
-### Modular Cliff Collection V001, TR-TER-001 (2026-12-18, awaiting visual approval)
+### Modular Cliff Collection V001, TR-TER-001 (2026-12-18, visually approved)
+- **All five modules approved by the owner 2026-12-18** (Gemini QA 8.5/10; ChatGPT recommended approval). No V002.
+- **Future integration checks:** underside concealment, slope grounding, seam tolerances.
 - Standard 24 x 18 x 12 (136 triangles), tall 24 x 32 x 16 (172), sloped 24 x 18 x 20 (126), transition right and left 12 x 18 x 12 (84). Depth is the rock behind the face line; an 8 stud skirt is buried.
 - Sized against the game: road 70 wide, ground 100 to 180, chunks 250, hill 8 to 16 degrees, camera 13 up and 28 behind.
 - Connection rules:
@@ -197,6 +199,17 @@ Decorative only; the last two assets of the Environment Starter Pack. White 1.5 
 - Visibility: the shoulder forest hides part of an 18 stud cliff. Uniform scale 1.5 reads more strongly (see preview 10); not decided.
 - Palette Textures/cliff_palette_v001.png (approved stone greys plus earth and moss tones). Generator Tools/build-cliffs-v001.mjs, verifier Tools/verify-cliffs.mjs (36 of 36). 10 QA images plus single heroes.
 - Not imported into Roblox. Stop for ChatGPT and Gemini QA.
+
+### Natural Rock Formation Collection V001, TR-TER-002 (2026-12-18, awaiting visual approval)
+- Outcrop 18 x 10 x 14 (144 triangles, 5 buried), bedrock 24 x 4 x 18 (120, 3 buried), ridge 28 x 12 x 14 (208, 5 buried). Sizes are above ground and as suggested.
+- Closed, watertight solids, one mesh each, using the approved cliff palette.
+- Placement:
+  - pivot = ground centre of the footprint; front +Z; long axis X
+  - tip the formation to the ground's slope: kept level on a 16 degree hill the uphill end is swallowed and the buried skirt shows downhill
+  - keep grey rock off the drivable shoulder or well away from boulder hazards: no collision is assigned and it can read as a hazard
+  - past the ground edge the game has no terrain, so a backdrop is needed under them
+- Generator Tools/build-rock-formations-v001.mjs, verifier Tools/verify-rock-formations.mjs (21 of 21). 8 QA images plus single heroes.
+- Not imported into Roblox. Stop for visual QA.
 
 - **Proposed vegetation art direction:** "Chunky, angular foliage with moderate color contrast, irregular natural silhouettes and lightweight geometry."
 

@@ -13,6 +13,7 @@ Newest first. Say whether each change was tested.
 
 | Date | Area | Change | Tested |
 | --- | --- | --- | --- |
+| 2026-12-18 | Assets | Modular cliffs V001 approved by the owner. Natural rock formations V001 modelled, awaiting visual approval. Game terrain, road and code unchanged | File checks pass. Not imported or tested in Roblox |
 | 2026-12-18 | Assets | Roadside scenery V001 approved by the owner. Modular cliffs V001 modelled, awaiting visual approval. Game terrain, road and code unchanged | File checks pass. Not imported or tested in Roblox |
 | 2026-12-18 | Assets | Distance marker V001 approved; roadside infrastructure visually complete. Roadside scenery V001 (7 models) modelled, awaiting visual approval. No gameplay or integration code changed | File checks pass. Not imported or tested in Roblox |
 | 2026-12-18 | Assets | Road signs V001 approved by the owner. Roadside distance marker V001 modelled, awaiting visual approval. No gameplay or integration code changed | File checks pass. Not imported or tested in Roblox |

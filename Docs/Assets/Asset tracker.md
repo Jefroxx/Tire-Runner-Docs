@@ -59,7 +59,8 @@ Next phase after this review: terrain and mountain assets.
 
 | Asset | Status | Notes |
 | --- | --- | --- |
-| TR-TER-001 Modular cliffs V001 | Awaiting visual approval | Standard, tall, sloped and left/right transition (84 to 172 triangles). Background only: no collision, hazard or generation rules; the game's terrain is unchanged. Not integrated |
+| TR-TER-001 Modular cliffs V001 | Visually approved | Standard, tall, sloped and left/right transition (84 to 172 triangles). Approved 2026-12-18. Background only. To check at integration: underside concealment, slope grounding, seam tolerances. Not integrated |
+| TR-TER-002 Natural rock formations V001 | Awaiting visual approval | Rocky outcrop, exposed bedrock, layered ridge (120 to 208 triangles). Decoration only: no collision, surfaces or obstacle behaviour. Not integrated |
 
 2026-12-18: the owner reports the initial playable asset integration milestone as tested; model production has resumed. Per-asset rows below are not updated from that report.
 
