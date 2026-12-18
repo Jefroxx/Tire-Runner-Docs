@@ -113,6 +113,15 @@ Decorative only; the last two assets of the Environment Starter Pack. White 1.5 
 - Proposals: scenery ground past the track edge; rules for where tall decoration may go on the drivable shoulder; keep grey rocks away from boulders; performance test.
 - Roadside Prop Collection waits for this review.
 
+### Metal Guardrail Collection V001, TR-INF-001 (2026-12-18, awaiting visual approval)
+- Owner asked for roadside infrastructure, starting with the guardrail only. Wait for visual QA before any more.
+- Modules: straight (12 studs), end right and end left (4 studs, turned down to the ground), support post. 52 / 136 / 136 / 80 triangles.
+- Run along X, road side +Z, every pivot at ground level on a connector. All four connectors share one 14-point cross-section, at the middle of the beam depth.
+- Posts every 6 studs; bend up to about 7.5 degrees per joint using straight sections.
+- The end piece is a left/right pair because the corrugated beam has a front and a back.
+- New Textures/guardrail_palette_v001.png (cool greys). Generator Tools/build-guardrail-v001.mjs, verifier Tools/verify-guardrail.mjs (40 of 40). 10 QA images in Previews/Awaiting-Approval/Infrastructure/Guardrail/.
+- No collision or gameplay behaviour. Not imported into Roblox. Preview lighting is not Roblox lighting.
+
 - **Proposed vegetation art direction:** "Chunky, angular foliage with moderate color contrast, irregular natural silhouettes and lightweight geometry."
 
 ## Iterative creative workflow (decided 2026-12-17)

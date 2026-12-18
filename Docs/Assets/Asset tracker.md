@@ -35,6 +35,14 @@ Not part of the MVP set: TR-ENV-001 Small rocks (2 pieces preserved from Boulder
 | TR-ENV-006 Medium rocks V001 | Visually approved | Rounded (3x1.8x2.5, 36 triangles), angular (3.5x2.5x3, 40), cluster (5x1.8x3.5, 80). Scenery only: no damage, score or collision. Not integrated |
 | TR-ENV-007 Wildflowers V001 | Visually approved | White (1.5x0.8x1.5, 48 triangles), purple (1.8x1.2x1.5, 64). Scenery only: no collision, score or collection. Not integrated |
 
+## Roadside infrastructure (decorative, non-MVP)
+
+| Asset | Status | Notes |
+| --- | --- | --- |
+| TR-INF-001 Metal guardrail V001 | Awaiting visual approval | Straight section (12 studs, 52 triangles), left and right end pieces (4 studs, 136 each), support post (3.2 tall, 80). Visual only: no collision or gameplay behaviour. Not integrated |
+
+2026-12-18: the owner reports the initial playable asset integration milestone as tested; model production has resumed. Per-asset rows below are not updated from that report.
+
 Proposed vegetation art direction: "Chunky, angular foliage with moderate color contrast, irregular natural silhouettes and lightweight geometry."
 
 Roblox integration is **temporarily postponed** (owner, 2026-12-18); the approved models and import package are kept.
