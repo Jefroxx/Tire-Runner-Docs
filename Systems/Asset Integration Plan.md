@@ -181,3 +181,7 @@ Nothing here is assumed to work. In particular, Blockbench animation export and 
 | Models and exports for approved assets | **Implemented** (see [[Asset Production]]) |
 | `Tire Runner Assets/ImportPackage/` (142 files, approved versions only, shared textures stored once) and `audit/final-audit.md` | **Implemented** (2026-12-17; files outside the game repo; nothing imported) |
 | [[Roblox Batch Import Procedure]] | **Written, proposed**, nothing executed |
+
+## Temporary in-memory pipeline (2026-12-18)
+
+Development and testing only; D-002 unchanged, no production uploads. The server makes empty placeholders and each device builds the approved models in memory. Needs the experience setting Allow Mesh / Image APIs. How it works, fallbacks and regeneration: `tools/studio/README.md` in the game repo.
