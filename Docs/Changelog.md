@@ -4,7 +4,7 @@ type: changelog
 project: "Tire Runner"
 status: active
 tags: [tire-runner]
-last_updated: 2026-12-17
+last_updated: 2026-12-18
 verified: false
 source: "Claude Doc: Infinite Tire Runner Dev Tracker"
 ---
@@ -13,6 +13,7 @@ Newest first. Say whether each change was tested.
 
 | Date | Area | Change | Tested |
 | --- | --- | --- | --- |
+| 2026-12-18 | Assets | Roblox asset integration temporarily postponed by the owner; Blockbench production continues. Approved MVP models and the import package preserved; nothing imported or published. New collection Environment Starter Pack: TR-ENV-002 pine trees V001 (standard 14, tall 18, wide 11 studs; 254, 284 and 296 triangles), decorative only, no gameplay rules. Awaiting visual approval | Checked by script (43 checks) and exported in Blockbench; Studio import not tested |
 | 2026-12-17 | Project | Development rules merged to main of Tire-Runner-Game (PR #96, one-time lead exception): CONTRIBUTING.md with rules, claiming, branch naming, review workflow, Definition of Done, approval matrix and role-based designated reviewers (usernames pending), PR compliance checklist, issue templates. Onboarding page added to the docs. TR-DEC-22 closed; onboarding task TR-D-011 created. No gameplay source changed | Documentation only; no Studio test |
 | 2026-12-17 | Project | Team workspace created: private repos Tire-Runner-Game (full history, master pushed as main, plus asset-integration) and Tire-Runner-Assets, private Project "Tire Runner — Development HQ" with fields, 10 views and 120 issues from the audited backlog (27 closed as completed on verified evidence). D-002 accepted, D-003 to D-006 recorded. Branch protection refused by GitHub on this plan. No game source change; templates and CONTRIBUTING proposed in a pull request | Checked in GitHub; no Studio test |
 | 2026-12-17 | Assets | Phase I1 (pilot import, Starter Tire V002) prepared, not performed: pre-integration checks passed (audit re-run 0 issues), repo architecture inspected read-only (TireFactory, TireVisualController, ObstacleSpawner, Rojo), rojo build OK, pilot note and Studio helper scripts written, Merge Meshes guidance corrected (FBX has 5 geometries; use Merge Meshes ON for the tire). No Studio step done, nothing imported or published, no game repo change | Export checks by script; Studio steps pending (the Studio tools are not connected) |

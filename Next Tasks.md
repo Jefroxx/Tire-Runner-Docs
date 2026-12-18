@@ -4,7 +4,7 @@ type: tasks
 project: "Tire Runner"
 status: active
 tags: [project, tasks]
-last_updated: "2026-12-10"
+last_updated: "2026-12-18"
 verified: false
 ---
 # Next Tasks
@@ -18,6 +18,8 @@ verified: false
 - [ ] Decide whether curves should force steering (see Roadmap)
 
 ## Asset workstream (separate from gameplay, batch production)
+- [ ] Owner visual review of TR-ENV-002 pine trees V001 (Environment Starter Pack)
+- Roblox integration temporarily postponed (owner, 2026-12-18)
 - [x] Starter tire V002 visually approved 2026-12-17
 - [x] Wooden crate V002 and debris V002 visually approved 2026-12-17 (integration and testing pending the batch phase)
 - [x] Traffic cone V001 and bent variant visually approved 2026-12-17 (integration and testing pending the batch phase)

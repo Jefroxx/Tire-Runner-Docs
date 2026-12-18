@@ -4,7 +4,7 @@ type: assets
 project: "Tire Runner"
 status: draft
 tags: [project]
-last_updated: 2026-12-17
+last_updated: 2026-12-18
 verified: false
 ---
 
@@ -23,6 +23,14 @@ Assets follow an iterative loop (initial model, visual critique, revision, appro
 Art rule for constructed assets: bevel exposed edges, but keep structural joints flush and visually connected.
 
 Not part of the MVP set: TR-ENV-001 Small rocks (2 pieces preserved from Boulder V001), Environment, **Visually approved** 2026-12-17 as reusable environmental assets. Not integrated.
+
+## Environment Starter Pack (decorative, non-MVP)
+
+| Asset | Status | Notes |
+| --- | --- | --- |
+| TR-ENV-002 Stylized pine trees V001 | Awaiting visual approval | Standard (14 studs, 254 triangles), tall (18, 284), wide (11, 296). Scenery only: no damage, score, collision or spawn rules. Not integrated |
+
+Roblox integration is **temporarily postponed** (owner, 2026-12-18); the approved models and import package are kept.
 
 Status: Not started, In production, Awaiting visual approval, Revision required, Visually approved, Integrated, Tested or Completed. Completed means integrated in Roblox and tested; visual approval alone is not completion.
 

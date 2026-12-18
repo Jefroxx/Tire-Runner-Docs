@@ -4,7 +4,7 @@ type: system
 project: "Tire Runner"
 status: active
 tags: [project, assets, blockbench]
-last_updated: "2026-12-17"
+last_updated: "2026-12-18"
 verified: false
 ---
 # Asset production (Blockbench to Roblox)
@@ -12,6 +12,22 @@ verified: false
 A separate workstream from gameplay. It does not edit the game repo until the batch integration phase below, which needs the owner's explicit go-ahead. Roles unchanged: ChatGPT designs, Claude develops.
 
 **Asset folder (binaries live here, not in this vault):** `C:\Users\matto\Documents\Tire Runner Assets` (README.md, registry.json inside).
+
+## Integration postponed; Environment Starter Pack (2026-12-18)
+Owner decision: Roblox asset integration is **temporarily postponed**, including the prepared pilot (Phase I1). Blockbench production continues. All approved MVP models, ImportPackage/ and PilotKit/ are preserved (file hashes checked unchanged). No imports or publishing.
+
+**TR-ENV-002 Stylized Pine Tree Collection V001** (awaiting visual approval). Decorative only: no gameplay damage, scoring, collision or spawning rules.
+| Variant | Height | Footprint (x by z) | Triangles |
+|---|---|---|---|
+| A standard | 14 | 8.4 x 8.0 | 254 |
+| B tall | 18 | 6.0 x 6.0 | 284 |
+| C wide | 11 | 9.8 x 11.0 | 296 |
+- One mesh per tree: a 6-sided tapered trunk and jagged foliage skirts, each overlapping the trunk. Pivot at the centre of the trunk base, Y up, 1 unit = 1 stud.
+- Palette Textures/tree_palette_v001.png (shared): bark, a dark underside, and a different green for each variant.
+- Files: Environment/tree_pine_*_v001.bbmodel, Exports/Environment (FBX from Blockbench at scale 100, GLB, OBJ), Previews/tree_pine_*.
+- Generator Tools/build-tree-pine-v001.mjs, verifier Tools/verify-tree-pine.mjs (43 of 43).
+- Limitations: previews use the script renderer, not Roblox lighting; skirt tips are thin and may shimmer far away; the wide pine's footprint is nearly as broad as it is tall; not imported or tested in Studio.
+- Broadleaf trees are not started.
 
 ## Iterative creative workflow (decided 2026-12-17)
 Assets are not held back for detailed specifications. Claude makes an **initial model** from the established art direction (benchmark: Starter Tire V002), the asset's gameplay purpose and the technical constraints. The owner and ChatGPT then give **visual critique** on the previews, Claude produces a **revision** as a new versioned file, and the owner gives **approval**. Repeat critique and revision as needed. An asset is only started when the owner asks for it; never start the next one on my own.
