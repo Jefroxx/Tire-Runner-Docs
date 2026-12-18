@@ -81,6 +81,14 @@ Decorative only. Short 1.2 x 0.6 x 1.2 (15 triangles), standard 1.8 x 1.2 x 1.8 
 - Not tested in Studio: the ramp relies on UVs within one mesh, and repeated placement performance is unmeasured.
 - Medium rocks are not started.
 
+### Grass V002 (2026-12-18, awaiting visual approval)
+- Gemini reviewed V001: 7.3/10, MINOR REVISION.
+- Banding: the four colour blocks became a 32-step ramp in the same 32x32 size (grass_palette_v002.png). Root colour lightened from #457d2c to #528c34.
+- Sawtooth: caused by the V001 preview method, not the model or its UVs. The V002 previews cut faces along the texel borders.
+- Short: blade bases pulled towards the middle; coverage of the central area seen from above went from about 73% to 84%. Standard and Tall geometry unchanged; Tall's centre was inspected and left as is.
+- Grounding: bases are at y = 0; the comparison and scale images now use a ground slab with the camera facing the row.
+- verify-grass.mjs v002 (43 of 43). Images in Previews/grass_v002_qa/ (8). V001 unchanged. Nothing tested in Studio.
+
 - **Proposed vegetation art direction:** "Chunky, angular foliage with moderate color contrast, irregular natural silhouettes and lightweight geometry."
 
 ## Iterative creative workflow (decided 2026-12-17)

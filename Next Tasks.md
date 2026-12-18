@@ -21,7 +21,7 @@ verified: false
 - [x] TR-ENV-002 pine trees V002 visually approved 2026-12-18 (integration and testing pending)
 - [x] TR-ENV-003 broadleaf trees V002 visually approved 2026-12-18 (integration and testing pending)
 - [x] TR-ENV-004 bushes V002 visually approved 2026-12-18 (integration and testing pending)
-- [ ] Owner visual review of TR-ENV-005 grass V001
+- [ ] Owner visual review of TR-ENV-005 grass V002
 - Roblox integration temporarily postponed (owner, 2026-12-18)
 - [x] Starter tire V002 visually approved 2026-12-17
 - [x] Wooden crate V002 and debris V002 visually approved 2026-12-17 (integration and testing pending the batch phase)
