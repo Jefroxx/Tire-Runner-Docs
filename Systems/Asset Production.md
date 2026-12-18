@@ -68,6 +68,10 @@ Decorative only. Standard 3 x 2 x 3 (168 triangles), wide 5 x 1.5 x 3 (156), tal
 - Sizes, pivots and palette unchanged; 180 triangles each, the top of the budget.
 - Generator Tools/build-bush-v002.mjs, verifier Tools/verify-bush.mjs v002 (52 of 52). Previews bush_*_v002_*, bush_v001_vs_v002.png and vegetation_mixed_forest_v004.png. V001 unchanged.
 - **V002 visually approved by the owner 2026-12-18.** No V003.
+- Independent QA (2026-12-18): ChatGPT and Gemini agree standard and wide are ready. Gemini gave 8/10, MINOR REVISION: check or trim the tall bush, and fix grounding in the comparison sheets.
+- Follow-up inspection: the tall bush has a shelf under its top mass (about 0.44 studs; standard and wide 0.00 to 0.06). Small moves only reduce it to about 0.23, so V002 stays and there is no V003. Recommendation: finalize V002.
+- Grounding: all three have their lowest point and pivot at y = 0. The uneven sheet was the preview (camera turned around the row, no ground). Corrected sheets: bush_v002_comparison_grounded.png and bush_v002_scale_with_tire_grounded.png (Tools/build-bush-grounded-previews.mjs). Undersides are pointed, so only a few tips touch: at placement, standard can be sunk about 0.2 studs and wide about 0.1.
+- Visual approval is not technical validation: verify-bush.mjs checks the files only (52 of 52); nothing is tested in Studio.
 
 ### Grass V001, TR-ENV-005 (2026-12-18, awaiting visual approval)
 Decorative only. Short 1.2 x 0.6 x 1.2 (15 triangles), standard 1.8 x 1.2 x 1.8 (24), tall 2 x 2 x 1.8 (30).
