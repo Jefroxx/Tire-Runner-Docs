@@ -40,7 +40,8 @@ Not part of the MVP set: TR-ENV-001 Small rocks (2 pieces preserved from Boulder
 | Asset | Status | Notes |
 | --- | --- | --- |
 | TR-INF-001 Metal guardrail V001 | Visually approved | Straight section (12 studs, 52 triangles), left and right end pieces (4 studs, 136 each), support post (3.2 tall, 80). Approved 2026-12-18. Visual only: no collision or gameplay behaviour. To check at integration: seam alignment, backface rendering, slope grounding. Not integrated |
-| TR-INF-002 Roadside delineators V001 | Awaiting visual approval | Standard (0.5x1.8x0.4, 22 triangles), reflective (0.6x2.2x0.45, 36 triangles). Visual only: no collision or gameplay behaviour. Utility poles wait for this review. Not integrated |
+| TR-INF-002 Roadside delineators V001 | Visually approved | Standard (0.5x1.8x0.4, 22 triangles), reflective (0.6x2.2x0.45, 36 triangles). Approved 2026-12-18. Visual only: no collision or gameplay behaviour. To check at placement: reflector orientation. Not integrated |
+| TR-INF-003 Wooden utility pole V001 | Awaiting visual approval | 19 studs above ground, 154 triangles, crossarm with 4 insulators (cable points). No cables, collision or gameplay behaviour. Road signs wait for this review. Not integrated |
 
 2026-12-18: the owner reports the initial playable asset integration milestone as tested; model production has resumed. Per-asset rows below are not updated from that report.
 

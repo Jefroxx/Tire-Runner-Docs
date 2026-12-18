@@ -124,12 +124,22 @@ Decorative only; the last two assets of the Environment Starter Pack. White 1.5 
 - New Textures/guardrail_palette_v001.png (cool greys). Generator Tools/build-guardrail-v001.mjs, verifier Tools/verify-guardrail.mjs (40 of 40). 10 QA images in Previews/Awaiting-Approval/Infrastructure/Guardrail/.
 - No collision or gameplay behaviour. Not imported into Roblox. Preview lighting is not Roblox lighting.
 
-### Roadside Delineator Collection V001, TR-INF-002 (2026-12-18, awaiting visual approval)
+### Roadside Delineator Collection V001, TR-INF-002 (2026-12-18, visually approved)
+- **Both V001 variants approved by the owner 2026-12-18** (Gemini QA 8.7/10, no revisions; ChatGPT recommended approval). No V002.
+- **Future placement check:** reflector orientation (front +Z faces approaching traffic).
 - Standard 0.5 x 1.8 x 0.4, 22 triangles: one angled cut on top (a second would break the 24-triangle budget). Reflective 0.6 x 2.2 x 0.45, 36 triangles: two chamfers and a raised amber block on the front only.
 - Front +Z faces approaching traffic; pivot at the ground centre; bottom open.
 - Readability at 720p with the game camera: about 28/34 pixels tall at 30 studs, 15/18 at 60, 8/9 at 120, 4/5 at 240 (standard/reflective). The amber is readable to about 60 studs.
 - Palette Textures/delineator_palette_v001.png. Generator Tools/build-delineator-v001.mjs, verifier Tools/verify-delineator.mjs (24 of 24). 10 QA images.
 - No collision or gameplay behaviour. Not imported into Roblox. Wait for QA before utility poles.
+
+### Wooden Utility Pole V001, TR-INF-003 (2026-12-18, awaiting visual approval)
+- 19 studs above the pivot, 0.6 buried for slopes; shaft 1.2 to 0.8 diameter, 8 sides; crossarm 5 wide; 154 triangles in 9 meshes.
+- Front +Z, crossarm along X, cables run along Z. Keep the pole vertical on slopes.
+- Cable points (studs from the pivot): x -2.2, -1.25, 1.25, 2.2; y 18.4; z 0.5. Also in Exports/Infrastructure/utility_pole_wooden_v001.attachments.json.
+- No cables in the asset. The sagging cables in the arrangement preview are preview-only.
+- Palette Textures/utility_palette_v001.png. Generator Tools/build-utility-pole-v001.mjs, verifier Tools/verify-utility-pole.mjs (20 of 20).
+- Not imported into Roblox. Wait for QA before road signs.
 
 - **Proposed vegetation art direction:** "Chunky, angular foliage with moderate color contrast, irregular natural silhouettes and lightweight geometry."
 
