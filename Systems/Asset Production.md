@@ -230,7 +230,9 @@ Decorative only; the last two assets of the Environment Starter Pack. White 1.5 
 - Palette Textures/embankment_palette_v001.png (the game's grass greens, cliff earth and stone). Generator Tools/build-embankments-v001.mjs, verifier Tools/verify-embankments.mjs (25 of 25). 8 QA images plus single heroes.
 - Gameplay terrain, collision, wear and placement systems unchanged. Not imported into Roblox. Stop for visual QA.
 
-### Rolling Hills Collection V001, TR-TER-004 (2026-12-18, awaiting visual approval)
+### Rolling Hills Collection V001, TR-TER-004 (2026-12-18, visually approved)
+- **All three approved by the owner 2026-12-18** (Gemini 8.6/10; ChatGPT recommended approval). No V002. Names checked against the registry.
+- **Future integration requirements:** slope grounding, underside concealment.
 - Gentle 80 x 18 x 65 (126 triangles), steep 100 x 45 x 80 (180), ridge 160 x 35 x 90 (252). Sizes are above ground, as suggested; skirts 14, 16 and 24 flare outward, so the full footprint is larger.
 - Approved embankment palette; exposed earth on the steep hill and ridge only.
 - Placement:
