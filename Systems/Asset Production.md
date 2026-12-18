@@ -133,13 +133,32 @@ Decorative only; the last two assets of the Environment Starter Pack. White 1.5 
 - Palette Textures/delineator_palette_v001.png. Generator Tools/build-delineator-v001.mjs, verifier Tools/verify-delineator.mjs (24 of 24). 10 QA images.
 - No collision or gameplay behaviour. Not imported into Roblox. Wait for QA before utility poles.
 
-### Wooden Utility Pole V001, TR-INF-003 (2026-12-18, awaiting visual approval)
+### Wooden Utility Pole V001, TR-INF-003 (2026-12-18, visually approved)
+- **V001 approved by the owner 2026-12-18** (ChatGPT 9/10, no revisions). No V002.
+- Cable points re-verified against the bbmodel, OBJ and FBX.
+- **Future procedural cables:** 4 per span, joining same-numbered points; both poles face the same way; sag scales with span (preview 1.1 over 48 studs); poles stay vertical; no collision, touch or query; join across chunk boundaries and pool with the poles; never cross the road or a route at tire height.
 - 19 studs above the pivot, 0.6 buried for slopes; shaft 1.2 to 0.8 diameter, 8 sides; crossarm 5 wide; 154 triangles in 9 meshes.
 - Front +Z, crossarm along X, cables run along Z. Keep the pole vertical on slopes.
 - Cable points (studs from the pivot): x -2.2, -1.25, 1.25, 2.2; y 18.4; z 0.5. Also in Exports/Infrastructure/utility_pole_wooden_v001.attachments.json.
 - No cables in the asset. The sagging cables in the arrangement preview are preview-only.
 - Palette Textures/utility_palette_v001.png. Generator Tools/build-utility-pole-v001.mjs, verifier Tools/verify-utility-pole.mjs (20 of 20).
 - Not imported into Roblox. Wait for QA before road signs.
+
+### Road Sign Collection V001, TR-INF-004 (2026-12-18, awaiting visual approval)
+- Five models, three designs: curve warning right and left, downhill warning, chevron right and left. 56 triangles, 4 meshes each.
+- Warning signs 2.4 wide, 5.5 above ground; chevrons 3.6 wide, 4.2 above ground; 0.5 of post buried.
+- One 512 x 512 atlas, Textures/sign_atlas_v001.png. Left variants mirror the UVs, not the mesh.
+- At 720p with the game camera the diamond is about 39/20/10/6 pixels tall at 30/60/120/200 studs, the chevron panel 19/10/5/3. Symbols are readable to about 60 studs.
+- Placement rules:
+  - front (printed face) +Z towards approaching traffic; +X is the player's right
+  - derive curve direction from the same path the game builds (landscape shift plus road centre); if the direction is unclear or the bend is slight, place no curve or chevron sign
+  - curve warning: before the bend starts, arrow matching the coming turn
+  - chevrons: on the outside of the bend, pointing the way the road goes
+  - downhill: only where the road descends
+  - never mirror or negative-scale a model to flip its direction; use the left or right model
+  - beyond the road edge, clear of routes and the drivable safe lane; no collision assigned
+- Generator Tools/build-road-signs-v001.mjs, verifier Tools/verify-road-signs.mjs (46 of 46, includes which way each arrow points). 10 QA images.
+- Not imported into Roblox. Wait for QA before kilometer markers.
 
 - **Proposed vegetation art direction:** "Chunky, angular foliage with moderate color contrast, irregular natural silhouettes and lightweight geometry."
 
