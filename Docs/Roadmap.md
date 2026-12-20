@@ -256,3 +256,11 @@ Not ticked: waiting for a person to play it (TR-T-014).
 Recorded for integration: more readable forest shortcut entrances; advance junction warnings; natural terrain around retaining walls; vegetation clearance for utility cables; drainage and culverts only where they fit; infrastructure density and placement balance. Approved gameplay mechanics stay unchanged.
 
 Next: V005-B, Natural Environment Expansion (waiting for its brief).
+
+## V005-B: natural environment
+
+- [ ] Asset production reviewed and visually approved (produced 2026-12-21)
+- [ ] Procedural integration
+- [ ] Runtime validation
+
+Dependencies for integration: ground lowering for water and ravines, the route-footprint test from TR-B-007, LOD for large formations.

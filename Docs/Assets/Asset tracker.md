@@ -108,3 +108,9 @@ Phase I1 is the pilot import of the Starter Tire V002 (see Systems/Pilot Import 
 | TR-F-113 V005-A collection (100 models and revision round) | **Visually approved** 2026-12-21 (9.0/10) | Warning, chevron, junction and trail signs, markers, concrete and timber retaining walls, drainage and culverts, utility poles, fences. Shortcut marker option B preferred. Reuses the TR-INF downhill sign, triple chevrons, delineators, distance marker and crossarm pole |
 
 Asset production only: **not integrated, not uploaded, no runtime validation** (TR-F-406). Pull request: Tire-Runner-Assets 2.
+
+## V005-B natural environment (decorative, non-MVP)
+
+| Asset | Status | Notes |
+| --- | --- | --- |
+| TR-F-114 V005-B collection (108 models) | **Awaiting visual approval** | 12 cliffs (connect to TR-TER-001), 12 rock formations, 12 fallen trees, 9 roots, 23 ground cover, 10 dead trees, 21 water features, 9 surface tiles. Not integrated, not uploaded, not tested in Studio. No water or surface gameplay |
