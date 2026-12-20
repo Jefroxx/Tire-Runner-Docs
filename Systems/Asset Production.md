@@ -569,3 +569,6 @@ V001 passed its initial visual review with minor revisions. The toolbox design, 
 - **Final previews** (`Previews`): `mvp_collection_lineup_v002.png` (three-quarter, all seven), `final_lineup_front.png` (front view, shared ground line, real sizes), `final_collection_breakables.png`, `final_collection_hazards.png`, `final_collection_debris.png`, `final_collection_variants.png`, `final_collection_environment.png`. Nothing is rescaled to look alike.
 - **Not done, by instruction:** no import, upload, publishing, placeholder replacement, gameplay code, hitbox, effect or new asset (no additional tire skins or environmental assets).
 - **Next:** [[Roblox Batch Import Procedure]]; wait for the owner's explicit authorization.
+
+## V005-A Roadside Infrastructure (2026-12-20, awaiting visual approval)
+100 new models in `Tire Runner Assets`: `Infrastructure/V005-A/` (sources and README with specifications and placement rules), `Exports/Infrastructure/V005-A/`, previews in `Previews/Awaiting-Approval/Infrastructure/V005-A/` and `Previews/Awaiting-Approval/Mockups/V005-A/`. Reuses the approved downhill sign, triple chevrons, delineators, distance marker and crossarm pole. One shared 1024 atlas. Do not run organize-previews over these until approval. Not imported or tested in Studio.
