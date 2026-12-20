@@ -4,7 +4,7 @@ type: process
 project: "Tire Runner"
 status: active
 tags: [tire-runner, process, onboarding]
-last_updated: 2026-12-17
+last_updated: 2026-12-20
 verified: false
 ---
 
@@ -56,3 +56,12 @@ The phase gate (D-003) and the asset integration rules (D-002) are recorded in t
 ## Review and enforcement
 
 GitHub branch protection is not enabled: the team decided not to buy a paid plan for now (decision D-007). The rules are enforced by the team. This is deliberate, not an oversight.
+
+## Task board (from 2026-12-20)
+
+[Project board](https://github.com/users/Jefroxx/projects/2): [Ready Queue](https://github.com/users/Jefroxx/projects/2/views/6), [Blocked](https://github.com/users/Jefroxx/projects/2/views/7), [Pending Decisions](https://github.com/users/Jefroxx/projects/2/views/8).
+
+- Every open task has the same sections, from Objective to Definition of Done.
+- Take only tasks marked Ready for Development in your team's queue. Blocked ones name what they wait for.
+- Effort: XS under 2 hours, S 2 to 4, M about a day, L 2 to 3 days, XL must be split first.
+- Ready, In Progress, In Review, Done. One branch and pull request per task, reviewed by someone else; never merge your own.

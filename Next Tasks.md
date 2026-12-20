@@ -4,12 +4,15 @@ type: tasks
 project: "Tire Runner"
 status: active
 tags: [project, tasks]
-last_updated: "2026-12-18"
+last_updated: 2026-12-20
 verified: false
 ---
 # Next Tasks
 
 ## Now
+- [ ] Name the designated reviewers in CONTRIBUTING (TR-D-011): nobody can merge until then
+- [ ] Peer review the V004 pull request (TR-F-401)
+- [ ] Play the V004 preview (TR-T-014) and decide TR-DEC-25 to 28
 - [ ] Forest Environment V003: review the tree LOD sheets and 10 screenshots (Tire Runner Assets/Previews/Awaiting-Approval/Environment-V003-*), then Matt and Rogi playtest; decide on commit
 - [ ] Group creation deferred (2026-12-18, no Robux yet); D-002 unchanged. No production uploads until the owner approves. To play with pilot models without uploads, owner may enable Allow Mesh / Image APIs
 - [ ] Asset integration: owner opens the Tire Runner place, enables Studio as MCP server, decides who owns uploads (D-002 says the lead's group); then pilot import with tools/studio/TidyImport.luau and Tire Runner Assets/StudioImport

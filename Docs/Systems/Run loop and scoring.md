@@ -4,7 +4,7 @@ type: design
 project: "Tire Runner"
 status: active
 tags: [tire-runner]
-last_updated: 2026-12-10
+last_updated: 2026-12-20
 verified: false
 source: "Claude Doc: Infinite Tire Runner Dev Tracker"
 ---
@@ -61,3 +61,12 @@ Approved: traversing off-road terrain increases rolling wear relative to the nor
 Count each unique successfully destroyed object once, including multiple objects destroyed in a simultaneous impact. Duplicate contact callbacks do not count. At x1, two simultaneous crates award 50 destruction points and advance progress to 2/3; a later third crate awards 25 and unlocks x2 for the next impact. A batch of three crates at x1 awards 75 and unlocks x2. Apply all batch score awards at the pre-batch multiplier, then advance progression by the number of distinct destroyed objects; cap at x10. Refresh the four-second expiry after successful destruction; a reset clears the multiplier and partial progress, not previously earned score. Show multiplier and progress toward next multiplier, a visible expiry bar and floating destruction score feedback. More elaborate sound and effects are deferred to polish. Exact technical grouping of simultaneous impacts is for development to determine and test. Owner reported Phase 4 completed; actual implementation of these refinements is not verified.
 
 For initial surface testing, a zero-resistance starter loses 5, 6.25, 7.5, 7.5 and 10 HP per 100 studs on road, grass, dirt, gravel and rocky ground respectively. Surface changes should update the temporary HUD; no additional one-time HP charge simply for crossing a surface boundary. Preserve fractional HP internally. Test with the existing starter configuration before adding advanced grip physics.
+
+## Implementation status (V004, 2026-12-20)
+
+What the code does now, for the design owner to reconcile. It does not change the
+design above. Built on a branch, tested automatically, not yet played by a person.
+
+- Score rule unchanged. Distance is progress along the route driven, never decreases, and grows at most 1.6 studs per stud rolled, so reversing and circling earn nothing.
+- New run end: "Left the course".
+- With presets B and C, ground rolled off every route without gaining distance also wears the tire.

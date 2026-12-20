@@ -4,10 +4,15 @@ type: state
 project: "Tire Runner"
 status: active
 tags: [project, state]
-last_updated: "2026-12-20"
+last_updated: 2026-12-20
 verified: false
 ---
 # Current State
+
+## V004 endless road (2026-12-20), newest
+- Path-based generator integrated on `feature/v004-infinite-generator`, awaiting peer review and a person's playtest. Automated Studio tests only.
+- Playable file: `Documents\Tire Runner Backups\v004\Tire_Runner_V004_Production_Preview.rbxl` (owner's PC).
+- Where the older lines below describe the straight track, they describe the Legacy build.
 
 **Phase:** 4.5.6
 **Focus:** alternative routes (detour, destruction, repair), waiting for a Studio test

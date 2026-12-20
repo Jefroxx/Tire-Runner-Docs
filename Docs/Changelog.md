@@ -4,7 +4,7 @@ type: changelog
 project: "Tire Runner"
 status: active
 tags: [tire-runner]
-last_updated: 2026-12-18
+last_updated: 2026-12-20
 verified: false
 source: "Claude Doc: Infinite Tire Runner Dev Tracker"
 ---
@@ -13,6 +13,7 @@ Newest first. Say whether each change was tested.
 
 | Date | Area | Change | Tested |
 | --- | --- | --- | --- |
+| 2026-12-20 | V004 endless road | Production integration on branch `feature/v004-infinite-generator`: path-based infinite generator, branching routes, B.2.2 handling, migrated scoring, obstacles, camera and streaming; Legacy rollback kept | Automated Studio tests by Claude only (16/16 specs, 52,000 studs, branch, off-road, restart, rollback). Not played by a person. Touch, gamepad, phone and multiplayer not tested |
 | 2026-12-20 | Environment | Forest Environment V003: the background forest is now simplified versions of the six approved trees (three levels), generated meshes use the same palettes on matte material, cliffs and ground colours refined, and a bug that turned textures black after a restart is fixed. Visual only; gameplay unchanged; nothing uploaded | Yes, by Claude in Studio on desktop (automated tests, long run with a rebase, restarts, fallback). Not on a phone; not yet reviewed or approved by the owner |
 | 2026-12-20 | Environment | Forest Environment V002 on the integration branch, replacing V001's look: continuous mountain terrain on both sides that joins across track pieces, layered forest, wooded ridges and mountains on the horizon, rock faces set into the hillside, new daytime lighting. Visual only: road, collision, physics, wear and obstacles unchanged | Yes, by Claude in Studio on desktop (automated tests, long runs with rebasing, restart, fallback). Not on a phone; not yet reviewed or approved by the owner |
 | 2026-12-20 | Environment | Forest Environment V001 on the game's integration branch: three fading compositions, land past the edge, cliffs, hills, mountains, vegetation, guardrails, poles, signs, distance markers, landmarks, ground patches, daytime lighting and camera fading. All 58 environment models shown in-game by the temporary in-memory method; nothing uploaded, nothing collides, gameplay rules unchanged | Yes, by Claude in Studio on desktop (automated tests, long runs with rebasing, fallback). Not on a phone; not yet playtested or accepted by the owner |

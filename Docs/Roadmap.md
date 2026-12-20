@@ -4,7 +4,7 @@ type: roadmap
 project: "Tire Runner"
 status: active
 tags: [tire-runner]
-last_updated: 2026-12-10
+last_updated: 2026-12-20
 verified: false
 source: "Claude Doc: Infinite Tire Runner Dev Tracker"
 ---
@@ -236,3 +236,13 @@ Approved 2026-12-17: optional routes inside the connected landscape (no separate
 ## Art production status
 
 2026-12-18: the forest environment library is produced (58 models). 52 are visually approved; distant mountains and ground details await review. None of the landscape work is scheduled for integration here, and it changes no roadmap phase.
+
+## V004: endless road (implementation status)
+
+Not ticked: waiting for a person to play it (TR-T-014).
+
+- [ ] Path-based infinite generator with rebasing: implemented, automated tests only
+- [ ] Branching alternative routes: implemented, automated tests only
+- [ ] V004-B.2.2 handling in the production game: prototype approved by the owner; integration not yet played
+- [ ] Forest scenery, obstacles, repair, combo and scoring on the new road: implemented, automated tests only
+- [ ] Touch, gamepad, phone performance, multiplayer: not tested

@@ -4,7 +4,7 @@ type: design
 project: "Tire Runner"
 status: active
 tags: [tire-runner]
-last_updated: 2026-12-10
+last_updated: 2026-12-20
 verified: false
 source: "Claude Doc: Infinite Tire Runner Dev Tracker"
 ---
@@ -45,3 +45,12 @@ Handling and grip are separate stats: handling describes steering response, whil
 ## Manual road following — approved
 
 The tire follows its physical downhill momentum; the player actively steers to follow road curves. No automatic road following, lane snapping or forced steering back onto the road. Leaving the road onto traversable ground is allowed and increases rolling wear; returning restores normal surface wear. Falling off the actual playable landscape ends the run. Preserve the accepted heavy steering feel and validate road curvature against actual steering capability. Exact geometry and tuning remain open.
+
+## Implementation status (V004, 2026-12-20)
+
+What the code does now, for the design owner to reconcile. It does not change the
+design above. Built on a branch, tested automatically, not yet played by a person.
+
+- The tire has its own heading, turned by input, with momentum; steering weakens with speed and on loose ground (V004-B.2.2, preset B; A and C selectable in Studio).
+- Surface steering: road 100%, dirt 75%, gravel and rocky 60%, grass 35%.
+- The tire rides the ground by ray; obstacle hits still use the hit box.

@@ -4,7 +4,7 @@ type: design
 project: "Tire Runner"
 status: active
 tags: [tire-runner]
-last_updated: 2026-12-10
+last_updated: 2026-12-20
 verified: false
 source: "Claude Doc: Infinite Tire Runner Dev Tracker"
 ---
@@ -74,3 +74,14 @@ Keep the overall landscape straight and 140 studs wide, with a 70-stud road whos
 ## Phase 4.5.3 — surface prototype accepted
 
 Owner reports the multiple-surface prototype feels good in Studio. Development roadmap records acceptance of all five surface types, independent continuous shoulder stretches, HUD/wear, unchanged steering and recycling/rebasing/restart. Retain current implementation as baseline; next proposed milestone is gentle vertical terrain geometry. Specific bump dimensions and layouts are not yet approved.
+
+## Implementation status (V004, 2026-12-20)
+
+What the code does now, for the design owner to reconcile. It does not change the
+design above. Built on a branch, tested automatically, not yet played by a person.
+
+- The road is generated from a seed along its own heading: straights, 30 to 90 degree bends, S-bends and rare signposted tight turns. It no longer runs straight down one axis.
+- It never steers the tire.
+- Alternative routes are independent roads and dirt trails that split and rejoin (shortcut, hill wrap, twin, forest trail); they replace the parallel strip routes.
+- Standard width only; 250-stud chunks, 2 behind and 5 ahead; rebasing in three axes.
+- Leaving the road is not fatal: the country can be driven on up to 385 studs from a route.
