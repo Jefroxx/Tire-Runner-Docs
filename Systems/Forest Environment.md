@@ -1,5 +1,5 @@
 ---
-title: "Forest Environment V001"
+title: "Forest Environment V002"
 type: system
 project: "Tire Runner"
 status: active
@@ -7,30 +7,38 @@ tags: [project, environment, performance]
 last_updated: "2026-12-20"
 verified: true
 ---
-# Forest Environment V001
+# Forest Environment V002
 
-Local, reversible integration on branch `asset-integration` (not committed yet). How it is built and switched off: `tools/studio/README.md` in the game repo. Tuning values are provisional.
+Local integration on branch `asset-integration`, not committed. How it is built and switched off: `tools/studio/README.md` in the game repo. V001 is saved at `refs/snapshots/forest-v001`. Not approved until Matt, Rogi and visual QA review it.
+
+## Why V001 read as an elevated road
+- Land fell 45 studs within 55 studs of both edges.
+- Beyond that were flat tilted plates, with hill models standing on them as lone domes.
+- Trees were on the ground strip plus a thin scatter outside it.
+- Slope stripes: a separate tilted box every 25 studs.
+- Sky band: Roblox does not draw far meshes (tested in V002), and haze washed distant ground to sky colour.
 
 ## Measured (Studio desktop playtest, 2026-12-20; not a phone)
-| Setup | FPS | Draw calls | Triangles | Instances |
+| Setup | FPS | Draw calls | Triangles | V001 triangles |
 | --- | --- | --- | --- | --- |
-| Environment and forest off | 60 | 17-27 | 39-50k | 3.8-5.0k |
-| Open Valley | 59 | 105 | 160k | 6.1k |
-| Mountainside | 60 | 113 | 137k | 6.5k |
-| Dense Forest | 60 | 110 | 321k | 6.7k |
-| Natural mix, long runs | 58-60 | 95-123 | 113-314k | 6.3-7.7k |
+| Environment and forest off | 60 | 17-27 | 39-50k | same |
+| Open Valley | 59 | 127 | 197k | 160k |
+| Mountainside | 60 | 141 | 286k | 137k |
+| Dense Forest | 59 | 114 | 487k | 321k |
 
-- Server scenery build per chunk: 8-29 ms.
-- Frame spikes: chunk hitches removed by handing parts over in batches; rebases still cost about 100-140 ms (baseline worst frame seen 84 ms). A rebase comes every 10,000 studs.
-- Memory: Studio process total 1.97-2.14 GB, baseline 2.10-2.15 GB; this does not isolate mesh memory.
-- StreamingEnabled is on in the place and was left alone; chunks are persistent.
+- Natural mix, 100 s runs: 59 fps, 120-143 draw calls, 207-414k triangles, 6.2-7.0k instances.
+- Frames over 50 ms: 7 in 100 s (54-96 ms) with a shortened 2,500-stud rebase; V001 had 3 in 90 s. Before slicing the terrain build there were 44.
+- Terrain mesh build: 20-40 ms of work, now spread over frames.
+- Studio process memory 2.2-2.4 GB (V001 2.0-2.14); steady over long runs, not a measure of mesh memory.
+
+## Gradient
+Track slope is 8-16 degrees (about 10 typical). The camera looks down about 8.6 degrees (calculated), nearly the same, so the road itself looks almost level; the surroundings carry the descent. Nothing changed. Changing that means camera or physics, which needs Matt's approval.
 
 ## Known limits
-- Nothing collides: a tire leaving the ground passes through guardrails, poles, cliffs or the valley floor.
-- The valley bank shows a slight sawtooth from above; a band of haze shows between the far plain and the horizon.
-- Chevron boards past a chunk's end are placed without checking the next chunk's obstacles.
-- Pole wires are not faded by the camera rule.
-- Not tested: phone or tablet, published experience, the Allow Mesh / Image APIs setting turned off.
+- Falling off a rising side shows the hillside from underneath until the results screen.
+- Horizon depends on drawing distance; low graphics quality and phones untested.
+- Rock cut reads as a flat dark band in shade; distant trees are simple cones.
+- Grass-to-dirt edges stay hard rectangles (they show wear).
 
 ## Decisions for Matt
-Keep the values; guardrail/cliff collision or fall design; whether dirt and gravel patches stay on their own surfaces only; mobile density budget.
+Accept the look; keep or change the fall presentation; keep the red fall line or approve a replacement; mobile budget after a phone test; whether a stronger sense of slope is wanted (camera or gradient).

@@ -31,8 +31,8 @@ verified: false
 
 - **[Verified]** Variable terrain widths accepted by the user (2026-12-17).
 
-## Forest Environment V001 (2026-12-20)
-- **[Verified]** Built and tested by Claude in Studio on desktop; see [Forest Environment](Systems/Forest%20Environment.md). Uncommitted on `asset-integration`. Owner playtest and Gemini in-engine review pending.
+## Forest Environment V002 (2026-12-20)
+- **[Verified]** Built and tested by Claude in Studio on desktop; see [Forest Environment](Systems/Forest%20Environment.md). V001 was sent back for major revision. Uncommitted on `asset-integration`; review of V002 pending.
 
 ## Built but untested
 - **[Experimental]** Alternative routes (`RouteLayout`, `RepairSpacing`, `ChunkManager`, `ObstacleSpawner`); tests and static checks pass, untested in Studio.
