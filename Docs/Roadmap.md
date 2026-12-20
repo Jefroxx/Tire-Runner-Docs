@@ -101,7 +101,7 @@ Approved 2026-12-10. One milestone at a time, each tested in Studio.
 - [ ] Breakable debris from imported pieces (code written, untested)
 - [ ] Remaining approved assets imported
 - [x] Roadside forest with the Environment Starter Pack (tested in Studio 2026-12-20; owner playtest pending)
-- [ ] Forest Environment V002: owner playtest and in-engine visual review (built and tested in Studio 2026-12-20; V001 was sent back for revision)
+- [ ] Forest Environment V003: owner playtest and visual review (built and tested in Studio 2026-12-20; V002 had a targeted revision requested)
 - [ ] Performance and gameplay validation, including a mobile device
 - [ ] Review screenshots and footage (10 screenshots taken 2026-12-20; no footage)
 

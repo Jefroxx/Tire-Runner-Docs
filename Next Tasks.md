@@ -10,7 +10,7 @@ verified: false
 # Next Tasks
 
 ## Now
-- [ ] Forest Environment V002: review the 10 screenshots (Tire Runner Assets/Previews/Awaiting-Approval/Environment-V002-Studio), then Matt and Rogi playtest; decide on commit
+- [ ] Forest Environment V003: review the tree LOD sheets and 10 screenshots (Tire Runner Assets/Previews/Awaiting-Approval/Environment-V003-*), then Matt and Rogi playtest; decide on commit
 - [ ] Group creation deferred (2026-12-18, no Robux yet); D-002 unchanged. No production uploads until the owner approves. To play with pilot models without uploads, owner may enable Allow Mesh / Image APIs
 - [ ] Asset integration: owner opens the Tire Runner place, enables Studio as MCP server, decides who owns uploads (D-002 says the lead's group); then pilot import with tools/studio/TidyImport.luau and Tire Runner Assets/StudioImport
 - [ ] Test Phase 4.5.6 alternative routes — done when: user accepts it

@@ -1,5 +1,5 @@
 ---
-title: "Forest Environment V002"
+title: "Forest Environment V003"
 type: system
 project: "Tire Runner"
 status: active
@@ -7,38 +7,45 @@ tags: [project, environment, performance]
 last_updated: "2026-12-20"
 verified: true
 ---
-# Forest Environment V002
+# Forest Environment V003
 
-Local integration on branch `asset-integration`, not committed. How it is built and switched off: `tools/studio/README.md` in the game repo. V001 is saved at `refs/snapshots/forest-v001`. Not approved until Matt, Rogi and visual QA review it.
+Local integration on branch `asset-integration`, not committed. How it is built: `tools/studio/README.md` in the game repo. V001 and V002 are saved at `refs/snapshots/forest-v00N`. Not approved until Matt, Rogi and visual QA review it.
 
-## Why V001 read as an elevated road
-- Land fell 45 studs within 55 studs of both edges.
-- Beyond that were flat tilted plates, with hill models standing on them as lone domes.
-- Trees were on the ground strip plus a thin scatter outside it.
-- Slope stripes: a separate tilted box every 25 studs.
-- Sky band: Roblox does not draw far meshes (tested in V002), and haze washed distant ground to sky colour.
-
-## Measured (Studio desktop playtest, 2026-12-20; not a phone)
-| Setup | FPS | Draw calls | Triangles | V001 triangles |
+## Tree levels of detail (triangles)
+| Tree | Original | LOD1 | LOD2 | LOD3 |
 | --- | --- | --- | --- | --- |
-| Environment and forest off | 60 | 17-27 | 39-50k | same |
-| Open Valley | 59 | 127 | 197k | 160k |
-| Mountainside | 60 | 141 | 286k | 137k |
-| Dense Forest | 59 | 114 | 487k | 321k |
+| PineStandard | 282 | 76 | 52 | 10 |
+| PineTall | 308 | 96 | 60 | 10 |
+| PineWide | 344 | 84 | 60 | 10 |
+| OakStandard | 442 | 188 | 104 | 26 |
+| BirchTall | 490 | 214 | 108 | 26 |
+| OakWide | 468 | 190 | 100 | 26 |
 
-- Natural mix, 100 s runs: 59 fps, 120-143 draw calls, 207-414k triangles, 6.2-7.0k instances.
-- Frames over 50 ms: 7 in 100 s (54-96 ms) with a shortened 2,500-stud rebase; V001 had 3 in 90 s. Before slicing the terrain build there were 44.
-- Terrain mesh build: 20-40 ms of work, now spread over frames.
-- Studio process memory 2.2-2.4 GB (V001 2.0-2.14); steady over long runs, not a measure of mesh memory.
+Placed by studs past the ground edge: originals to 24; mixed with LOD1 to 56; LOD1 to about 100; baked LOD2 from 88; LOD3 mixes in at 140 and is alone past 180; horizon ridges use LOD3.
 
-## Gradient
-Track slope is 8-16 degrees (about 10 typical). The camera looks down about 8.6 degrees (calculated), nearly the same, so the road itself looks almost level; the surroundings carry the descent. Nothing changed. Changing that means camera or physics, which needs Matt's approval.
+## Causes of the V002 look (tested side by side in Studio)
+- Cream faces: SmoothPlastic highlights. Fixed with matte Plastic.
+- Near-black foliage and the dark step beside the shoulder: vertex colours render darker than the same colour as a texture. Fixed with a swatch texture.
+- Also found: palette textures went black after a restart (the loader kept editable images). Fixed.
+
+## Measured (Studio desktop, 2026-12-20; not a phone)
+| Setup | FPS | Draw calls (V002) | Triangles (V002) |
+| --- | --- | --- | --- |
+| Open Valley | 59 | 171 (127) | 331k (197k) |
+| Mountainside | 59 | 182 (141) | 411k (286k) |
+| Dense Forest | 59 | 151 (114) | 665k (487k) |
+
+- Natural mix, 100 s: 59 fps, 1 frame over 50 ms (one rebase at 10,000 studs). Not comparable with V002's 7, which had five rebases.
+- Instances 6.3-8.3k (V002 6.2-7.0k). Mesh memory 35-36 MB (V002 37). Texture memory 59 MB (V002 60). Both steady.
+- Woods mesh build: median 0.23 s of wall time over several frames; up to 3 s for the first ones.
+- LOD1 saves about 210k of 690k instanced tree triangles in Dense Forest.
 
 ## Known limits
-- Falling off a rising side shows the hillside from underneath until the results screen.
-- Horizon depends on drawing distance; low graphics quality and phones untested.
-- Rock cut reads as a flat dark band in shade; distant trees are simple cones.
-- Grass-to-dirt edges stay hard rectangles (they show wear).
+- Triangles are up about 40-70% on V002; phones untested.
+- Trees stay where their level was chosen; far hillsides in Open and Mountainside are deliberately sparse.
+- Distant broadleaves read as small rounded dots; rock faces are still the repeated cliff modules.
+- The near-palette mountain models are replaced on the horizon by the far-palette versions of the same meshes.
+- Falling off a rising side still shows the hillside from underneath.
 
 ## Decisions for Matt
-Accept the look; keep or change the fall presentation; keep the red fall line or approve a replacement; mobile budget after a phone test; whether a stronger sense of slope is wanted (camera or gradient).
+Accept the look; triangle budget for mobile (test on a phone first); whether to thin Dense Forest if it costs too much.
