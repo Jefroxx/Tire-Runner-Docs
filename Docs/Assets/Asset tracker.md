@@ -35,6 +35,8 @@ Not part of the MVP set: TR-ENV-001 Small rocks (2 pieces preserved from Boulder
 | TR-ENV-006 Medium rocks V001 | Visually approved | Rounded (3x1.8x2.5, 36 triangles), angular (3.5x2.5x3, 40), cluster (5x1.8x3.5, 80). Scenery only: no damage, score or collision. Not integrated |
 | TR-ENV-007 Wildflowers V001 | Visually approved | White (1.5x0.8x1.5, 48 triangles), purple (1.8x1.2x1.5, 64). Scenery only: no collision, score or collection. Not integrated |
 
+**2026-12-20, Forest Environment V001:** all 58 environment models passed Gemini visual QA (reported by the project lead) and were shown in a Studio desktop playtest using temporary in-memory models. Nothing is uploaded or published; final acceptance by Matt and Rogi is pending. This replaces the "not integrated" wording in the rows below for local testing only. The guardrail support post is an extra file, not counted in the 58.
+
 ## Roadside infrastructure (decorative, non-MVP)
 
 | Asset | Status | Notes |

@@ -100,9 +100,10 @@ Approved 2026-12-10. One milestone at a time, each tested in Studio.
 - [ ] Imported models replace the obstacle and tire placeholders (code written, switch off)
 - [ ] Breakable debris from imported pieces (code written, untested)
 - [ ] Remaining approved assets imported
-- [ ] Roadside forest with the Environment Starter Pack (code written, switch off)
+- [x] Roadside forest with the Environment Starter Pack (tested in Studio 2026-12-20; owner playtest pending)
+- [ ] Forest Environment V001: owner playtest and in-engine visual review (built and tested in Studio 2026-12-20)
 - [ ] Performance and gameplay validation, including a mobile device
-- [ ] Review screenshots and footage
+- [ ] Review screenshots and footage (10 screenshots taken 2026-12-20; no footage)
 
 ## Phase 5: Progression
 

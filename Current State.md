@@ -4,7 +4,7 @@ type: state
 project: "Tire Runner"
 status: active
 tags: [project, state]
-last_updated: "2026-12-10"
+last_updated: "2026-12-20"
 verified: false
 ---
 # Current State
@@ -30,6 +30,9 @@ verified: false
 - **[Verified]** Curved landscape with the 25-stud collision floor accepted by the user (2026-12-17).
 
 - **[Verified]** Variable terrain widths accepted by the user (2026-12-17).
+
+## Forest Environment V001 (2026-12-20)
+- **[Verified]** Built and tested by Claude in Studio on desktop; see [Forest Environment](Systems/Forest%20Environment.md). Uncommitted on `asset-integration`. Owner playtest and Gemini in-engine review pending.
 
 ## Built but untested
 - **[Experimental]** Alternative routes (`RouteLayout`, `RepairSpacing`, `ChunkManager`, `ObstacleSpawner`); tests and static checks pass, untested in Studio.
