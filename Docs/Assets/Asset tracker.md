@@ -4,7 +4,7 @@ type: assets
 project: "Tire Runner"
 status: draft
 tags: [project]
-last_updated: 2026-12-18
+last_updated: 2026-12-21
 verified: false
 ---
 
@@ -100,3 +100,11 @@ Phase I1 is the pilot import of the Starter Tire V002 (see Systems/Pilot Import 
 | TR-HAZ-002 Concrete wall V001 | Done | Not started | Not started | Not started | Not started | Not done |
 | TR-PUP-001 Tire repair kit V002 | Done | Not started | Not started | Not started | Not started | Not done |
 | TR-ENV-001 Small rocks V001 (non-MVP) | Done | Not started | Not started | Not started | Not started | Not done |
+
+## V005-A roadside infrastructure (decorative, non-MVP)
+
+| Asset | Status | Notes |
+| --- | --- | --- |
+| TR-F-113 V005-A collection (100 models and revision round) | **Visually approved** 2026-12-21 (9.0/10) | Warning, chevron, junction and trail signs, markers, concrete and timber retaining walls, drainage and culverts, utility poles, fences. Shortcut marker option B preferred. Reuses the TR-INF downhill sign, triple chevrons, delineators, distance marker and crossarm pole |
+
+Asset production only: **not integrated, not uploaded, no runtime validation** (TR-F-406). Pull request: Tire-Runner-Assets 2.

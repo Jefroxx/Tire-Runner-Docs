@@ -4,7 +4,7 @@ type: roadmap
 project: "Tire Runner"
 status: active
 tags: [tire-runner]
-last_updated: 2026-12-20
+last_updated: 2026-12-21
 verified: false
 source: "Claude Doc: Infinite Tire Runner Dev Tracker"
 ---
@@ -246,3 +246,13 @@ Not ticked: waiting for a person to play it (TR-T-014).
 - [ ] V004-B.2.2 handling in the production game: prototype approved by the owner; integration not yet played
 - [ ] Forest scenery, obstacles, repair, combo and scoring on the new road: implemented, automated tests only
 - [ ] Touch, gamepad, phone performance, multiplayer: not tested
+
+## V005-A: roadside infrastructure
+
+- [x] Asset production and visual approval (2026-12-21); art only
+- [ ] Procedural integration (TR-F-406)
+- [ ] Runtime validation in Studio and on a phone
+
+Recorded for integration: more readable forest shortcut entrances; advance junction warnings; natural terrain around retaining walls; vegetation clearance for utility cables; drainage and culverts only where they fit; infrastructure density and placement balance. Approved gameplay mechanics stay unchanged.
+
+Next: V005-B, Natural Environment Expansion (waiting for its brief).

@@ -4,12 +4,14 @@ type: tasks
 project: "Tire Runner"
 status: active
 tags: [project, tasks]
-last_updated: 2026-12-20
+last_updated: 2026-12-21
 verified: false
 ---
 # Next Tasks
 
 ## Now
+- [ ] Review game pull request 164 (TR-B-007) and assets pull request 2 (V005-A)
+- [ ] V005-B Natural Environment Expansion: waiting for the brief; do not start V005-B production without it
 - [ ] Name the designated reviewers in CONTRIBUTING (TR-D-011): nobody can merge until then
 - [ ] Peer review the V004 pull request (TR-F-401)
 - [ ] Play the V004 preview (TR-T-014) and decide TR-DEC-25 to 28
