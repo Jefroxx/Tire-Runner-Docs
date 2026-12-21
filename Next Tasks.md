@@ -10,12 +10,12 @@ verified: false
 # Next Tasks
 
 ## Now
-- [ ] Approve V005-I1 step 1 and its differences from the plan (Tire Runner Reviews\V005-I1)
+- [ ] V005-I1: approve or change the differences from the plan, pick spacing, define Woodland/Dense Forest (Tire Runner Reviews\V005-I1)
 - [ ] Supply the original V005-I1 prompt, or confirm the specification page
+- [x] Water: mesh (A) selected (2026-12-21)
 - [ ] Name designated reviewers (TR-D-011); proposal in the V005-I1 review folder
 - [ ] Review pull requests: game 164, 167; assets 2, then 3
 - [ ] V004: retrospective peer review (TR-F-401) and Matt's playtest (TR-T-014), checklists on the issues
-- [ ] Decide water (stay with A, or allow C's two changes), frequency, route framing
 - [ ] Decide: wall collision, PathScenery clear-zone hook, uploads (D-002)
 - [ ] Forest Environment V003: review the tree LOD sheets and 10 screenshots (Tire Runner Assets/Previews/Awaiting-Approval/Environment-V003-*), then Matt and Rogi playtest; decide on commit
 - [ ] Group creation deferred (2026-12-18, no Robux yet); D-002 unchanged. No production uploads until the owner approves. To play with pilot models without uploads, owner may enable Allow Mesh / Image APIs

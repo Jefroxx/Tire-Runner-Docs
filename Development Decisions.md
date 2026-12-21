@@ -64,3 +64,6 @@ Decision: do not revert for that reason. Retrospective peer review and Matt's pl
 
 ## D-008 update · 2026-12-21
 The compatibility probe failed hybrid water with the game unchanged (rebase voxel alignment, ground ray hits water), so under D-008 mesh water (A) applies. See [[V005-I1 Specification]].
+
+## D-008 update 2 · 2026-12-21
+Owner selected A (stylized mesh water). Origin rebasing is not to be modified to support hybrid water.
