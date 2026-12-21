@@ -13,6 +13,7 @@ Newest first.
 
 | Date | Decision | Why |
 | --- | --- | --- |
+| 2026-12-21 | V005-I1 step 2: procedural integration foundation approved and cliffside road approved. Refine cuttings, clearings and forest dressing; forest type influences composition choice and is not a hard boundary; no new model batch, no waterfall yet | Owner instruction |
 | 2026-12-21 | V005-I1 step 1 approved (900 stud cells, frequency). Compositions follow the existing forests; ForestShortcut removed from the planner; cliffsides must use the real downhill side; no rigid spacing for performance; master override, unchanged-output check and rollback required; waterfalls stay off; step 2 (visible, development branch) authorised, stop for visual approval | Owner instruction |
 | 2026-12-21 | Environment compositions: lengths 250 to 600, at least 150 end to start, soft 750 to 1,500 start spacing with no hard maximum, first 500 studs plain. Grove, Glade and Mountainside are preserved; no Woodland, Standard or Dense Forest categories. Route framing approved on real forks and rejoins; no special compositions near split routes at first. Mesh water; rebasing and ground detection unchanged | Owner clarification |
 | 2026-12-21 | V005-I1 step 1 conditionally approved; the differences from the plan are not yet approved. Waterfall water: stylized mesh (A); rebasing is not to be changed for hybrid water. Route framing follows the existing fork and rejoin geometry | Owner review |

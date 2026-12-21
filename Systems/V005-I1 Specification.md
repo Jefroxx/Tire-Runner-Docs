@@ -9,8 +9,8 @@ verified: false
 ---
 # V005-I1: Procedural Environment Composition System (TR-F-407, game issue 166)
 
-**Status: Step 2 built on a development branch, off by default; awaiting visual approval.** Step 1's section 6 rows were
-decided by the project lead on 2026-12-21 (section 6). Code: game pull request 168, stacked on 167 and including 164.
+**Status: Step 2 approved as a foundation; quality refinement built on a development branch, off by default; awaiting
+visual approval.** Code: game pull request 168 (draft), stacked on 167 and including 164.
 
 ## 1. Purpose and fixed rules
 - Approved V005-A and V005-B assets as distinct stretches beside the road, deterministic, behind flags (all off).
@@ -25,33 +25,34 @@ Lengths 250 to 600. At least 150 plain studs end to start. Start to start 750 to
 hard maximum. Nothing in the first 500 studs. Where terrain is unsuitable, longer gaps are accepted.
 
 ## 3. Planner as built (`GameConfig.Compositions`)
-900 stud cells from 500; every enabled composition tries 8 places; a try is trimmed to the forest it may stand in; one
-legal result is picked by weight. Weights and attempts are provisional.
+900 stud cells from 500; every enabled composition tries 8 places; one legal result is picked by weight times the forest
+affinity along it. In Grove, plain forest also competes (weight 12). Forest type now influences the choice and is no
+longer a hard boundary; terrain, route and spacing rules remain hard. Weights are provisional.
 
-| Composition | Forest | Length | Weight | Needs |
+| Composition | Affinity (Mountainside / Glade / Grove) | Length | Weight | Needs |
 | --- | --- | --- | --- | --- |
-| Cutting | Mountainside | 250 to 400 | 30 (x1.5 if straight) | bends radius 325 or more |
-| CliffsideRoad | Glade, Mountainside | 250 to 480 | 30 | one side at least 15 below the edge 36 out and 30 below 80 out, nothing rising between; other side holds a wall; radius 200 or more |
-| Clearing | Glade | 250 to 300 | 60 | one side within 3 studs to 10 past the edge; radius 325 or more |
-| Ravine, **off** | Mountainside | 350 to 400 | 25 | hill 30 higher within 40 studs |
+| Cutting | 1 / 0.4 / 0.25 | 250 to 400 | 60 (x1.5 if straight) | radius 325 or more; neither side falls more than 45 |
+| CliffsideRoad | 1 / 0.8 / 0.25 | 250 to 480 | 30 | a real drop on one side (as before); radius 200 or more |
+| Clearing | 0.6 / 1 / 0.4 | 250 to 300 | 45 | one side within 3 studs to 10 past the edge; radius 325 or more |
+| Ravine, **off** | 1 / - / - | 350 to 400 | 25 | hill 30 higher within 40 studs |
 
-None on parted road; 300 studs from partings (Clearing 200), 300 from turns of radius 150 or less, 150 from framing spans.
-Grove has no composition: it keeps its enclosed woodland. ForestShortcut is removed; the trail is dressed along its
-framing span, whatever its length. Route framing: approach 80 to 120 before the fork, transition 30 to 60 after.
+None on parted road; 300 studs from partings (Clearing 200), 300 from turns of radius 150 or less, 150 from framing
+spans. ForestShortcut stays removed; the trail is dressed along its framing span.
 
 ## 4. Water (decided)
 Stylized mesh water (A). Rebasing and ground detection unchanged. The waterfall stays off until the generator change
 that carves its hillside is approved and the real meshes are tested in visible integration.
 
 ## 5. What is built
-- Walls: V005-B-R1 cliff faces, low faces in the 70 stud ramps, end tapers, base transition, V005-A drain; the country
-  behind rises to meet them. Cutting has walls both sides and a falling-rock sign 60 studs before.
-- Cliffside: wall uphill, steeper drop with no tall trees and a guardrail downhill, a few outcrops.
-- Clearing: level pocket with no trees: rock groups, gravel and bare-rock patches, wooden markers.
-- Dressing: Grove ferns, mushrooms, moss rocks, roots, fallen trees; Glade surface patches, rocks, ferns; Mountainside
-  rockforms and dead trees; along the trail in a framing span, ferns, roots, mushrooms and moss rocks.
-- Flags: off by default; Workspace attribute `Compositions` = "On" (preview) or "Off" (master override); rollback tag
-  `pre-v005-i1`. Scenery only: nothing collides or is read by gameplay.
+- Cutting: each side is its own run of low, tapered, stepped, tall and wide cliff modules, set back 8 to 20 studs, with
+  gaps into the hillside and rubble and exposed ground at the base. Where the country falls away, that side is a low rock
+  rib.
+- Cliffside: unchanged (approved).
+- Clearing: trees removed over a broad area or a small pocket (by terrain), a tall rock formation, grouped boulders,
+  rock and gravel patches, stumps, dead trees and logs, a ragged forest edge.
+- Forest dressing: deterministic groupings (fallen trees, mossy floor, eroded bank, outcrop, logging pocket, small
+  opening), chosen by forest type and terrain, at most one per 100 studs a side.
+- Flags: off by default; Workspace attribute `Compositions` = "On" or "Off"; rollback tag `pre-v005-i1`. Scenery only.
 
 ## 6. Section 6 decisions (2026-12-21)
 | Rows | Decision |
@@ -66,9 +67,9 @@ that carves its hillside is approved and the real meshes are tested in visible i
 | 17 | revised: no spacing rule for performance; measure and test the heaviest stretch |
 | 18 | required: override, unchanged-output check, rollback tag (built) |
 
-## 7. Open
-1. Frequency: forest context halved placements (median start to start 1,971; 67% of cells plain). Accept, or let a
-   composition cross a forest boundary?
-2. Cliffs are still 77% of placements (8% of road, was 30%; cliff-looking road 24%, was 38%).
-3. Dressing density and the clearing's strength, after the visual review.
-4. Waterfall: not in this increment.
+## 7. Measured and open
+- 100 seeds: median start to start 1,129 (step 2: 1,971); 41% within 750 to 1,500; no gap under 150. Cliff placements
+  57% (step 2: 77%); Cutting 4.3% of road, CliffsideRoad 4.5%, Clearing 5.7%.
+- Why cliffs dominated: clearings were allowed in Glade only, so most clearing places were rejected for the forest type.
+- Open: whether clearings read strongly enough; whether the cliff models' repeated strata are acceptable; waterfall not
+  in this increment.
