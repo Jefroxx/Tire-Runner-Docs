@@ -8,6 +8,7 @@ last_updated: 2026-12-21
 verified: false
 ---
 # Current State
+Terrain fix in draft game PR 169 based on main, separate from V005-I1. See [[2026-12-21 Terrain stability]] for results and integration.
 
 ## Environment art V005 (2026-12-21), newest
 Visual approval is not technical validation, and neither is production integration. **Nothing from V005 is in the game or uploaded.**
