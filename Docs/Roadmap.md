@@ -259,7 +259,7 @@ Next: V005-B, Natural Environment Expansion (waiting for its brief).
 
 ## V005-B: natural environment
 
-- [ ] Asset production reviewed and visually approved (produced 2026-12-21)
+- [ ] Asset production reviewed and visually approved (produced 2026-12-21; refinement V005-B-R1 produced 2026-12-21, awaiting approval)
 - [ ] Procedural integration
 - [ ] Runtime validation
 

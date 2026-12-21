@@ -10,9 +10,9 @@ verified: false
 # Next Tasks
 
 ## Now
-- [ ] Review V005-B (Tire Runner Reviews\V005-B); run its preview after signing in to Studio
+- [ ] Review V005-B-R1 (Tire Runner Reviews\V005-B-R1): start with START_HERE.md and the three PNGs; the preview ran in Studio
 - [ ] Review game pull request 164 (TR-B-007) and assets pull request 2 (V005-A)
-- [ ] V005-B Natural Environment Expansion: waiting for the brief; do not start V005-B production without it
+- [ ] V005-C: do not start until V005-B-R1 is approved
 - [ ] Name the designated reviewers in CONTRIBUTING (TR-D-011): nobody can merge until then
 - [ ] Peer review the V004 pull request (TR-F-401)
 - [ ] Play the V004 preview (TR-T-014) and decide TR-DEC-25 to 28
