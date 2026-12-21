@@ -13,6 +13,7 @@ Newest first.
 
 | Date | Decision | Why |
 | --- | --- | --- |
+| 2026-12-21 | V005-I1 step 1 may start before V004 acceptance; everything off by default, no visible integration. V004's unreviewed merge is recorded as a process exception and not reverted | Owner instruction |
 | 2026-12-21 | V005-B-R4: waterfall approved as a visual prototype; hybrid water (C), mesh water (A) as fallback if procedural compatibility is inadequate; grounded environments A, B, C, E, F approved; standalone environment revisions closed | Owner review. Visual approval only: technical validation and integration are separate and not done |
 | 2026-12-20 | Owner approved V004-B.2.2 handling and authorised replacing the straight track with the path-based generator | Manual playtest of the prototype |
 | 2026-12-20 | Provisional, awaiting review: Balanced preset; branch distance = length driven; course ends 385 studs from any route; trees have no collision | Needed to build; all configurable (TR-DEC-25 to 28) |

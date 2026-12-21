@@ -21,10 +21,10 @@ Visual approval is not technical validation, and neither is production integrati
 | V005-B-R3 | Waterfall terrain correction | Not approved | Studio preview | No |
 | V005-B-R4 | Natural waterfall, grounding fix | **Approved as a prototype**; grounded A, B, C, E, F approved | Studio preview, seed 4040, one PC | No |
 
-- Water: **C (hybrid)**, with A (mesh) as fallback if procedural compatibility is inadequate (D-008).
+- Water: C (hybrid) failed the compatibility probe with the game unchanged; **A (mesh)** applies (D-008). A's real meshes are untested.
 - Standalone environment revisions are **closed**.
-- Next: V005-I1, Procedural Environment Composition System (TR-F-407). Prepared, not started, blocked. The integration plan is still a proposal.
-- Assets repo: V005-B to R4 committed on `assets/v005b-natural-environment`, not pushed; V005-A pull request 2 unmerged.
+- V005-I1 step 1 (planner, off by default) done, awaiting approval: game pull request 167 (draft), [specification](Systems/V005-I1%20Specification.md). Visible integration not started.
+- Assets repo: pull request 3 (V005-B to R4) stacked on pull request 2 (V005-A); neither merged.
 
 ## V004 endless road (2026-12-20)
 - Path-based generator: merged into `main` (game pull request 154, 2026-12-20) with no recorded review. **Not accepted:** still waiting for peer review (TR-F-401) and Matt's playtest (TR-T-014). Automated Studio tests only.

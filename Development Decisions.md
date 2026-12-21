@@ -56,3 +56,11 @@ Context: V005-B-R4 showed mesh, Terrain water and hybrid versions.
 Decision: C (Terrain water pool and stream, mesh fall). A (all mesh) if C is not compatible with procedural generation. The R4 waterfall is a visual prototype; the standalone environment revision cycle is closed.
 Why: C looked best up close; A has no dependency on Terrain.
 Consequences: before D is integrated, C must survive origin rebasing (Terrain does not move with models), chunk cleanup, ground riding raycasts and the game-wide Terrain water colour. Failing any of these selects A.
+
+## D-009 · 2026-12-21 · V004 merged without review: recorded exception
+Status: accepted (owner)
+Context: pull request 154 reached main with no review.
+Decision: do not revert for that reason. Retrospective peer review and Matt's playtest are still required before V004 counts as accepted. V005-I1 step 1 may proceed meanwhile, behind flags.
+
+## D-008 update · 2026-12-21
+The compatibility probe failed hybrid water with the game unchanged (rebase voxel alignment, ground ray hits water), so under D-008 mesh water (A) applies. See [[V005-I1 Specification]].

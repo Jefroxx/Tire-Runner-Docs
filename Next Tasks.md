@@ -10,15 +10,13 @@ verified: false
 # Next Tasks
 
 ## Now
-- [ ] V005-I1 (TR-F-407): confirm the integration plan is the specification; see Tire Runner Reviews\V005-I1
-- [ ] Review and merge game pull request 164 (TR-B-007); V005-I1 depends on it
-- [ ] Peer review V004 (TR-F-401); it is already in main through pull request 154
-- [ ] Matt: play the V004 preview (TR-T-014) and decide TR-DEC-25 to 28
-- [ ] Decide: push assets branch assets/v005b-natural-environment and open its pull request; review assets pull request 2 (V005-A)
+- [ ] Approve V005-I1 step 1 and its differences from the plan (Tire Runner Reviews\V005-I1)
+- [ ] Supply the original V005-I1 prompt, or confirm the specification page
+- [ ] Name designated reviewers (TR-D-011); proposal in the V005-I1 review folder
+- [ ] Review pull requests: game 164, 167; assets 2, then 3
+- [ ] V004: retrospective peer review (TR-F-401) and Matt's playtest (TR-T-014), checklists on the issues
+- [ ] Decide water (stay with A, or allow C's two changes), frequency, route framing
 - [ ] Decide: wall collision, PathScenery clear-zone hook, uploads (D-002)
-- [ ] Commit the CLAUDE.md review-package section (reconcile with the older copy in pull request 164)
-- [ ] Name the designated reviewers in CONTRIBUTING (TR-D-011): the rules let nobody merge until then
-- [x] V005-B-R4 visual approval (2026-12-21); standalone environment revisions closed
 - [ ] Forest Environment V003: review the tree LOD sheets and 10 screenshots (Tire Runner Assets/Previews/Awaiting-Approval/Environment-V003-*), then Matt and Rogi playtest; decide on commit
 - [ ] Group creation deferred (2026-12-18, no Robux yet); D-002 unchanged. No production uploads until the owner approves. To play with pilot models without uploads, owner may enable Allow Mesh / Image APIs
 - [ ] Asset integration: owner opens the Tire Runner place, enables Studio as MCP server, decides who owns uploads (D-002 says the lead's group); then pilot import with tools/studio/TidyImport.luau and Tire Runner Assets/StudioImport
