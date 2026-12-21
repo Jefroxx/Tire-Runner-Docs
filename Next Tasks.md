@@ -10,8 +10,8 @@ verified: false
 # Next Tasks
 
 ## Now
-- [ ] V005-I1: approve or change the differences from the plan, pick spacing, define Woodland/Dense Forest (Tire Runner Reviews\V005-I1)
-- [ ] Supply the original V005-I1 prompt, or confirm the specification page
+- [ ] V005-I1: review differences 3 and 8 to 18 and the cliff proposal (Tire Runner Reviews\V005-I1)
+- [x] V005-I1 spacing, forest categories, route framing and water decided (2026-12-21)
 - [x] Water: mesh (A) selected (2026-12-21)
 - [ ] Name designated reviewers (TR-D-011); proposal in the V005-I1 review folder
 - [ ] Review pull requests: game 164, 167; assets 2, then 3

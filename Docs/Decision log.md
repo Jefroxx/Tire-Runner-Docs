@@ -13,6 +13,7 @@ Newest first.
 
 | Date | Decision | Why |
 | --- | --- | --- |
+| 2026-12-21 | Environment compositions: lengths 250 to 600, at least 150 end to start, soft 750 to 1,500 start spacing with no hard maximum, first 500 studs plain. Grove, Glade and Mountainside are preserved; no Woodland, Standard or Dense Forest categories. Route framing approved on real forks and rejoins; no special compositions near split routes at first. Mesh water; rebasing and ground detection unchanged | Owner clarification |
 | 2026-12-21 | V005-I1 step 1 conditionally approved; the differences from the plan are not yet approved. Waterfall water: stylized mesh (A); rebasing is not to be changed for hybrid water. Route framing follows the existing fork and rejoin geometry | Owner review |
 | 2026-12-21 | V005-I1 step 1 may start before V004 acceptance; everything off by default, no visible integration. V004's unreviewed merge is recorded as a process exception and not reverted | Owner instruction |
 | 2026-12-21 | V005-B-R4: waterfall approved as a visual prototype; hybrid water (C), mesh water (A) as fallback if procedural compatibility is inadequate; grounded environments A, B, C, E, F approved; standalone environment revisions closed | Owner review. Visual approval only: technical validation and integration are separate and not done |

@@ -13,6 +13,7 @@ Newest first. Say whether each change was tested.
 
 | Date | Area | Change | Tested |
 | --- | --- | --- | --- |
+| 2026-12-21 | Environment (TR-F-407) | Planner set to the owner's spacing decisions: nothing in the first 500 studs, 150 gap, 900 stud cells, soft 750 to 1,500 start spacing. Grove, Glade and Mountainside stay the forest. Still off by default and unused | stylua, selene, luau-lsp, build, 21 specs pass; 100-seed statistics in Studio edit mode; no playtest |
 | 2026-12-21 | Environment (TR-F-407) | Step 1 conditionally approved. Added route framing spans (off by default, unused) and a 100-seed analysis; mesh water selected. Corrects the earlier row and figures: the first analysis used V003 forest settings and a stand-in random generator. Frequency targets simulated, not applied | stylua, selene, luau-lsp, build, 21 specs pass; analysis in Studio edit mode; no playtest |
 | 2026-12-21 | Environment (TR-F-407) | V005-I1 step 1: composition planner, config and spec on its own branch (game pull request 167, draft). Off by default, nothing calls it. Hybrid water failed the compatibility probe with the game unchanged, so mesh water is used. Assets pull request 3 opened. Nothing merged | stylua, selene, luau-lsp, build and 21 specs pass; no playtest. Water probed in Studio edit mode with a stand-in shape |
 | 2026-12-21 | Process exception | V004 (pull request 154) was merged into main without peer review. Not reverted. Formal acceptance still needs a retrospective review (TR-F-401) and Matt's playtest (TR-T-014); checklists posted | n/a |
