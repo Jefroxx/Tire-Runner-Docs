@@ -10,14 +10,15 @@ verified: false
 # Next Tasks
 
 ## Now
-- [ ] Review V005-B-R4 (Tire Runner Reviews\V005-B-R4): waterfall composition, water A, B or C, and the grounded versions of A, B, C, E, F
-- [ ] Review V005-B-R2 (Tire Runner Reviews\V005-B-R2): ravine fix, trail checks, integration plan, folder consolidation plan
-- [ ] Decide: wall collision, PathScenery clear-zone hook, uploads (D-002), push of assets branch assets/v005b-natural-environment
-- [ ] Review game pull request 164 (TR-B-007) and assets pull request 2 (V005-A)
-- [ ] V005-C: do not start until V005-B-R1 is approved
-- [ ] Name the designated reviewers in CONTRIBUTING (TR-D-011): nobody can merge until then
-- [ ] Peer review the V004 pull request (TR-F-401)
-- [ ] Play the V004 preview (TR-T-014) and decide TR-DEC-25 to 28
+- [ ] V005-I1 (TR-F-407): confirm the integration plan is the specification; see Tire Runner Reviews\V005-I1
+- [ ] Review and merge game pull request 164 (TR-B-007); V005-I1 depends on it
+- [ ] Peer review V004 (TR-F-401); it is already in main through pull request 154
+- [ ] Matt: play the V004 preview (TR-T-014) and decide TR-DEC-25 to 28
+- [ ] Decide: push assets branch assets/v005b-natural-environment and open its pull request; review assets pull request 2 (V005-A)
+- [ ] Decide: wall collision, PathScenery clear-zone hook, uploads (D-002)
+- [ ] Commit the CLAUDE.md review-package section (reconcile with the older copy in pull request 164)
+- [ ] Name the designated reviewers in CONTRIBUTING (TR-D-011): the rules let nobody merge until then
+- [x] V005-B-R4 visual approval (2026-12-21); standalone environment revisions closed
 - [ ] Forest Environment V003: review the tree LOD sheets and 10 screenshots (Tire Runner Assets/Previews/Awaiting-Approval/Environment-V003-*), then Matt and Rogi playtest; decide on commit
 - [ ] Group creation deferred (2026-12-18, no Robux yet); D-002 unchanged. No production uploads until the owner approves. To play with pilot models without uploads, owner may enable Allow Mesh / Image APIs
 - [ ] Asset integration: owner opens the Tire Runner place, enables Studio as MCP server, decides who owns uploads (D-002 says the lead's group); then pilot import with tools/studio/TidyImport.luau and Tire Runner Assets/StudioImport

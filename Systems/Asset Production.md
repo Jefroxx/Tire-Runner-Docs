@@ -4,7 +4,7 @@ type: system
 project: "Tire Runner"
 status: active
 tags: [project, assets, blockbench]
-last_updated: "2026-12-18"
+last_updated: 2026-12-21
 verified: false
 ---
 # Asset production (Blockbench to Roblox)
@@ -572,3 +572,6 @@ V001 passed its initial visual review with minor revisions. The toolbox design, 
 
 ## V005-A Roadside Infrastructure (2026-12-20, awaiting visual approval)
 100 new models in `Tire Runner Assets`: `Infrastructure/V005-A/` (sources and README with specifications and placement rules), `Exports/Infrastructure/V005-A/`, previews in `Previews/Awaiting-Approval/Infrastructure/V005-A/` and `Previews/Awaiting-Approval/Mockups/V005-A/`. Reuses the approved downhill sign, triple chevrons, delineators, distance marker and crossarm pole. One shared 1024 atlas. Do not run organize-previews over these until approval. Not imported or tested in Studio.
+
+## V005-B to V005-B-R4 (2026-12-21, visually approved, not integrated)
+V005-B (108 models) and V005-B-R1 (61 revised, `_v002`, plus the R2 ravine terrace without FBX) are approved. R3 not approved. R4 waterfall approved as a prototype, built in code (`Tools/waterfall-r4.luau.part`); water C, A as fallback; grounded environments A, B, C, E, F approved. Preview bug fixed in R4: generated meshes had been placed raised by half their height. Records: `registry.json`. Not uploaded, not in the game. Standalone revisions closed.

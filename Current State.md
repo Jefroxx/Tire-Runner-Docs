@@ -4,13 +4,30 @@ type: state
 project: "Tire Runner"
 status: active
 tags: [project, state]
-last_updated: 2026-12-20
+last_updated: 2026-12-21
 verified: false
 ---
 # Current State
 
-## V004 endless road (2026-12-20), newest
-- Path-based generator integrated on `feature/v004-infinite-generator`, awaiting peer review and a person's playtest. Automated Studio tests only.
+## Environment art V005 (2026-12-21), newest
+Visual approval is not technical validation, and neither is production integration. **Nothing from V005 is in the game or uploaded.**
+
+| Round | What | Visual approval | Technical check | In the game |
+| --- | --- | --- | --- | --- |
+| V005-A, A-R1 | Roadside infrastructure, 100 models plus revisions | Approved (9.0/10) | File checks | No (TR-F-406) |
+| V005-B | Natural environment, 108 models | Approved | File checks | No |
+| V005-B-R1 | 61 revised models, environments A to F | Approved (D not) | File checks, Studio preview | No |
+| V005-B-R2 | Ravine terrace, rejoin fix, integration plan | A, B, C, E, F approved; D rejected | Studio preview | No |
+| V005-B-R3 | Waterfall terrain correction | Not approved | Studio preview | No |
+| V005-B-R4 | Natural waterfall, grounding fix | **Approved as a prototype**; grounded A, B, C, E, F approved | Studio preview, seed 4040, one PC | No |
+
+- Water: **C (hybrid)**, with A (mesh) as fallback if procedural compatibility is inadequate (D-008).
+- Standalone environment revisions are **closed**.
+- Next: V005-I1, Procedural Environment Composition System (TR-F-407). Prepared, not started, blocked. The integration plan is still a proposal.
+- Assets repo: V005-B to R4 committed on `assets/v005b-natural-environment`, not pushed; V005-A pull request 2 unmerged.
+
+## V004 endless road (2026-12-20)
+- Path-based generator: merged into `main` (game pull request 154, 2026-12-20) with no recorded review. **Not accepted:** still waiting for peer review (TR-F-401) and Matt's playtest (TR-T-014). Automated Studio tests only.
 - Playable file: `Documents\Tire Runner Backups\v004\Tire_Runner_V004_Production_Preview.rbxl` (owner's PC).
 - Where the older lines below describe the straight track, they describe the Legacy build.
 
@@ -37,7 +54,7 @@ verified: false
 - **[Verified]** Variable terrain widths accepted by the user (2026-12-17).
 
 ## Forest Environment V003 (2026-12-20)
-- **[Verified]** Built and tested by Claude in Studio on desktop; see [Forest Environment](Systems/Forest%20Environment.md). Uncommitted on `asset-integration`; visual review and playtest pending.
+- **[Verified]** Built and tested by Claude in Studio on desktop; see [Forest Environment](Systems/Forest%20Environment.md). Now in `main` through pull request 154; visual review and playtest pending.
 
 ## Built but untested
 - **[Experimental]** Alternative routes (`RouteLayout`, `RepairSpacing`, `ChunkManager`, `ObstacleSpawner`); tests and static checks pass, untested in Studio.

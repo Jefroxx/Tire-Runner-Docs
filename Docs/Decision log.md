@@ -4,7 +4,7 @@ type: decisions
 project: "Tire Runner"
 status: active
 tags: [tire-runner]
-last_updated: 2026-12-20
+last_updated: 2026-12-21
 verified: false
 source: "Claude Doc: Infinite Tire Runner Dev Tracker"
 ---
@@ -13,6 +13,7 @@ Newest first.
 
 | Date | Decision | Why |
 | --- | --- | --- |
+| 2026-12-21 | V005-B-R4: waterfall approved as a visual prototype; hybrid water (C), mesh water (A) as fallback if procedural compatibility is inadequate; grounded environments A, B, C, E, F approved; standalone environment revisions closed | Owner review. Visual approval only: technical validation and integration are separate and not done |
 | 2026-12-20 | Owner approved V004-B.2.2 handling and authorised replacing the straight track with the path-based generator | Manual playtest of the prototype |
 | 2026-12-20 | Provisional, awaiting review: Balanced preset; branch distance = length driven; course ends 385 studs from any route; trees have no collision | Needed to build; all configurable (TR-DEC-25 to 28) |
 | 2026-12-17 | Manually enforced development rules instead of paid branch protection; CONTRIBUTING.md is authoritative for technical rules | Owner declined GitHub Pro; peer review keeps routine changes away from the project lead while design, balance, mechanics, creative direction and releases stay with leadership |

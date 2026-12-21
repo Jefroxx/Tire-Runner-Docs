@@ -260,8 +260,9 @@ Next: V005-B, Natural Environment Expansion (waiting for its brief).
 ## V005-B: natural environment
 
 - [x] Asset production reviewed and visually approved (2026-12-21; refinement V005-B-R1 and placement round R2 included)
+- [x] Waterfall prototype (V005-B-R4) and grounded A, B, C, E, F visually approved (2026-12-21); water C, A as fallback
 - [ ] Integration plan approved (written 2026-12-21: Tire Runner Reviews\V005-B-R2\Reports\INTEGRATION_PLAN.md)
-- [ ] Procedural integration
+- [ ] Procedural integration (V005-I1, TR-F-407: prepared, blocked, not started)
 - [ ] Runtime validation
 
 Dependencies for integration: ground lowering for water and ravines, the route-footprint test from TR-B-007, LOD for large formations.

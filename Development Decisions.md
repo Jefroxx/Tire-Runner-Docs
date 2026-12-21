@@ -4,7 +4,7 @@ type: decisions
 project: "Tire Runner"
 status: draft
 tags: [project, decisions]
-last_updated: "2026-12-10"
+last_updated: 2026-12-21
 verified: false
 ---
 # Development Decisions
@@ -49,3 +49,10 @@ Context: GitHub branch protection and required reviews are unavailable on privat
 Decision: no GitHub Pro and no branch protection for now. The team follows mandatory development rules in CONTRIBUTING.md in the game repository, which is authoritative for technical and process rules: no direct or force pushes to main; approved-issue-only work; tasks claimed before starting; one branch per task named by Task ID; a pull request for every change to main; at least one non-author reviewer; only designated reviewers merge and nobody merges their own work; an approval matrix that keeps game design, balancing, approved mechanics, creative direction and production releases with project leadership while routine technical changes are peer-reviewed; a Definition of Done; accountability for AI-generated code; no credentials in the repository; an accurate Project. Designated reviewers are defined by role (Creative & Design: Project Lead and Creative Partner; Core Gameplay: two technical reviewers; Game Systems: both developers) with GitHub usernames pending assignment; regular team development starts when the project lead finishes task TR-D-011. PR #96 (the setup PR) was merged under a one-time project lead exception.
 Why: seven people can work in parallel without spending money, and the project lead is not a bottleneck for routine changes.
 Consequences: enforcement is by the team and by reverting violations; revisit if a paid plan is bought. Quartz carries only an onboarding page that links to CONTRIBUTING.md and must not copy its rules.
+
+## D-008 · 2026-12-21 · Waterfall water: hybrid, with mesh fallback
+Status: accepted (owner, 2026-12-21)
+Context: V005-B-R4 showed mesh, Terrain water and hybrid versions.
+Decision: C (Terrain water pool and stream, mesh fall). A (all mesh) if C is not compatible with procedural generation. The R4 waterfall is a visual prototype; the standalone environment revision cycle is closed.
+Why: C looked best up close; A has no dependency on Terrain.
+Consequences: before D is integrated, C must survive origin rebasing (Terrain does not move with models), chunk cleanup, ground riding raycasts and the game-wide Terrain water colour. Failing any of these selects A.
