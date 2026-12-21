@@ -113,5 +113,5 @@ Asset production only: **not integrated, not uploaded, no runtime validation** (
 
 | Asset | Status | Notes |
 | --- | --- | --- |
-| TR-F-114 V005-B collection (108 models) | **Awaiting visual approval** | 12 cliffs (connect to TR-TER-001), 12 rock formations, 12 fallen trees, 9 roots, 23 ground cover, 10 dead trees, 21 water features, 9 surface tiles. Not integrated, not uploaded, not tested in Studio. No water or surface gameplay |
-| TR-F-114 V005-B-R1 refinement (61 revised models, suffix _v002) | **Awaiting visual approval** | B3 and B6 approved unchanged; B1, B2, B5 minor revisions, B4, B7 revisions, B8 conditional approval handled. Review: Tire Runner Reviews\V005-B-R1. Not integrated, not uploaded |
+| TR-F-114 V005-B collection (108 models) | **Visually approved 2026-12-21** | 12 cliffs (connect to TR-TER-001), 12 rock formations, 12 fallen trees, 9 roots, 23 ground cover, 10 dead trees, 21 water features, 9 surface tiles. Not integrated, not uploaded, not tested in Studio. No water or surface gameplay |
+| TR-F-114 V005-B-R1 refinement (62 models, suffix _v002, incl. ravine terrace) | **Visually approved 2026-12-21** | B3 and B6 approved unchanged; B1, B2, B5 minor revisions, B4, B7 revisions, B8 conditional approval handled. Review packages: Tire Runner Reviews\V005-B-R1 and V005-B-R2. Committed on assets branch assets/v005b-natural-environment (not pushed). Not integrated, not uploaded |

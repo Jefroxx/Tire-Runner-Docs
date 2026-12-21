@@ -259,7 +259,8 @@ Next: V005-B, Natural Environment Expansion (waiting for its brief).
 
 ## V005-B: natural environment
 
-- [ ] Asset production reviewed and visually approved (produced 2026-12-21; refinement V005-B-R1 produced 2026-12-21, awaiting approval)
+- [x] Asset production reviewed and visually approved (2026-12-21; refinement V005-B-R1 and placement round R2 included)
+- [ ] Integration plan approved (written 2026-12-21: Tire Runner Reviews\V005-B-R2\Reports\INTEGRATION_PLAN.md)
 - [ ] Procedural integration
 - [ ] Runtime validation
 
