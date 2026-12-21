@@ -23,7 +23,7 @@ Visual approval is not technical validation, and neither is production integrati
 
 - Water: C (hybrid) failed the compatibility probe with the game unchanged; **A (mesh)** applies (D-008). A's real meshes are untested.
 - Standalone environment revisions are **closed**.
-- V005-I1 step 1 (planner, off by default) conditionally approved (2026-12-21); spacing, framing and water decided; remaining differences and cliff dominance still open: game pull request 167 (draft), [specification](Systems/V005-I1%20Specification.md). Visible integration not started.
+- V005-I1 step 1 (planner, off by default) conditionally approved (2026-12-21); step 2 built, awaiting visual approval: game pull request 167 (draft), [specification](Systems/V005-I1%20Specification.md). Visible integration not started.
 - Assets repo: pull request 3 (V005-B to R4) stacked on pull request 2 (V005-A); neither merged.
 
 ## V004 endless road (2026-12-20)
