@@ -10,6 +10,7 @@ verified: false
 # Next Tasks
 
 ## Now
+- [ ] Retest both 4040 routes in Terrain-Stability R2 at 2700 and 3230. Check other dips and tree clearance.
 - [ ] Review PR 169 in Tire Runner Reviews\Terrain-Stability. Test constrained devices and V005-I1 integration before acceptance.
 - [ ] V005-I1 step 2 refinement: visual review and Matt's playtest (Tire Runner Reviews\V005-I1)
 - [x] V005-I1 step 1 reviewed and step 2 built (2026-12-21)
