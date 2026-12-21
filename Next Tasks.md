@@ -10,6 +10,7 @@ verified: false
 # Next Tasks
 
 ## Now
+- [ ] Review V005-B-R3 (Tire Runner Reviews\V005-B-R3): new waterfall terrain for D, and decide on the trail overlaps found in F and C
 - [ ] Review V005-B-R2 (Tire Runner Reviews\V005-B-R2): ravine fix, trail checks, integration plan, folder consolidation plan
 - [ ] Decide: wall collision, PathScenery clear-zone hook, uploads (D-002), push of assets branch assets/v005b-natural-environment
 - [ ] Review game pull request 164 (TR-B-007) and assets pull request 2 (V005-A)
