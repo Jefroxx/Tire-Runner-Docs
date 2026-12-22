@@ -89,3 +89,9 @@ For design (ChatGPT): the lobby direction was "proposed, awaiting approval" in D
 Status: accepted (owner, 2026-12-22)
 Decision: Lobby V004 is the final creative and visual baseline for the mountain summit lobby, including the lobby and forest lighting. The lowest graphics quality appearance is accepted for now as a known limitation for later device testing. No V005 or further visual refinement cycle.
 Not covered: no production integration, upload, publish or merge; those need separate approval.
+
+## D-014 · 2026-12-22 · Tire Collection V001: confirmed creative brief
+Status: accepted (owner, 2026-12-22) for the brief; the 40 produced designs await visual review
+Confirmed: 40 collectible tire designs including the approved Starter Tire V002; creative roster of Common 10, Uncommon 10, Rare 8, Epic 6, Legendary 4, Mythic 2 (not drop probabilities); no gameplay advantages; original stylized low-poly motorsport art, more fantastical at higher rarity; one standard rolling diameter; readability from the downhill camera is a main acceptance criterion; effects stay removable and restrained. This phase is art only.
+Experimental technical choices (not decisions): one shared colour atlas; separate meshes for glow and moving parts; rolling radius 3.6 as measured from the Starter; the effect prototypes; wide protrusions beyond the current hit width on higher rarities; triangle budgets as proposed (some tires exceed them).
+Not covered: integration, uploads, crates, inventory, statistics or monetization.

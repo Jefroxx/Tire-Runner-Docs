@@ -10,6 +10,8 @@ verified: false
 # Next Tasks
 
 ## Now
+- [ ] Matt: visual review of Tire Collection V001 (rarity tiers, Common distinctiveness, width beyond the hit width, triangle budgets)
+- [ ] Core Gameplay: decide how to treat visual width beyond Tire.Width before any tire integration
 - [ ] Matt: instructions for the next creative development phase
 - [ ] Lobby V004 integration (needs Matt's approval per step): lighting, mesh upload, collision; see the package's Reports\HANDOFF.md
 - [ ] Device testing: phone, low-end and lowest graphics quality (accepted lobby limitation)
