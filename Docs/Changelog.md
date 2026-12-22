@@ -173,3 +173,4 @@ Newest first. Say whether each change was tested.
 | 2026-11-30 | Docs | Tracker made from GDD v1.0 | n/a |
 | 2026-12-22 | V005-I2 (abf65ae) visually approved by Matt; pushed, draft game PR 172 stacked on 170. Priority moved to the playable alpha; environment polish deferred. No code change | Records only. Specs, lint and build rerun on abf65ae: pass. No human gameplay test of V005-I2; not merged |
 | 2026-12-22 | Lobby V001 master blockout (Blockbench) built for Matt's visual review. Art only: no game code, import or upload | Checked by script and script renders; not opened in Blockbench or Studio |
+| 2026-12-22 | Lobby V001 layout visually approved by Matt. Walkable review place made (local, unpublished) with basic collision; FBX export. No gameplay or game code | Studio: meshes load, scripted walk reached each facility tried. Matt's walk-through pending |
