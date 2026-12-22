@@ -95,3 +95,9 @@ Status: accepted (owner, 2026-12-22) for the brief; the 40 produced designs awai
 Confirmed: 40 collectible tire designs including the approved Starter Tire V002; creative roster of Common 10, Uncommon 10, Rare 8, Epic 6, Legendary 4, Mythic 2 (not drop probabilities); no gameplay advantages; original stylized low-poly motorsport art, more fantastical at higher rarity; one standard rolling diameter; readability from the downhill camera is a main acceptance criterion; effects stay removable and restrained. This phase is art only.
 Experimental technical choices (not decisions): one shared colour atlas; separate meshes for glow and moving parts; rolling radius 3.6 as measured from the Starter; the effect prototypes; wide protrusions beyond the current hit width on higher rarities; triangle budgets as proposed (some tires exceed them).
 Not covered: integration, uploads, crates, inventory, statistics or monetization.
+
+## D-015 · 2026-12-22 · Tire Collection V001 foundation accepted; V002 brief
+Status: accepted (owner, 2026-12-22) for the brief; the V002 work awaits visual review
+Confirmed: V001 is conditionally approved as the foundation (kit, rarity distribution, lower-rarity direction). Legendary and Mythic must break from the rubber-and-rim formula and read as prestigious even with effects off; signature animations and event reactions are cosmetic only; standard rolling diameter and pivot stay; recordings are needed to approve animation.
+Experimental (not decisions): node-based rig; wear overlays and preview condition thresholds; 3.4 stud solid width; floating pieces beyond it; effect prototypes; triangle targets.
+Not covered: integration, uploads, gameplay, crates, inventory or monetization.

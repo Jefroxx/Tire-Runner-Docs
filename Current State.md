@@ -8,6 +8,8 @@ last_updated: 2026-12-22
 verified: false
 ---
 # Current State
+**2026-12-22 (tires V002):** Tire Collection V002 (prestige redesign, animation and effects, [[Development Decisions]] D-015) is produced and waits for Matt's visual review: `local review package Tire-Collection-V002`. V001 is conditionally approved as the foundation and is preserved. Not integrated, uploaded or committed. Checkpoint: [[2026-12-22 Tire Collection V002]].
+
 **2026-12-22 (tires):** Phase C Tire Collection V001 is produced (40 designs, [[Development Decisions]] D-014) and waits for Matt's visual review: `local review package Tire-Collection-V001`. Not integrated, uploaded or committed.
 
 **2026-12-22 (newest):** Lobby V004 approved by Matt as the final creative baseline; the mountain summit lobby's creative development is complete. Handoff: `local review package Lobby-V004/Reports/HANDOFF.md`. Not integrated or uploaded. No V005 lobby pass. Waiting for the next creative phase. Checkpoint: [[2026-12-22 Lobby V004 Approved]].
