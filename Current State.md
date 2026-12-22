@@ -8,6 +8,7 @@ last_updated: 2026-12-21
 verified: false
 ---
 # Current State
+V005-I1 Combined a2ff034 is ready for human testing only. See [[2026-12-21 V005-I1 Combined]]. No main merge or publishing.
 Terrain review R2 fac6422 supersedes the original PR 169 preview. See [[2026-12-21 Terrain stability]].
 Terrain fix in draft game PR 169 based on main, separate from V005-I1. See [[2026-12-21 Terrain stability]] for results and integration.
 
