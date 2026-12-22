@@ -4,12 +4,15 @@ type: tasks
 project: "Tire Runner"
 status: active
 tags: [project, tasks]
-last_updated: 2026-12-21
+last_updated: 2026-12-22
 verified: false
 ---
 # Next Tasks
 
 ## Now
+- [ ] Peer review and technical acceptance of V005-I1-Combined a2ff034 plus the checkerboard fix 50f1895 (Matt visually approved and played it 2026-12-22). Constrained hardware and phone still untested.
+- [ ] Approve or change the V005-I2 proposal: [[V005-I2 Waterfall and Ravine Proposal]] (nothing built)
+- [ ] One pull request for the combined build; the draft ones (167, 168, 169) stay separate until then
 - [ ] Matt and peer review V005-I1-Combined. Drive both 4040 routes, check tree and verge clearance, grounding and rebase flicker. Repeat on constrained hardware before release.
 - [ ] Retest both 4040 routes in Terrain-Stability R2 at 2700 and 3230. Check other dips and tree clearance.
 - [ ] Review PR 169 in Tire Runner Reviews\Terrain-Stability. Test constrained devices and V005-I1 integration before acceptance.

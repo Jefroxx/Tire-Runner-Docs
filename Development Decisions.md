@@ -67,3 +67,9 @@ The compatibility probe failed hybrid water with the game unchanged (rebase voxe
 
 ## D-008 update 2 · 2026-12-21
 Owner selected A (stylized mesh water). Origin rebasing is not to be modified to support hybrid water.
+
+## D-010 · 2026-12-22 · Agent roles and approval gates
+Status: accepted (owner, 2026-12-22)
+Decision: Claude Code is the primary implementation agent; Codex is the secondary refinement agent (fixes, regression tests, review, performance, cleanup); ChatGPT helps with design and visual review; Matt is final approval. One agent per branch at a time. Visual approval, human playtest, technical acceptance, peer review and merge are recorded as separate gates. Shared handoff: docs/HANDOFF.md in the repo.
+Why: less duplicated work and AI usage, continuity.
+Consequences: V005-I1 combined carries visual approval and a human playtest only; it is not technically accepted or merged.

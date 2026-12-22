@@ -4,7 +4,7 @@ type: changelog
 project: "Tire Runner"
 status: active
 tags: [tire-runner]
-last_updated: 2026-12-21
+last_updated: 2026-12-22
 verified: false
 source: "Claude Doc: Infinite Tire Runner Dev Tracker"
 ---
@@ -13,6 +13,10 @@ Newest first. Say whether each change was tested.
 
 | Date | Area | Change | Tested |
 | --- | --- | --- | --- |
+| 2026-12-22 | Workflow | Roles: Claude Code primary implementation, Codex secondary refinement, ChatGPT design and visual help, Matt approval. Shared handoff record docs/HANDOFF.md and agent rules in CLAUDE.md (branch docs/agent-handoff 26987b1). | n/a |
+| 2026-12-22 | V005-I1 Combined | **Matt recorded visual approval and a human gameplay playtest** of a2ff034 (revised cuttings, cliffside roads, rocky clearings, alternate routes, corrected terrain). Technical acceptance, peer review, constrained-hardware tests and merge are **not** done. | Matt played in Studio; automated results unchanged |
+| 2026-12-22 | Shadows | Reported missing distant shadows came from the owner's graphics setting. Wider shadow coverage (888b15a, +38% shadow casters) was reviewed and reverted (f41516c); nothing kept. | Studio seed 4040, level 10: 60 fps both ways (vsync-capped); mobile not tested |
+| 2026-12-22 | Preview | Grey checkerboard on cuttings for the first seconds of a run: parts stay empty until PreviewModelLoader builds the models. Placeholders are now hidden on the local device until built (branch fix/TR-T-preview-placeholder-checkerboard 50f1895, based on a2ff034, not yet in the baseline). | Studio desktop seed 4040: none at 1 stud, all restored after 8 s. Not tested on a phone |
 | 2026-12-21 | V005-I1 Combined | Integrated corrected terrain fac6422 with Step 2 15a10fb on separate local branch a2ff034. Production compositions off. | 22 specs passed. Studio 50k × five seeds × two modes. Stress stalls, offsets and placement checks recorded. Human and peer reviews pending. |
 | 2026-12-21 | Terrain R2 | PR 169 fac6422. Match fork shoulder heights to tilted routes, close junction woods and seat planting on terrain triangles. | Studio 4040 two reproduced gaps closed, trail autopilot, 5 seeds x 50k geometry and 22 specs passed. Human review pending. |
 | 2026-12-21 | Path terrain | Draft game PR 169, 7b4ed1c. Reuse shared edges, align staging across rebases, prioritize and retry terrain before displaying scenery. | 21 specs passed. Studio geometry 5 × 50,000 studs, scripted tracker 101,084 studs with 11 shifts, final preview autopilot past 10,000. Mobile and V005 integration pending. |
