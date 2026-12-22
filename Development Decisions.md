@@ -84,3 +84,8 @@ Status: accepted (owner, 2026-12-22)
 Decision: game systems, progression, replayability and the full loop come before more environment content. Guiding loop, subject to approved design: walkable mountain-top lobby with the Roblox character, access tires and upgrades, start a run from the mountain, run, results, rewards, return to the lobby, upgrade, run again. New mechanics or changes to approved gameplay are discussed with Matt first. Ordinary features use one implementation and review cycle, not staged approvals.
 Deferred, not resolved: waterfall foam, splash, mist, ripples and audio; cliff and rock model refinement; vegetation and rock placement; more compositions and biomes; ravine collision optimization unless a problem is shown; origin rebasing hitch; mobile optimization and testing. Terrain holes, missing ground, broken collision and loading failures in ordinary play are still fixed when found.
 For design (ChatGPT): the lobby direction was "proposed, awaiting approval" in Docs/Design/Overview; Matt stated it as the guiding loop on 2026-12-22.
+
+## D-013 · 2026-12-22 · Lobby V004 is the approved design baseline
+Status: accepted (owner, 2026-12-22)
+Decision: Lobby V004 is the final creative and visual baseline for the mountain summit lobby, including the lobby and forest lighting. The lowest graphics quality appearance is accepted for now as a known limitation for later device testing. No V005 or further visual refinement cycle.
+Not covered: no production integration, upload, publish or merge; those need separate approval.

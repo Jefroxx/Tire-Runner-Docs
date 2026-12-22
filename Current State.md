@@ -8,6 +8,8 @@ last_updated: 2026-12-22
 verified: false
 ---
 # Current State
+**2026-12-22 (newest):** Lobby V004 approved by Matt as the final creative baseline; the mountain summit lobby's creative development is complete. Handoff: `Documents\Tire Runner Reviews\Lobby-V004\Reports\HANDOFF.md`. Not integrated or uploaded. No V005 lobby pass. Waiting for the next creative phase. Checkpoint: [[2026-12-22 Lobby V004 Approved]].
+
 **2026-12-22 (latest):** V005-I2 visually approved by Matt (abf65ae, pushed, draft PR 172 on top of 170). Not human-tested for gameplay, not technically accepted, not merged. Environment work is closed for now; the priority is a complete playable alpha (lobby, progression, full loop). Development report given to Matt; nothing new is being implemented. See [[Development Decisions]] D-011 and D-012.
 
 **2026-12-22 (later):** V005-I2 (ravines and waterfalls) is refined on `feature/v005-i2-water` and waits for Matt's review; package `Documents\Tire Runner Reviews\V005-I2\`. Matt chose drivable scenery with no water effect (Option A). Found while testing: V005-I1 itself has seam gaps up to 1.9 studs at a few chunk joins (not investigated). I1 technical acceptance and peer review stay open. Checkpoint: [[2026-12-22 V005-I2 Implementation]].

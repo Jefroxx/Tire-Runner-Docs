@@ -10,6 +10,9 @@ verified: false
 # Next Tasks
 
 ## Now
+- [ ] Matt: instructions for the next creative development phase
+- [ ] Lobby V004 integration (needs Matt's approval per step): lighting, mesh upload, collision; see the package's Reports\HANDOFF.md
+- [ ] Device testing: phone, low-end and lowest graphics quality (accepted lobby limitation)
 - [ ] Matt and ChatGPT: review the playable alpha report; approve the sequence and open decisions before implementation
 - [ ] Matt: gameplay test of V005-I2 when convenient, including a fast ravine entry
 - [ ] Codex (targeted): terrain seam gaps up to 1.88 studs; brief in repo docs/HANDOFF.md

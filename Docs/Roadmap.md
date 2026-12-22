@@ -119,6 +119,7 @@ Approved 2026-12-10. One milestone at a time, each tested in Studio.
 
 - [ ] Effects, audio, mobile profiling
 - [ ] Lobby; isolated runs for several players
+  - 2026-12-22: summit lobby art approved (V004 baseline). Not integrated or tested in the game, so this task stays open.
 
 ## Phase 8: Expansion
 
