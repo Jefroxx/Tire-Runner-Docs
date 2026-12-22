@@ -11,7 +11,8 @@ verified: false
 
 ## Now
 - [ ] Peer review and technical acceptance of V005-I1-Combined a2ff034 plus the checkerboard fix 50f1895 (Matt visually approved and played it 2026-12-22). Constrained hardware and phone still untested.
-- [ ] Approve or change the V005-I2 proposal: [[V005-I2 Waterfall and Ravine Proposal]] (nothing built)
+- [ ] Approve the V005-I2 specification before Phase 1: [[V005-I2 Specification]] (nothing built; starts on a branch from the accepted combined baseline)
+- [ ] Consolidated V005-I1 review pull request, game PR 170 (draft): peer review, then merge decision. Remaining technical items: origin rebasing hitch (investigated, not resolved; see Later), manual real-physics run, phone and constrained hardware (publishing decision), peer review. Docs PR 171. Checklist: repo docs/v005/V005-I1_ACCEPTANCE.md
 - [ ] One pull request for the combined build; the draft ones (167, 168, 169) stay separate until then
 - [ ] Matt and peer review V005-I1-Combined. Drive both 4040 routes, check tree and verge clearance, grounding and rebase flicker. Repeat on constrained hardware before release.
 - [ ] Retest both 4040 routes in Terrain-Stability R2 at 2700 and 3230. Check other dips and tree clearance.
@@ -57,4 +58,5 @@ verified: false
 - [ ] Batch Roblox integration: only after all 7 are visually approved and the owner authorizes it; it starts with the pilot import
 
 ## Later
+- [ ] Performance: origin rebasing hitch, 106 to 167 ms per rebase. Deferred until real gameplay and mobile evidence; see the Roadmap section "Performance optimization: origin rebasing" (branch codex/v005-i1-hitch, f14bdd4, 0f71d03)
 - Decide game name and art style

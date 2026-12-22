@@ -8,7 +8,7 @@ last_updated: 2026-12-22
 verified: false
 ---
 # Current State
-**2026-12-22:** V005-I1 combined (a2ff034 = terrain fixes fac6422 + step 2 15a10fb): **Matt visually approved it and completed a human gameplay playtest.** Technical acceptance, peer review and merge are still open, and nothing is merged, published or uploaded. Gates: see [[Development Decisions]] D-010 and the repo file docs/HANDOFF.md. V005-I2 (waterfall and ravine) is a proposal only: [[V005-I2 Waterfall and Ravine Proposal]].
+**2026-12-22:** V005-I1 combined (a2ff034 = terrain fixes fac6422 + step 2 15a10fb): **Matt visually approved it and completed a human gameplay playtest.** Technical acceptance, peer review and merge are still open, and nothing is merged, published or uploaded. Gates: see [[Development Decisions]] D-010 and the repo file docs/HANDOFF.md. V005-I2 (waterfall and ravine): direction approved 2026-12-22, specification final and awaiting approval, nothing built, Phase 1 waits for the V005-I1 technical gate and Matt: [[V005-I2 Specification]].
 
 V005-I1 Combined a2ff034 is ready for human testing only. See [[2026-12-21 V005-I1 Combined]]. No main merge or publishing.
 Terrain review R2 fac6422 supersedes the original PR 169 preview. See [[2026-12-21 Terrain stability]].

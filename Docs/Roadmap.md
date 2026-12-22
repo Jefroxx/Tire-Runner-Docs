@@ -271,3 +271,14 @@ Next: V005-B, Natural Environment Expansion (waiting for its brief).
 - [ ] Runtime validation
 
 Dependencies for integration: ground lowering for water and ravines, the route-footprint test from TR-B-007, LOD for large formations.
+
+## Performance optimization: origin rebasing (open, deferred)
+
+- [ ] Reduce the frame hitch on origin rebasing. **Not resolved.** Recorded 2026-12-22 (Matt).
+
+- Cause (Codex investigation, accepted): moving thousands of loaded track objects when the origin rebases.
+- Measured: 106 to 167 ms per rebase across five seeds (Studio desktop, harness, 125 studs/s, compositions on, 20,000 studs per seed). Phone and real tire physics not measured. The under-50 ms target is not met.
+- Reference: branch `codex/v005-i1-hitch`, commits `f14bdd4` (review-only frame timings) and `0f71d03` (results). Both attempted fixes were discarded; production source is unchanged; 23 specs pass.
+- Deferred until real gameplay and mobile performance evidence justifies broader rebasing architecture changes (track representation or authority).
+- Keep the 10,000-stud rebase distance, terrain corrections and gameplay behavior.
+- No further optimization pass until Matt asks for one.
