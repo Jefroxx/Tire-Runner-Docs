@@ -4,7 +4,7 @@ type: decisions
 project: "Tire Runner"
 status: draft
 tags: [project, decisions]
-last_updated: 2026-12-21
+last_updated: 2026-12-22
 verified: false
 ---
 # Development Decisions
@@ -73,3 +73,14 @@ Status: accepted (owner, 2026-12-22)
 Decision: Claude Code is the primary implementation agent; Codex is the secondary refinement agent (fixes, regression tests, review, performance, cleanup); ChatGPT helps with design and visual review; Matt is final approval. One agent per branch at a time. Visual approval, human playtest, technical acceptance, peer review and merge are recorded as separate gates. Shared handoff: docs/HANDOFF.md in the repo.
 Why: less duplicated work and AI usage, continuity.
 Consequences: V005-I1 combined carries visual approval and a human playtest only; it is not technically accepted or merged.
+
+## D-011 · 2026-12-22 · V005-I2 visually approved; environment work closed
+Status: accepted (owner, 2026-12-22)
+Decision: the refined V005-I2 (abf65ae, feature/v005-i2-water) is visually approved. Water stays decorative (no damage, slowdown or obstacle). Keep current placement and spacing and the V005-I1 compositions. No further major waterfall, ravine or forest iteration; only confirmed gameplay-breaking bugs.
+Not covered: no human gameplay test of this version, no technical acceptance, peer review or merge.
+
+## D-012 · 2026-12-22 · Priority: complete playable alpha
+Status: accepted (owner, 2026-12-22)
+Decision: game systems, progression, replayability and the full loop come before more environment content. Guiding loop, subject to approved design: walkable mountain-top lobby with the Roblox character, access tires and upgrades, start a run from the mountain, run, results, rewards, return to the lobby, upgrade, run again. New mechanics or changes to approved gameplay are discussed with Matt first. Ordinary features use one implementation and review cycle, not staged approvals.
+Deferred, not resolved: waterfall foam, splash, mist, ripples and audio; cliff and rock model refinement; vegetation and rock placement; more compositions and biomes; ravine collision optimization unless a problem is shown; origin rebasing hitch; mobile optimization and testing. Terrain holes, missing ground, broken collision and loading failures in ordinary play are still fixed when found.
+For design (ChatGPT): the lobby direction was "proposed, awaiting approval" in Docs/Design/Overview; Matt stated it as the guiding loop on 2026-12-22.

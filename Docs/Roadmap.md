@@ -4,7 +4,7 @@ type: roadmap
 project: "Tire Runner"
 status: active
 tags: [tire-runner]
-last_updated: 2026-12-21
+last_updated: 2026-12-22
 verified: false
 source: "Claude Doc: Infinite Tire Runner Dev Tracker"
 ---
@@ -271,6 +271,26 @@ Next: V005-B, Natural Environment Expansion (waiting for its brief).
 - [ ] Runtime validation
 
 Dependencies for integration: ground lowering for water and ravines, the route-footprint test from TR-B-007, LOD for large formations.
+
+## V005-I2: ravines and waterfalls
+
+- [x] Built, refined and checked in Studio; off by default in production (abf65ae, draft PR 172)
+- [x] Matt's visual approval (2026-12-22)
+- [ ] Human gameplay test
+- [ ] Technical acceptance, peer review, merge decision
+
+## Priority (Matt, 2026-12-22): playable alpha
+
+Game systems, progression and the full lobby-to-run-to-lobby loop come before more environment content. The sequence is under review and the phases below are unchanged until Matt approves it.
+
+## Deferred backlog (open, not resolved)
+
+- [ ] Waterfall foam, splashes, mist, ripples and ambient audio
+- [ ] Cliff and rock model refinement; vegetation and rock placement
+- [ ] More forest compositions and biomes
+- [ ] Ravine collision optimization, only if a gameplay or performance problem is shown
+- [ ] Mobile optimization and testing
+- [ ] Origin rebasing hitch (below)
 
 ## Performance optimization: origin rebasing (open, deferred)
 
