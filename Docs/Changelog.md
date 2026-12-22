@@ -172,3 +172,4 @@ Newest first. Say whether each change was tested.
 | 2026-11-30 | Setup | Project folder with Rojo, StyLua, Selene, luau-lsp, VS Code settings, Studio MCP, Roblox skills | n/a |
 | 2026-11-30 | Docs | Tracker made from GDD v1.0 | n/a |
 | 2026-12-22 | V005-I2 (abf65ae) visually approved by Matt; pushed, draft game PR 172 stacked on 170. Priority moved to the playable alpha; environment polish deferred. No code change | Records only. Specs, lint and build rerun on abf65ae: pass. No human gameplay test of V005-I2; not merged |
+| 2026-12-22 | Lobby V001 master blockout (Blockbench) built for Matt's visual review. Art only: no game code, import or upload | Checked by script and script renders; not opened in Blockbench or Studio |
