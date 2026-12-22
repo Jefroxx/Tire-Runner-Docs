@@ -19,7 +19,7 @@ Share the outgoing row, stage in one origin and gate decor until terrain is buil
 ## Unresolved
 Worst frame 599 ms including startup. Mobile, human review and V005 integration pending. Dry merge conflicts only in PathTrack.
 ## Next action
-Open Documents\Tire Runner Reviews\Terrain-Stability\START_HERE.md and follow the playtest and integration notes.
+Open local review package Terrain-Stability/START_HERE.md and follow the playtest and integration notes.
 ## R2 follow-up
 Matt saw fork voids and a street tree in the first 4040 preview. PR 169 fac6422 adds projected shoulder sections, adapts TR-B-007 Footprint and tests, and interpolates planted positions on triangles.
 Studio matched and closed two gaps. 33,326 verge samples across five seeds, 1,000 chunks, 22 specs passed. Exact tree and other dips still require review.

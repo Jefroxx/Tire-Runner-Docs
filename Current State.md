@@ -8,11 +8,11 @@ last_updated: 2026-12-22
 verified: false
 ---
 # Current State
-**2026-12-22 (newest):** Lobby V004 approved by Matt as the final creative baseline; the mountain summit lobby's creative development is complete. Handoff: `Documents\Tire Runner Reviews\Lobby-V004\Reports\HANDOFF.md`. Not integrated or uploaded. No V005 lobby pass. Waiting for the next creative phase. Checkpoint: [[2026-12-22 Lobby V004 Approved]].
+**2026-12-22 (newest):** Lobby V004 approved by Matt as the final creative baseline; the mountain summit lobby's creative development is complete. Handoff: `local review package Lobby-V004/Reports/HANDOFF.md`. Not integrated or uploaded. No V005 lobby pass. Waiting for the next creative phase. Checkpoint: [[2026-12-22 Lobby V004 Approved]].
 
 **2026-12-22 (latest):** V005-I2 visually approved by Matt (abf65ae, pushed, draft PR 172 on top of 170). Not human-tested for gameplay, not technically accepted, not merged. Environment work is closed for now; the priority is a complete playable alpha (lobby, progression, full loop). Development report given to Matt; nothing new is being implemented. See [[Development Decisions]] D-011 and D-012.
 
-**2026-12-22 (later):** V005-I2 (ravines and waterfalls) is refined on `feature/v005-i2-water` and waits for Matt's review; package `Documents\Tire Runner Reviews\V005-I2\`. Matt chose drivable scenery with no water effect (Option A). Found while testing: V005-I1 itself has seam gaps up to 1.9 studs at a few chunk joins (not investigated). I1 technical acceptance and peer review stay open. Checkpoint: [[2026-12-22 V005-I2 Implementation]].
+**2026-12-22 (later):** V005-I2 (ravines and waterfalls) is refined on `feature/v005-i2-water` and waits for Matt's review; package `local review package V005-I2`. Matt chose drivable scenery with no water effect (Option A). Found while testing: V005-I1 itself has seam gaps up to 1.9 studs at a few chunk joins (not investigated). I1 technical acceptance and peer review stay open. Checkpoint: [[2026-12-22 V005-I2 Implementation]].
 
 **2026-12-22:** V005-I1 combined (a2ff034 = terrain fixes fac6422 + step 2 15a10fb): **Matt visually approved it and completed a human gameplay playtest.** Technical acceptance, peer review and merge are still open, and nothing is merged, published or uploaded. Gates: see [[Development Decisions]] D-010 and the repo file docs/HANDOFF.md. V005-I2 (waterfall and ravine): direction approved 2026-12-22, specification final and awaiting approval, nothing built, Phase 1 waits for the V005-I1 technical gate and Matt: [[V005-I2 Specification]].
 
@@ -39,7 +39,7 @@ Visual approval is not technical validation, and neither is production integrati
 
 ## V004 endless road (2026-12-20)
 - Path-based generator: merged into `main` (game pull request 154, 2026-12-20) with no recorded review. **Not accepted:** still waiting for peer review (TR-F-401) and Matt's playtest (TR-T-014). Automated Studio tests only.
-- Playable file: `Documents\Tire Runner Backups\v004\Tire_Runner_V004_Production_Preview.rbxl` (owner's PC).
+- Playable file: `local backup v004/Tire_Runner_V004_Production_Preview.rbxl` (owner's PC).
 - Where the older lines below describe the straight track, they describe the Legacy build.
 
 **Phase:** 4.5.6

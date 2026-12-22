@@ -262,7 +262,7 @@ Next: V005-B, Natural Environment Expansion (waiting for its brief).
 
 - [x] Asset production reviewed and visually approved (2026-12-21; refinement V005-B-R1 and placement round R2 included)
 - [x] Waterfall prototype (V005-B-R4) and grounded A, B, C, E, F visually approved (2026-12-21); water C, A as fallback
-- [ ] Integration plan approved (written 2026-12-21: Tire Runner Reviews\V005-B-R2\Reports\INTEGRATION_PLAN.md)
+- [ ] Integration plan approved (written 2026-12-21: local review package V005-B-R2/Reports/INTEGRATION_PLAN.md)
 - [ ] Procedural integration (V005-I1, TR-F-407): step 1 and 2 built; combined with the terrain fixes as a2ff034, compositions off by default in production
   - [x] Matt's visual approval of the combined build (2026-12-22)
   - [x] Matt's human gameplay playtest, own PC (2026-12-22)

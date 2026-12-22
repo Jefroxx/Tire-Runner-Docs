@@ -21,8 +21,8 @@ verified: false
 - [ ] One pull request for the combined build; the draft ones (167, 168, 169) stay separate until then
 - [ ] Matt and peer review V005-I1-Combined. Drive both 4040 routes, check tree and verge clearance, grounding and rebase flicker. Repeat on constrained hardware before release.
 - [ ] Retest both 4040 routes in Terrain-Stability R2 at 2700 and 3230. Check other dips and tree clearance.
-- [ ] Review PR 169 in Tire Runner Reviews\Terrain-Stability. Test constrained devices and V005-I1 integration before acceptance.
-- [ ] V005-I1 step 2 refinement: visual review and Matt's playtest (Tire Runner Reviews\V005-I1)
+- [ ] Review PR 169 in local review package Terrain-Stability Test constrained devices and V005-I1 integration before acceptance.
+- [ ] V005-I1 step 2 refinement: visual review and Matt's playtest (local review package V005-I1)
 - [x] V005-I1 step 1 reviewed and step 2 built (2026-12-21)
 - [x] V005-I1 spacing, forest categories, route framing and water decided (2026-12-21)
 - [x] Water: mesh (A) selected (2026-12-21)

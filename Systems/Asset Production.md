@@ -11,7 +11,7 @@ verified: false
 
 A separate workstream from gameplay. It does not edit the game repo until the batch integration phase below, which needs the owner's explicit go-ahead. Roles unchanged: ChatGPT designs, Claude develops.
 
-**Asset folder (binaries live here, not in this vault):** `C:\Users\matto\Documents\Tire Runner Assets` (README.md, registry.json inside).
+**Asset folder (binaries live here, not in this vault):** `Tire Runner Assets` (README.md, registry.json inside).
 
 ## Integration postponed; Environment Starter Pack (2026-12-18)
 Owner decision: Roblox asset integration is **temporarily postponed**, including the prepared pilot (Phase I1). Blockbench production continues. All approved MVP models, ImportPackage/ and PilotKit/ are preserved (file hashes checked unchanged). No imports or publishing.

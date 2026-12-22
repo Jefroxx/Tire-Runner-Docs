@@ -10,7 +10,7 @@ verified: false
 # 2026-12-22 · V005-I2 ravines and waterfalls
 
 ## Completed
-Complete implementation (planner, carve, water, dressing, culvert), off by default. Review package `Documents\Tire Runner Reviews\V005-I2\`.
+Complete implementation (planner, carve, water, dressing, culvert), off by default. Review package `local review package V005-I2`.
 
 ## Files modified
 Game repo, branch `feature/v005-i2-water`, commit 78e9059 (local, not pushed). Rollback tag `pre-v005-i2`.
@@ -27,7 +27,7 @@ Tire can reach the ravine (the specification assumes it cannot). Rarer than targ
 Lesson: the harness camera does not exercise ground collision; drive with the real tire (attribute `Autopilot`) before calling terrain work done.
 
 ## Next action
-Matt opens `Tire Runner Reviews\V005-I2\START_HERE.md`, playtests, and picks option A, B or C.
+Matt opens `local review package V005-I2/START_HERE.md`, playtests, and picks option A, B or C.
 
 ## Refinement (same day)
 

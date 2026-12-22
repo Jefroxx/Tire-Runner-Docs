@@ -13,7 +13,7 @@ verified: true
 Matt approved Lobby V004 as the final creative baseline, with lobby and forest lighting. Production handoff package written.
 
 ## Files
-Package: `Documents\Tire Runner Reviews\Lobby-V004\` (start with `Reports\HANDOFF.md`). Exports: `Tire Runner Assets\Exports\Infrastructure\Lobby-V004\approved\`. Sources: `Tire Runner Assets\Tools\*lobby-v004*`.
+Package: `local review package Lobby-V004` (start with `Reports\HANDOFF.md`). Exports: `Tire Runner Assets\Exports\Infrastructure\Lobby-V004\approved\`. Sources: `Tire Runner Assets\Tools\*lobby-v004*`.
 
 ## Decisions
 [[Development Decisions]] D-013.
