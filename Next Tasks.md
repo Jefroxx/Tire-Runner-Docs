@@ -11,7 +11,8 @@ verified: false
 
 ## Now
 - [ ] Peer review and technical acceptance of V005-I1-Combined a2ff034 plus the checkerboard fix 50f1895 (Matt visually approved and played it 2026-12-22). Constrained hardware and phone still untested.
-- [ ] Matt: playtest and review V005-I2 (`Tire Runner Reviews\V005-I2\START_HERE.md`) and decide what happens when the tire drives into a ravine; then refinement: [[V005-I2 Specification]]
+- [ ] Matt: playtest and review the refined V005-I2 (`Tire Runner Reviews\V005-I2\START_HERE.md`): [[V005-I2 Specification]]
+- [ ] Investigate the V005-I1 chunk seam gaps (up to 1.9 studs, `tools/studio/seam-check.server.luau`), when Matt wants it
 - [ ] Consolidated V005-I1 review pull request, game PR 170 (draft): peer review, then merge decision. Remaining technical items: origin rebasing hitch (investigated, not resolved; see Later), manual real-physics run, phone and constrained hardware (publishing decision), peer review. Docs PR 171. Checklist: repo docs/v005/V005-I1_ACCEPTANCE.md
 - [ ] One pull request for the combined build; the draft ones (167, 168, 169) stay separate until then
 - [ ] Matt and peer review V005-I1-Combined. Drive both 4040 routes, check tree and verge clearance, grounding and rebase flicker. Repeat on constrained hardware before release.

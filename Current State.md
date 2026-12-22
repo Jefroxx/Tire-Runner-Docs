@@ -8,7 +8,7 @@ last_updated: 2026-12-22
 verified: false
 ---
 # Current State
-**2026-12-22 (later):** V005-I2 (ravines and waterfalls) is built complete on `feature/v005-i2-water` and waits for Matt's playtest and visual review; review package `Documents\Tire Runner Reviews\V005-I2\`. Matt authorized one implementation stage plus refinement, replacing the four phases and the I1-first gate; I1 technical acceptance and peer review stay open. Decision needed: the tire can reach the ravine. Checkpoint: [[2026-12-22 V005-I2 Implementation]].
+**2026-12-22 (later):** V005-I2 (ravines and waterfalls) is refined on `feature/v005-i2-water` and waits for Matt's review; package `Documents\Tire Runner Reviews\V005-I2\`. Matt chose drivable scenery with no water effect (Option A). Found while testing: V005-I1 itself has seam gaps up to 1.9 studs at a few chunk joins (not investigated). I1 technical acceptance and peer review stay open. Checkpoint: [[2026-12-22 V005-I2 Implementation]].
 
 **2026-12-22:** V005-I1 combined (a2ff034 = terrain fixes fac6422 + step 2 15a10fb): **Matt visually approved it and completed a human gameplay playtest.** Technical acceptance, peer review and merge are still open, and nothing is merged, published or uploaded. Gates: see [[Development Decisions]] D-010 and the repo file docs/HANDOFF.md. V005-I2 (waterfall and ravine): direction approved 2026-12-22, specification final and awaiting approval, nothing built, Phase 1 waits for the V005-I1 technical gate and Matt: [[V005-I2 Specification]].
 

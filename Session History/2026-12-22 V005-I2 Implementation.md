@@ -28,3 +28,12 @@ Lesson: the harness camera does not exercise ground collision; drive with the re
 
 ## Next action
 Matt opens `Tire Runner Reviews\V005-I2\START_HERE.md`, playtests, and picks option A, B or C.
+
+## Refinement (same day)
+
+- Decision: ravines stay drivable; water has no gameplay effect.
+- Water, banks, small cascades and collision count refined; results in the review package.
+- Lesson: the test attribute `Autopilot` takes a route name ("main"), not `true`. Earlier "autopilot" runs did not steer.
+- Lesson: tightening the carve's cut limit buries the water; the spec now counts water below its bed.
+- Seam probe `tools/studio/seam-check.server.luau` must key chunks by `PathSeed`, not `TestSeed`.
+- Next: Matt's playtest.
