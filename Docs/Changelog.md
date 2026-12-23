@@ -13,6 +13,7 @@ Newest first. Say whether each change was tested.
 
 | Date | Area | Change | Tested |
 | --- | --- | --- | --- |
+| 2026-12-23 | Audio | Owner approved Legendary V004 idle and run-ending picks for Inferno, Dragonforge, Gilded Vanguard and Quantum, noting that many generated sounds share a similar base (to revisit later). Not in the game, nothing uploaded | Owner reviewed in the player; not tested in Studio or on a phone |
 | 2026-12-23 | Audio | Legendary V004 (proposed, awaiting approval): 24 idle loops and run endings for Inferno, Dragonforge, Gilded Vanguard and Quantum, set below the Mythics. Not in the game, nothing uploaded | Automated length, level and loop checks passed; not yet listened to, not tested in Studio or on a phone |
 | 2026-12-23 | Audio | Owner approved Mythic V003 picks. Singularity: Containment idle, Final Collapse run ending, Spin Up transformation. Celestial: Angel Breath idle, Ascension run ending, Dawn transformation. Not in the game, nothing uploaded | Owner reviewed in the player; not tested in Studio or on a phone |
 | 2026-12-23 | Audio | Mythic pilot V003 (proposed, awaiting approval): 22 idle, run-ending and transformation sounds for Singularity and Celestial. Not in the game, nothing uploaded | Automated length, level and loop checks passed; not yet listened to, not tested in Studio or on a phone |
