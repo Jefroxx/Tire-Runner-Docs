@@ -13,6 +13,7 @@ Newest first. Say whether each change was tested.
 
 | Date | Area | Change | Tested |
 | --- | --- | --- | --- |
+| 2026-12-23 | Audio | Uploaded 34 more approved sounds to the Roblox group (obstacle, repair, combo, movement, idle, run-ending and Mythic transformation). Dragonforge held back for remaking. Not wired into the game | Uploads accepted; in moderation review at upload; not played in Studio or a playtest |
 | 2026-12-23 | Assets | Uploaded to the Roblox group: the other six approved MVP models (crate, cone, fence, boulder, wall, repair kit) and the Quantum and Celestial destruction sounds. Not wired into the game | Models approved by moderation; loaded in Studio edit mode at their intended sizes with textures. New sounds in moderation review; not playtested |
 | 2026-12-23 | Assets | First test upload to the Roblox group: three flagship destruction sounds and the starter tire model. Not wired into the game | Studio edit mode: model matched its intended size and kept its texture; the three sounds loaded. Sounds were still in moderation review; not heard in a playtest |
 | 2026-12-23 | Audio | Owner approved Legendary V004 idle and run-ending picks for Inferno, Dragonforge, Gilded Vanguard and Quantum, noting that many generated sounds share a similar base (to revisit later). Not in the game, nothing uploaded | Owner reviewed in the player; not tested in Studio or on a phone |
