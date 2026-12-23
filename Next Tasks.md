@@ -4,13 +4,17 @@ type: tasks
 project: "Tire Runner"
 status: active
 tags: [project, tasks]
-last_updated: 2026-12-22
+last_updated: 2026-12-23
 verified: false
 ---
 # Next Tasks
 
 ## Now
-- [ ] Matt: visual review of Tire Collection V002 (recordings first; Legendary and Mythic prestige, solid width against the hit width, floating pieces)
+- [x] Matt: merge assets branch `assets/lobby-tires-audio` (2026-12-23)
+- [x] Matt: V005-I1 and I2 merged to main, game PRs 170 and 184 (2026-12-23); technical acceptance and peer review were not recorded
+- [ ] Matt: approve the Tire Collection V008.1 obstacle-reaction fix
+- [ ] Audio (paused): listen in a playtest, remake Dragonforge, then merge `feature/audio-v001`
+- [ ] Add the uploaded models and the tire collection to the game (needs Matt's approval)
 - [ ] Matt: decide the documentation follow-up recorded in the game repository
 - [ ] Core Gameplay: decide how to treat visual width beyond Tire.Width before any tire integration
 - [ ] Matt: instructions for the next creative development phase
