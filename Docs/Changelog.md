@@ -13,6 +13,8 @@ Newest first. Say whether each change was tested.
 
 | Date | Area | Change | Tested |
 | --- | --- | --- | --- |
+| 2026-12-23 | Assets | Uploaded to the Roblox group: the other six approved MVP models (crate, cone, fence, boulder, wall, repair kit) and the Quantum and Celestial destruction sounds. Not wired into the game | Models approved by moderation; loaded in Studio edit mode at their intended sizes with textures. New sounds in moderation review; not playtested |
+| 2026-12-23 | Assets | First test upload to the Roblox group: three flagship destruction sounds and the starter tire model. Not wired into the game | Studio edit mode: model matched its intended size and kept its texture; the three sounds loaded. Sounds were still in moderation review; not heard in a playtest |
 | 2026-12-23 | Audio | Owner approved Legendary V004 idle and run-ending picks for Inferno, Dragonforge, Gilded Vanguard and Quantum, noting that many generated sounds share a similar base (to revisit later). Not in the game, nothing uploaded | Owner reviewed in the player; not tested in Studio or on a phone |
 | 2026-12-23 | Audio | Legendary V004 (proposed, awaiting approval): 24 idle loops and run endings for Inferno, Dragonforge, Gilded Vanguard and Quantum, set below the Mythics. Not in the game, nothing uploaded | Automated length, level and loop checks passed; not yet listened to, not tested in Studio or on a phone |
 | 2026-12-23 | Audio | Owner approved Mythic V003 picks. Singularity: Containment idle, Final Collapse run ending, Spin Up transformation. Celestial: Angel Breath idle, Ascension run ending, Dawn transformation. Not in the game, nothing uploaded | Owner reviewed in the player; not tested in Studio or on a phone |
