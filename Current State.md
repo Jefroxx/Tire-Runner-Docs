@@ -4,10 +4,12 @@ type: state
 project: "Tire Runner"
 status: active
 tags: [project, state]
-last_updated: 2026-12-22
+last_updated: 2026-12-23
 verified: false
 ---
 # Current State
+**2026-12-23:** Tire Collection V008 (all 40 tires) is approved as the visual baseline; the V008.1 obstacle-reaction fix waits for approval. Obstacle, repair, combo, movement and most flagship sounds are approved (Dragonforge to be remade). The seven approved models and the approved sounds are uploaded to the Roblox group. Sounds are wired on game branch `feature/audio-v001` (off by default, not merged, partly playtested; clashes with `feature/v005-i2-water` and needs fixing if that merges first). Audio work is paused. Lobby and tire collection are not in the game. Lobby, tire and audio files are on assets branch `assets/lobby-tires-audio`, not merged.
+
 **2026-12-22 (tires V002):** Tire Collection V002 (prestige redesign, animation and effects, [[Development Decisions]] D-015) is produced and waits for Matt's visual review: `local review package Tire-Collection-V002`. V001 is conditionally approved as the foundation and is preserved. Not integrated, uploaded or committed. Checkpoint: [[2026-12-22 Tire Collection V002]].
 
 **2026-12-22 (tires):** Phase C Tire Collection V001 is produced (40 designs, [[Development Decisions]] D-014) and waits for Matt's visual review: `local review package Tire-Collection-V001`. Not integrated, uploaded or committed.
