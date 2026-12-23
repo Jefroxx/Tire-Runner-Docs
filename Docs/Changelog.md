@@ -13,6 +13,7 @@ Newest first. Say whether each change was tested.
 
 | Date | Area | Change | Tested |
 | --- | --- | --- | --- |
+| 2026-12-23 | Audio | Connected the uploaded sounds to the run on branch feature/audio-v001 (off by default; Workspace attribute Audio = true). Obstacle, repair, combo, launch, skid, rolling, wind, steering and damage sounds; flagship sounds not yet played. Not merged | Studio playtest with autopilot: launch, road roll, wind, steering, combo and crate, fence, cone and boulder hits played. Not heard by a person; wall, repair, skid, damage and off-road sounds not triggered |
 | 2026-12-23 | Audio | Uploaded 34 more approved sounds to the Roblox group (obstacle, repair, combo, movement, idle, run-ending and Mythic transformation). Dragonforge held back for remaking. Not wired into the game | Uploads accepted; in moderation review at upload; not played in Studio or a playtest |
 | 2026-12-23 | Assets | Uploaded to the Roblox group: the other six approved MVP models (crate, cone, fence, boulder, wall, repair kit) and the Quantum and Celestial destruction sounds. Not wired into the game | Models approved by moderation; loaded in Studio edit mode at their intended sizes with textures. New sounds in moderation review; not playtested |
 | 2026-12-23 | Assets | First test upload to the Roblox group: three flagship destruction sounds and the starter tire model. Not wired into the game | Studio edit mode: model matched its intended size and kept its texture; the three sounds loaded. Sounds were still in moderation review; not heard in a playtest |
