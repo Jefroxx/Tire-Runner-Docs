@@ -4,7 +4,7 @@ type: changelog
 project: "Tire Runner"
 status: active
 tags: [tire-runner]
-last_updated: 2026-12-22
+last_updated: 2026-12-23
 verified: false
 source: "Claude Doc: Infinite Tire Runner Dev Tracker"
 ---
@@ -13,6 +13,7 @@ Newest first. Say whether each change was tested.
 
 | Date | Area | Change | Tested |
 | --- | --- | --- | --- |
+| 2026-12-23 | Audio | Flagship destruction sounds V001 (proposed, awaiting approval): three variants each for Inferno, Dragonforge, Gilded Vanguard, Quantum, Singularity and Celestial, made by script from original synthesis and CC0 recordings, with a review player. Not in the game, nothing uploaded | Automated level, peak, length and impact checks passed on all 18; not listened to by Claude, not tested in Studio or on a phone |
 | 2026-12-22 | V005-I2 | Refined after Matt's direction (ravines stay drivable, water has no effect): water connected and varied, gentler banks, small cascades between full falls (median gap about 4,800), a third fewer collision parts. Feature off matches V005-I1; seam gaps up to 1.9 studs are in V005-I1 itself. Earlier autopilot runs had not steered. Not merged or published | Partly: specs and desktop Studio drive, geometry and seam runs; no human playtest of this version, no mobile |
 | 2026-12-22 | V005-I2 | Ravines and waterfalls built complete on `feature/v005-i2-water` (78e9059), off by default; approval structure is now implementation then refinement. Known conflict: V004 lets the tire drive into the ravine, against the specification. Collision parts about 8x in a ravine strip. Not merged or published | Partly: specs and desktop Studio runs; no human playtest, no mobile |
 | 2026-12-22 | Workflow | Administrative: intended Roblox group recorded in the private game repo; rebasing investigation branch pushed to preserve it; documentation updates pushed to game PR 171. Nothing merged; the hitch stays unresolved and deferred | n/a |
